@@ -1,0 +1,2717 @@
+[
+  {
+    "cis_id": "1.23",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "a451c1ef-c6ca-483d-87ed-f49761e3ffb5"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "1.5",
+    "title": "Maintain Asset Inventory Information",
+    "aws_rule_count": 0,
+    "azure_policy_count": 3,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "e9ac8f8e-ce22-4355-8f04-99b911d6be52",
+      "94e1c2ac-cbbe-4cac-a2b5-389c812dee87",
+      "339353f6-2387-4a45-abe4-7f529d121046"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "1.6",
+    "title": "Address Unauthorized Assets",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-identity-pool-unauth-access-check",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "vpc-network-acl-unused-check",
+      "iam-customer-policy-blocked-kms-actions",
+      "guardduty-enabled-centralized"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "1.7",
+    "title": "Deploy Port Level Access Control",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "vpc-sg-port-restriction-check",
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-identity-pool-unauth-access-check",
+      "cognito-user-pool-mfa-enabled",
+      "restricted-common-ports"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "1.8",
+    "title": "Utilize Client Certificates to Authenticate Hardware Assets",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-identity-pool-unauth-access-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "10.1",
+    "title": "Ensure Regular Automated BackUps",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "backup-plan-min-frequency-and-min-retention-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "10.2",
+    "title": "Perform Complete System Backups",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "backup-plan-min-frequency-and-min-retention-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "10.3",
+    "title": "Test Data on Backup Media",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "backup-recovery-point-minimum-retention-check",
+      "backup-plan-min-frequency-and-min-retention-check",
+      "db-instance-backup-enabled",
+      "kinesis-stream-backup-retention-check",
+      "fsx-resources-protected-by-backup-plan"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "10.4",
+    "title": "Ensure Protection of Backups",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ec2-resources-protected-by-backup-plan",
+      "virtualmachine-resources-protected-by-backup-plan",
+      "aurora-resources-protected-by-backup-plan",
+      "rds-resources-protected-by-backup-plan",
+      "db-instance-backup-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "10.5",
+    "title": "Ensure Backups Have At least One Non-Continuously Addressable Destination",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "backup-plan-min-frequency-and-min-retention-check",
+      "backup-recovery-point-minimum-retention-check",
+      "fsx-resources-protected-by-backup-plan",
+      "virtualmachine-resources-protected-by-backup-plan",
+      "storagegateway-resources-protected-by-backup-plan"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "11.1",
+    "title": "Maintain Standard Security Configurations for Network Devices",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-advanced-security-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "11.2",
+    "title": "Document Traffic Configuration Rules",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "elbv2-targetgroup-protocol-encrypted",
+      "vpc-sg-port-restriction-check",
+      "no-unrestricted-route-to-igw",
+      "nlb-logging-enabled",
+      "transfer-connector-as2-encryption-algorithm-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "11.3",
+    "title": "Use Automated Tools to Verify Standard Device Configurations and Detect Changes",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "vpc-network-acl-unused-check",
+      "codedeploy-auto-rollback-monitor-enabled",
+      "transfer-connector-as2-signing-algorithm-check",
+      "ecs-awsvpc-networking-enabled",
+      "iam-external-access-analyzer-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "11.4",
+    "title": "Install the Latest Stable Version of Any Security-Related Updates on All Network Devices",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ecs-fargate-latest-platform-version"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "11.5",
+    "title": "Manage Network Devices Using Multi-Factor Authentication and Encrypted Sessions",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "mfa-enabled-for-iam-console-access",
+      "cognito-user-pool-advanced-security-enabled",
+      "elbv2-targetgroup-protocol-encrypted",
+      "emr-kerberos-enabled",
+      "athena-workgroup-encrypted-at-rest"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "12.10",
+    "title": "Decrypt Network Traffic at Proxy",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "appsync-cache-ct-encryption-in-transit",
+      "cloudfront-traffic-to-origin-encrypted",
+      "elbv2-targetgroup-protocol-encrypted",
+      "rds-proxy-tls-encryption",
+      "opensearch-node-to-node-encryption-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "12.11",
+    "title": "Require All Remote Login to Use Multi-Factor Authentication",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "mfa-enabled-for-iam-console-access",
+      "cognito-user-pool-mfa-enabled",
+      "root-account-mfa-enabled",
+      "elbv2-targetgroup-protocol-encrypted",
+      "cognito-identity-pool-unauth-access-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "12.2",
+    "title": "Scan for Unauthorized Connections across Trusted Network Boundaries",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "vpc-sg-port-restriction-check",
+      "iam-external-access-analyzer-enabled",
+      "cognito-identity-pool-unauth-access-check",
+      "nacl-no-unrestricted-ssh-rdp",
+      "vpc-network-acl-unused-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "12.3",
+    "title": "Deny Communications with Known Malicious IP Addresses",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "no-unrestricted-route-to-igw",
+      "vpc-sg-port-restriction-check",
+      "ec2-instance-no-public-ip",
+      "nacl-no-unrestricted-ssh-rdp",
+      "restricted-common-ports"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "12.4",
+    "title": "Deny Communication over Unauthorized Ports",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "restricted-common-ports",
+      "vpc-sg-port-restriction-check",
+      "nacl-no-unrestricted-ssh-rdp",
+      "redshift-unrestricted-port-access",
+      "vpc-sg-open-only-to-authorized-ports"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "12.5",
+    "title": "Configure Monitoring Systems to Record Network Packets",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "nlb-logging-enabled",
+      "ec2-vpn-connection-logging-enabled",
+      "athena-workgroup-logging-enabled",
+      "msk-connect-connector-logging-enabled",
+      "wafv2-rulegroup-logging-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "12.6",
+    "title": "Deploy Network-Based IDS Sensors",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "iotdevicedefender-custom-metric-tagged",
+      "neptune-cluster-iam-database-authentication"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "12.7",
+    "title": "Deploy Network-Based Intrusion Prevention Systems",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "no-unrestricted-route-to-igw",
+      "ses-malware-scanning-enabled",
+      "vpc-sg-port-restriction-check",
+      "iam-inline-policy-blocked-kms-actions",
+      "iam-customer-policy-blocked-kms-actions"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "12.8",
+    "title": "Deploy NetFlow Collection on Networking Boundary Devices",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "netfw-logging-enabled",
+      "nlb-logging-enabled",
+      "athena-workgroup-logging-enabled",
+      "wafv2-rulegroup-logging-enabled",
+      "neptune-cluster-cloudwatch-log-export-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "12.9",
+    "title": "Deploy Application Layer Filtering Proxy Server",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "elbv2-targetgroup-protocol-encrypted",
+      "restricted-common-ports",
+      "appmesh-mesh-deny-tcp-forwarding",
+      "no-unrestricted-route-to-igw",
+      "vpc-sg-port-restriction-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "13.2",
+    "title": "Remove Sensitive Data or Systems Not Regularly Accessed by Organization",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "backup-recovery-point-manual-deletion-disabled",
+      "backup-recovery-point-encrypted",
+      "cognito-user-pool-deletion-protection-enabled",
+      "iam-user-unused-credentials-check",
+      "neptune-cluster-deletion-protection-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "13.3",
+    "title": "Monitor and Block Unauthorized Network Traffic",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "no-unrestricted-route-to-igw",
+      "vpc-sg-port-restriction-check",
+      "iam-external-access-analyzer-enabled",
+      "restricted-common-ports",
+      "guardduty-eks-protection-audit-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "13.4",
+    "title": "Only Allow Access to Authorized Cloud Storage or Email Providers",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-identity-pool-unauth-access-check",
+      "s3-bucket-policy-grantee-check",
+      "cloudtrail-s3-bucket-public-access-prohibited",
+      "cognito-identity-pool-unauthenticated-logins",
+      "s3-bucket-public-read-prohibited"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "13.5",
+    "title": "Monitor and Detect Any Unauthorized Use of Encryption",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "transfer-connector-as2-encryption-algorithm-check",
+      "cloud-trail-encryption-enabled",
+      "ec2-spot-fleet-request-ct-encryption-at-rest",
+      "athena-workgroup-encrypted-at-rest",
+      "backup-recovery-point-encrypted"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "13.6",
+    "title": "Encrypt the Hard Drive of All Mobile Devices.",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "backup-recovery-point-encrypted",
+      "efs-filesystem-ct-encrypted",
+      "s3-default-encryption-kms",
+      "dynamodb-table-encryption-enabled",
+      "ec2-spot-fleet-request-ct-encryption-at-rest"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "13.8",
+    "title": "Manage System's External Removable Media's Read/Write Configurations",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ecs-containers-readonly-access"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "13.9",
+    "title": "Encrypt Data on USB Storage Devices",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "backup-recovery-point-encrypted",
+      "ec2-spot-fleet-request-ct-encryption-at-rest",
+      "efs-filesystem-ct-encrypted",
+      "dynamodb-table-encryption-enabled",
+      "rds-storage-encrypted"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "14.1",
+    "title": "Segment the Network Based on Sensitivity",
+    "aws_rule_count": 4,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "vpc-network-acl-unused-check",
+      "elbv2-targetgroup-protocol-encrypted",
+      "no-unrestricted-route-to-igw",
+      "vpc-sg-port-restriction-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "14.2",
+    "title": "Enable Firewall Filtering Between VLANs",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "vpc-network-acl-unused-check",
+      "vpc-sg-port-restriction-check",
+      "nacl-no-unrestricted-ssh-rdp",
+      "sagemaker-model-isolation-enabled",
+      "restricted-common-ports"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "14.3",
+    "title": "Disable Workstation to Workstation Communication",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "nacl-no-unrestricted-ssh-rdp",
+      "redshift-serverless-workgroup-no-public-access",
+      "vpc-sg-port-restriction-check",
+      "no-unrestricted-route-to-igw",
+      "restricted-common-ports"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "14.4",
+    "title": "Encrypt All Sensitive Information in Transit",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "emr-security-configuration-encryption-transit",
+      "appsync-cache-ct-encryption-in-transit",
+      "backup-recovery-point-encrypted",
+      "rds-mysql-instance-encrypted-in-transit",
+      "ec2-spot-fleet-request-ct-encryption-at-rest"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "14.5",
+    "title": "Utilize an Active Discovery Tool to Identify Sensitive Data",
+    "aws_rule_count": 3,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "macie-auto-sensitive-data-discovery-check",
+      "iam-external-access-analyzer-enabled",
+      "ses-malware-scanning-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "14.6",
+    "title": "Protect Information through Access Control Lists",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-advanced-security-enabled",
+      "iam-policy-no-statements-with-full-access",
+      "iam-policy-no-statements-with-admin-access",
+      "cognito-identity-pool-unauth-access-check",
+      "opensearch-access-control-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "14.7",
+    "title": "Enforce Access Control to Data through Automated Tools",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "iam-external-access-analyzer-enabled",
+      "macie-auto-sensitive-data-discovery-check",
+      "guardduty-enabled-centralized",
+      "cognito-user-pool-advanced-security-enabled",
+      "iam-policy-no-statements-with-full-access"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "14.8",
+    "title": "Encrypt Sensitive Information at Rest",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "backup-recovery-point-encrypted",
+      "athena-workgroup-encrypted-at-rest",
+      "ec2-spot-fleet-request-ct-encryption-at-rest",
+      "opensearch-encrypted-at-rest",
+      "elasticsearch-encrypted-at-rest"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "14.9",
+    "title": "Enforce Detail Logging for Access or Changes to Sensitive Data",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "transfer-connector-logging-enabled",
+      "nlb-logging-enabled",
+      "guardduty-eks-protection-audit-enabled",
+      "redshift-audit-logging-enabled",
+      "macie-auto-sensitive-data-discovery-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "15.1",
+    "title": "Maintain an Inventory of Authorized Wireless Access Points",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "vpc-network-acl-unused-check",
+      "cognito-identity-pool-unauth-access-check",
+      "iam-external-access-analyzer-enabled",
+      "guardduty-enabled-centralized",
+      "mfa-enabled-for-iam-console-access"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "15.10",
+    "title": "Create Separate Wireless Network for Personal and Untrusted Devices",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "no-unrestricted-route-to-igw",
+      "sagemaker-model-isolation-enabled",
+      "sagemaker-data-quality-job-isolation",
+      "sagemaker-model-bias-job-isolation",
+      "iotdevicedefender-custom-metric-tagged"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "15.2",
+    "title": "Detect Wireless Access Points Connected to the Wired Network",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "iam-external-access-analyzer-enabled",
+      "wafv2-rulegroup-logging-enabled",
+      "vpc-network-acl-unused-check",
+      "alb-waf-enabled",
+      "macie-auto-sensitive-data-discovery-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "15.3",
+    "title": "Use a Wireless Intrusion Detection System",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "wafv2-rulegroup-logging-enabled",
+      "cognito-identity-pool-unauth-access-check",
+      "iotdevicedefender-custom-metric-tagged",
+      "no-unrestricted-route-to-igw",
+      "iam-external-access-analyzer-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "15.4",
+    "title": "Disable Wireless Access on Devices if Not Required",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "sagemaker-notebook-no-direct-internet-access",
+      "no-unrestricted-route-to-igw",
+      "iam-external-access-analyzer-enabled",
+      "sagemaker-model-isolation-enabled",
+      "iam-policy-no-statements-with-full-access"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "15.5",
+    "title": "Limit Wireless Access on Client Devices",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "no-unrestricted-route-to-igw",
+      "ec2-client-vpn-not-authorize-all",
+      "cognito-user-pool-advanced-security-enabled",
+      "iam-external-access-analyzer-enabled",
+      "cognito-identity-pool-unauth-access-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "15.6",
+    "title": "Disable Peer-to-Peer Wireless Network Capabilities on Wireless Clients",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "sagemaker-model-isolation-enabled",
+      "nacl-no-unrestricted-ssh-rdp",
+      "no-unrestricted-route-to-igw",
+      "sagemaker-notebook-no-direct-internet-access",
+      "restricted-ssh"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "15.7",
+    "title": "Leverage the Advanced Encryption Standard (AES) to Encrypt Wireless Data",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "transfer-connector-as2-encryption-algorithm-check",
+      "appsync-cache-ct-encryption-in-transit",
+      "elbv2-targetgroup-protocol-encrypted",
+      "emr-security-configuration-encryption-transit",
+      "athena-workgroup-encrypted-at-rest"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "15.8",
+    "title": "Use Wireless Authentication Protocols that Require Mutual, Multi-Factor Authentication",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "elbv2-targetgroup-protocol-encrypted",
+      "mfa-enabled-for-iam-console-access"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "15.9",
+    "title": "Disable Wireless Peripheral Access of Devices",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "iam-policy-no-statements-with-full-access",
+      "iam-external-access-analyzer-enabled",
+      "securityhub-enabled",
+      "root-account-hardware-mfa-enabled",
+      "sagemaker-model-isolation-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "16.10",
+    "title": "Ensure All Accounts Have An Expiration Date",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "iam-user-unused-credentials-check",
+      "cw-loggroup-retention-period-check",
+      "backup-recovery-point-minimum-retention-check",
+      "iam-server-certificate-expiration-check",
+      "acm-certificate-expiration-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "16.11",
+    "title": "Lock Workstation Sessions After Inactivity",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-identity-pool-unauthenticated-logins",
+      "redshift-serverless-workgroup-no-public-access",
+      "cognito-identity-pool-unauth-access-check",
+      "guardduty-ec2-protection-runtime-enabled",
+      "cognito-user-pool-advanced-security-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "16.12",
+    "title": "Monitor Attempts to Access Deactivated Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "iam-user-unused-credentials-check",
+      "cognito-identity-pool-unauthenticated-logins",
+      "cognito-identity-pool-unauth-access-check",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "guardduty-eks-protection-audit-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "16.13",
+    "title": "Alert on Account Login Behavior Deviation",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-userpool-cust-auth-threat-full-check",
+      "cognito-identity-pool-unauthenticated-logins",
+      "root-account-mfa-enabled",
+      "cognito-identity-pool-unauth-access-check",
+      "iam-user-unused-credentials-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "16.2",
+    "title": "Configure Centralized Point of Authentication",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-identity-pool-unauth-access-check",
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-identity-pool-unauthenticated-logins",
+      "guardduty-enabled-centralized",
+      "cognito-user-pool-mfa-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "16.3",
+    "title": "Require Multi-Factor Authentication",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-mfa-enabled",
+      "mfa-enabled-for-iam-console-access",
+      "cognito-user-pool-advanced-security-enabled",
+      "root-account-mfa-enabled",
+      "cognito-identity-pool-unauth-access-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "16.4",
+    "title": "Encrypt or Hash all Authentication Credentials",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-user-pool-password-policy-check",
+      "cognito-identity-pool-unauth-access-check",
+      "iam-password-policy",
+      "cognito-identity-pool-unauthenticated-logins"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "16.5",
+    "title": "Encrypt Transmittal of Username and Authentication Credentials",
+    "aws_rule_count": 3,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "elbv2-targetgroup-protocol-encrypted",
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-identity-pool-unauth-access-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "16.6",
+    "title": "Maintain an Inventory of Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-password-policy-check",
+      "cognito-identity-pool-unauth-access-check",
+      "cognito-user-pool-advanced-security-enabled",
+      "iam-user-unused-credentials-check",
+      "guardduty-enabled-centralized"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "16.7",
+    "title": "Establish Process for Revoking Access",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-deletion-protection-enabled",
+      "iam-user-unused-credentials-check",
+      "backup-recovery-point-manual-deletion-disabled",
+      "cognito-identity-pool-unauth-access-check",
+      "cognito-user-pool-advanced-security-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "16.8",
+    "title": "Disable Any Unassociated Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-identity-pool-unauthenticated-logins",
+      "cognito-identity-pool-unauth-access-check",
+      "iam-inline-policy-blocked-kms-actions",
+      "cognito-user-pool-advanced-security-enabled",
+      "iam-policy-no-statements-with-full-access"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "16.9",
+    "title": "Disable Dormant Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "iam-user-unused-credentials-check",
+      "cognito-identity-pool-unauthenticated-logins",
+      "cognito-identity-pool-unauth-access-check",
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-user-pool-deletion-protection-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "17.3",
+    "title": "Implement a Security Awareness Program",
+    "aws_rule_count": 4,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-userpool-cust-auth-threat-full-check",
+      "cognito-user-pool-advanced-security-enabled",
+      "ses-malware-scanning-enabled",
+      "cognito-user-pool-password-policy-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "17.4",
+    "title": "Update Awareness Content Frequently",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "opensearch-update-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "17.5",
+    "title": "Train Workforce on Secure Authentication",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-password-policy-check",
+      "cognito-identity-pool-unauth-access-check",
+      "mfa-enabled-for-iam-console-access",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "cognito-identity-pool-unauthenticated-logins"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "17.7",
+    "title": "Train Workforce on Sensitive Data Handling",
+    "aws_rule_count": 4,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "macie-auto-sensitive-data-discovery-check",
+      "athena-workgroup-encrypted-at-rest",
+      "cognito-user-pool-password-policy-check",
+      "backup-recovery-point-encrypted"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "18.1",
+    "title": "Deploy Web Application Firewalls (WAFs)",
+    "aws_rule_count": 10,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "codebuild-project-s3-logs-encrypted",
+      "s3-bucket-server-side-encryption-enabled",
+      "codebuild-project-artifact-encryption",
+      "cognito-user-pool-advanced-security-enabled",
+      "elbv2-targetgroup-protocol-encrypted",
+      "alb-waf-enabled",
+      "api-gw-associated-with-waf",
+      "cloudfront-associated-with-waf",
+      "waf-global-webacl-not-empty",
+      "wafv2-logging-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "18.11",
+    "title": "Use Standard Hardening Configuration Templates for Databases",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-password-policy-check",
+      "guardduty-rds-protection-enabled",
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "codebuild-project-artifact-encryption"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "18.3",
+    "title": "Verify That Acquired Software is Still Supported",
+    "aws_rule_count": 3,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "sagemaker-notebook-instance-platform-version",
+      "ecs-fargate-latest-platform-version",
+      "cloudfront-no-deprecated-ssl-protocols"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "18.4",
+    "title": "Only Use Up-to-Date And Trusted Third-Party Components",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cloudfront-no-deprecated-ssl-protocols",
+      "ecs-fargate-latest-platform-version",
+      "elbv2-targetgroup-protocol-encrypted",
+      "sagemaker-notebook-instance-platform-version",
+      "transfer-connector-as2-signing-algorithm-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "18.5",
+    "title": "Use Only Standardized and Extensively Reviewed Encryption Algorithms",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "transfer-connector-as2-encryption-algorithm-check",
+      "elbv2-targetgroup-protocol-encrypted",
+      "dax-tls-endpoint-encryption",
+      "opensearch-node-to-node-encryption-check",
+      "dax-encryption-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "18.6",
+    "title": "Ensure Software Development Personnel are Trained in Secure Coding",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "codebuild-project-s3-logs-encrypted",
+      "codebuild-report-group-encrypted-at-rest",
+      "codebuild-project-artifact-encryption",
+      "codebuild-project-environment-privileged-check",
+      "cognito-user-pool-advanced-security-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "18.7",
+    "title": "Apply Static and Dynamic Code Analysis Tools",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "iam-external-access-analyzer-enabled",
+      "inspector-lambda-code-scan-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "18.8",
+    "title": "Establish a Process to Accept and Address Reports of Software Vulnerabilities",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ses-malware-scanning-enabled",
+      "vpc-sg-port-restriction-check",
+      "inspector-lambda-standard-scan-enabled",
+      "cognito-identity-pool-unauth-access-check",
+      "inspector-ecr-scan-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "18.9",
+    "title": "Separate Production and Non-Production Systems",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "codebuild-project-environment-privileged-check",
+      "codebuild-project-envvar-awscred-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "19.1",
+    "title": "Document Incident Response Procedures",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "backup-recovery-point-encrypted"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "19.4",
+    "title": "Devise Organization-wide Standards for Reporting Incidents",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "athena-workgroup-logging-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "19.5",
+    "title": "Maintain Contact Information For Reporting Security Incidents",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "security-account-information-provided"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "19.6",
+    "title": "Publish Information Regarding Reporting Computer Anomalies and Incidents",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "athena-workgroup-logging-enabled",
+      "macie-auto-sensitive-data-discovery-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "19.8",
+    "title": "Create Incident Scoring and Prioritization Schema",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cloudwatch-alarm-settings-check",
+      "cloudwatch-alarm-resource-check",
+      "cloudwatch-alarm-action-check",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "ecs-task-definition-pid-mode-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "2.1.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "4da35fc9-c9e7-4960-aec9-797fe7d9051d"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.10",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "0e6763cc-5078-4e64-889d-ff4d9a839047"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.12",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "c3d20c29-b36d-48fe-808b-99a87530ad99"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.13",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "bd876905-5b84-4f73-ab2d-2e7a7c4568d9"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.17",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "1c988dd6-ade4-430f-a608-2a3e5b0a6d38"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.19",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "4f4f78b8-e367-4b10-a341-d9a4ad5cf1c7"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "2913021d-f2fd-4f3d-b958-22354e2bdbcb"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.20",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "6e2593d9-add6-4083-9c9b-4b7d2188c899"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 4,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "0a9fbe0d-c5c4-4da8-87d8-f4fd77338835",
+      "7fe3b40f-802b-4cdd-8bd4-fd799c948cc2",
+      "6581d072-105e-4418-827f-bd446d56421b",
+      "adbe85b5-83e6-4350-ab58-bf3a4f736e5e"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.4",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "7fe3b40f-802b-4cdd-8bd4-fd799c948cc2"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.5",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "6581d072-105e-4418-827f-bd446d56421b"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.6",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "0a9fbe0d-c5c4-4da8-87d8-f4fd77338835"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.7",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "640d2586-54d2-465f-877f-9ffc1d2109f4"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.8",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "1c988dd6-ade4-430f-a608-2a3e5b0a6d38"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.1.9",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "adbe85b5-83e6-4350-ab58-bf3a4f736e5e"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "2.2",
+    "title": "Ensure Software is Supported by Vendor",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "sagemaker-notebook-instance-platform-version",
+      "ecs-fargate-latest-platform-version"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "2.6",
+    "title": "Address unapproved software",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-identity-pool-unauth-access-check",
+      "ecs-fargate-latest-platform-version",
+      "appintegrations-application-approved-origins-check",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "iam-external-access-analyzer-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "2.7",
+    "title": "Utilize Application Whitelisting",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ec2-managedinstance-applications-blacklisted",
+      "cognito-identity-pool-unauth-access-check",
+      "codebuild-project-environment-privileged-check",
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-userpool-cust-auth-threat-full-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "2.8",
+    "title": "Implement Application Whitelisting of Libraries",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ec2-managedinstance-applications-blacklisted",
+      "codebuild-project-environment-privileged-check",
+      "ecs-fargate-latest-platform-version",
+      "appintegrations-application-approved-origins-check",
+      "cognito-user-pool-advanced-security-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "2.9",
+    "title": "Implement Application Whitelisting of Scripts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ec2-managedinstance-applications-blacklisted",
+      "codebuild-project-environment-privileged-check",
+      "cognito-user-pool-advanced-security-enabled",
+      "guardduty-malware-protection-enabled",
+      "cognito-userpool-cust-auth-threat-full-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "20.2",
+    "title": "Conduct Regular External and Internal Penetration Tests",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "iam-external-access-analyzer-enabled",
+      "inspector-ec2-scan-enabled",
+      "inspector-ecr-scan-enabled",
+      "nlb-internal-scheme-check",
+      "elb-internal-scheme-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "20.3",
+    "title": "Perform Periodic Red Team Exercises",
+    "aws_rule_count": 3,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "redshift-cluster-maintenancesettings-check",
+      "redshift-cluster-public-access-check",
+      "rds-enhanced-monitoring-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "20.4",
+    "title": "Include Tests for Presence of Unprotected System Information and Artifacts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-userpool-cust-auth-threat-full-check",
+      "inspector-ecr-scan-enabled",
+      "macie-auto-sensitive-data-discovery-check",
+      "vpc-network-acl-unused-check",
+      "cognito-user-pool-advanced-security-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "20.5",
+    "title": "Create Test Bed for Elements Not Typically Tested in Production",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "codebuild-project-environment-privileged-check",
+      "codedeploy-ec2-minimum-healthy-hosts-configured",
+      "inspector-ecr-scan-enabled",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "codedeploy-auto-rollback-monitor-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "20.8",
+    "title": "Control and Monitor Accounts Associated with Penetration Testing",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-userpool-cust-auth-threat-full-check",
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-identity-pool-unauth-access-check",
+      "iam-user-unused-credentials-check",
+      "cognito-identity-pool-unauthenticated-logins"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "3.1",
+    "title": "Run Automated Vulnerability Scanning Tools",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "aws_rules": [
+      "inspector-ec2-scan-enabled",
+      "inspector-lambda-standard-scan-enabled",
+      "cognito-identity-pool-unauth-access-check",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "inspector-ecr-scan-enabled"
+    ],
+    "azure_policy_guids": [
+      "404c3081-a854-4457-ae30-26a93ef643f9"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "3.10",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "6edd7eda-6dd8-40f7-810d-67160c639cd9"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "3.12",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "6fac406b-40ca-413b-bf8e-0bf964659c25"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "3.15",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "fe83a0eb-a853-422d-aac2-1bffd182c5d0"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "3.2",
+    "title": "Perform Authenticated Vulnerability Scanning",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "aws_rules": [
+      "cognito-identity-pool-unauth-access-check",
+      "inspector-ec2-scan-enabled",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "inspector-ecr-scan-enabled",
+      "inspector-lambda-standard-scan-enabled"
+    ],
+    "azure_policy_guids": [
+      "4733ea7b-a883-42fe-8cac-97454c2a9e4a"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "3.3",
+    "title": "Protect Dedicated Assessment Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-identity-pool-unauth-access-check",
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "cognito-identity-pool-unauthenticated-logins",
+      "mfa-enabled-for-iam-console-access"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "3.4",
+    "title": "Deploy Automated Operating System Patch Management Tools",
+    "aws_rule_count": 4,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ecs-fargate-latest-platform-version",
+      "elastic-beanstalk-managed-updates-enabled",
+      "ec2-managedinstance-patch-compliance-status-check",
+      "codedeploy-auto-rollback-monitor-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "3.5",
+    "title": "Deploy Automated Software Patch Management Tools",
+    "aws_rule_count": 4,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ec2-managedinstance-patch-compliance-status-check",
+      "elastic-beanstalk-managed-updates-enabled",
+      "ecs-fargate-latest-platform-version",
+      "codedeploy-auto-rollback-monitor-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "3.6",
+    "title": "Compare Back-to-back Vulnerability Scans",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cloudwatch-alarm-settings-check",
+      "guardduty-non-archived-findings"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "3.7",
+    "title": "Utilize a Risk-rating Process",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "4fa4b6c0-31ca-4c0d-b10d-24b96f62a751"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "3.8",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "34c877ad-507e-4c82-993e-3452a6e0ad3c",
+      "2a1a9cdf-e04d-429a-8416-3bfb72a1b26f"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "3.9",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "c9d007d0-c057-4772-b18c-01e546713bcd"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.1",
+    "title": "Maintain Inventory of Administrative Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-identity-pool-unauth-access-check",
+      "root-account-mfa-enabled",
+      "mfa-enabled-for-iam-console-access",
+      "cognito-identity-pool-unauthenticated-logins"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "4.1.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "a6fb4358-5bf4-4ad7-ba82-2cd2f41ce5e9"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.1.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "1b8ca024-1d5c-4dec-8995-b1a932b41780"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.1.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "0a370ff3-6cab-4e85-8995-295fd854c5b8",
+      "ac01ad65-10e5-46df-bdd9-6b0cad13e1d2"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.1.4",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "1f314764-cb73-4fc9-b863-8eca98ac36e9"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.1.5",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "17k78e20-9358-41c9-923c-fb736d382a12"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.1.6",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "89099bee-89e0-4b26-a5f4-165451757743"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.2",
+    "title": "Change Default Passwords",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "iam-password-policy",
+      "cognito-user-pool-password-policy-check",
+      "cognito-identity-pool-unauthenticated-logins",
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-identity-pool-unauth-access-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "4.2.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "abfb4388-5bf4-4ad7-ba82-2cd2f41ceae9",
+      "abfb7388-5bf4-4ad7-ba99-2cd2f41cebb9"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.2.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "ef2a8f2a-b3d9-49cd-a8a8-9a3aaaf647d9",
+      "1b7aa243-30e4-4c9e-bca8-d0d3022b634a"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.2.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "1b7aa243-30e4-4c9e-bca8-d0d3022b634a"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.2.4",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "ef2a8f2a-b3d9-49cd-a8a8-9a3aaaf647d9"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.2.5",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "feedbf84-6b99-488c-acc2-71c829aa5ffc",
+      "ef2a8f2a-b3d9-49cd-a8a8-9a3aaaf647d9"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.3",
+    "title": "Ensure the Use of Dedicated Administrative Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-advanced-security-enabled",
+      "root-account-mfa-enabled",
+      "mfa-enabled-for-iam-console-access",
+      "iam-policy-no-statements-with-admin-access",
+      "cognito-identity-pool-unauthenticated-logins"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "4.3.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "d158790f-bfb0-486c-8631-2dc6b4e8e6af"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.3.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.3.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.3.4",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.3.5",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "5345bb39-67dc-4960-a1bf-427e16b9a0bd"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.3.7",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "5e1de0e3-42cb-4ebc-a86d-61d0c619ca48",
+      "b52376f7-9612-48a1-81cd-1ffe4b61032c"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.3.8",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "24fba194-95d6-48c0-aea7-f65bf859c598"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.4",
+    "title": "Use Unique Passwords",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-password-policy-check",
+      "root-account-mfa-enabled",
+      "cognito-user-pool-mfa-enabled",
+      "iam-password-policy",
+      "mfa-enabled-for-iam-console-access"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "4.4.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "e802a67a-daf5-4436-9ea6-f6d821dd0c5d"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.5",
+    "title": "Use Multifactor Authentication For All Administrative Access",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-advanced-security-enabled",
+      "mfa-enabled-for-iam-console-access",
+      "cognito-user-pool-mfa-enabled",
+      "cognito-identity-pool-unauth-access-check",
+      "root-account-mfa-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "4.5.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "862e97cf-49fc-4a5c-9de4-40d4e2e7c8eb"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.5.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "58440f8a-10c5-4151-bdce-dfbaad4a20b7"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.5.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "5450f5bd-9c72-4390-a9c4-a7aba4edfdd2"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "4.7",
+    "title": "Limit Access to Script Tools",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "codebuild-project-environment-privileged-check",
+      "cognito-user-pool-advanced-security-enabled",
+      "iam-policy-no-statements-with-admin-access",
+      "iam-policy-no-statements-with-full-access",
+      "iam-customer-policy-blocked-kms-actions"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "4.8",
+    "title": "Log and Alert on Changes to Administrative Group Membership",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "codedeploy-auto-rollback-monitor-enabled",
+      "rds-cluster-default-admin-check",
+      "rds-instance-default-admin-check",
+      "transfer-connector-logging-enabled",
+      "iam-group-has-users-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "4.9",
+    "title": "Log and Alert on Unsuccessful Administrative Account Login",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-identity-pool-unauthenticated-logins",
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-identity-pool-unauth-access-check",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "root-account-mfa-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "5.1",
+    "title": "Establish Secure Configurations",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-advanced-security-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "5.1.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 3,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "3b980d31-7904-4bb7-8575-5665739a8052",
+      "c5447c04-a4d7-4ba8-a263-c9ee321a6858",
+      "b954148f-4c11-4c38-8221-be76711e194a"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.1.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "4fa4b6c0-31ca-4c0d-b10d-24b96f62a751"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.1.4",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "fbb99e8e-e444-4da0-9ff1-75c92f5a85b2"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.1.5",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "cf820ca0-f99e-4f3e-84fb-66e913812d21"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.1.6",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 3,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "27960feb-a23c-4577-8d36-ef8b5f35e0be",
+      "c251913d-7d24-4958-af87-478ed3b9ba41",
+      "4c3c6c5f-0d47-4402-99b8-aa543dd8bcee"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.2.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "c5447c04-a4d7-4ba8-a263-c9ee321a6858"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.2.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "c5447c04-a4d7-4ba8-a263-c9ee321a6858"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.2.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "b954148f-4c11-4c38-8221-be76711e194a"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.2.4",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "b954148f-4c11-4c38-8221-be76711e194a"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.2.5",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "b954148f-4c11-4c38-8221-be76711e194a"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.2.6",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "b954148f-4c11-4c38-8221-be76711e194a"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.2.7",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "b954148f-4c11-4c38-8221-be76711e194a"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.2.8",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "b954148f-4c11-4c38-8221-be76711e194a"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "5.4",
+    "title": "Deploy System Configuration Management Tools",
+    "aws_rule_count": 5,
+    "azure_policy_count": 11,
+    "aws_rules": [
+      "codedeploy-auto-rollback-monitor-enabled",
+      "appconfig-deployment-strategy-replicate-to-ssm",
+      "ecs-fargate-latest-platform-version",
+      "appconfig-deployment-strategy-minimum-final-bake-time",
+      "codedeploy-lambda-allatonce-traffic-shift-disabled"
+    ],
+    "azure_policy_guids": [
+      "cf820ca0-f99e-4f3e-84fb-66e913812d21",
+      "91a78b24-f231-4a8a-8da9-02c35b2b6510",
+      "428256e6-1fac-4f48-a757-df34c2b3336d",
+      "057ef27e-665e-4328-8ea3-04b3122bd9fb",
+      "c95c74d9-38fe-4f0d-af86-0c7d626a315c",
+      "83a214f7-d01a-484b-91a9-ed54470c9a6a",
+      "383856f8-de7f-44a2-81fc-e5135b5c2aa4",
+      "34f95f76-5386-4de7-b824-0d8478470c9d",
+      "b4330a05-a843-4bc8-bf9a-cacce50c67f4",
+      "f8d36e2f-389b-4ee4-898d-21aeb69a0f45",
+      "f9be5368-9bf5-4b84-9e0a-7850da98bb46"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "5.5",
+    "title": "Implement Automated Configuration Monitoring Systems",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-advanced-security-enabled",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "guardduty-enabled-centralized",
+      "codedeploy-auto-rollback-monitor-enabled",
+      "cognito-identity-pool-unauth-access-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "6.1",
+    "title": "Utilize Three Synchronized Time Sources",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "22730e10-96f6-4aac-ad84-9383d35b5917"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "6.2",
+    "title": "Activate audit logging",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "aws_rules": [
+      "redshift-audit-logging-enabled",
+      "opensearch-audit-logging-enabled",
+      "rds-aurora-mysql-audit-logging-enabled",
+      "aurora-mysql-cluster-audit-logging",
+      "waf-classic-logging-enabled"
+    ],
+    "azure_policy_guids": [
+      "22730e10-96f6-4aac-ad84-9383d35b5917"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "6.3",
+    "title": "Enable Detailed Logging",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "nlb-logging-enabled",
+      "transfer-connector-logging-enabled",
+      "redshift-audit-logging-enabled",
+      "step-functions-state-machine-logging-enabled",
+      "waf-classic-logging-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "6.4",
+    "title": "Ensure adequate storage for logs",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ecs-task-definition-log-configuration",
+      "nlb-logging-enabled",
+      "elastic-beanstalk-logs-to-cloudwatch",
+      "eks-cluster-log-enabled",
+      "eks-cluster-logging-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "6.5",
+    "title": "Central Log Management",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "nlb-logging-enabled",
+      "redshift-audit-logging-enabled",
+      "aurora-mysql-cluster-audit-logging",
+      "dms-replication-task-sourcedb-logging",
+      "eks-cluster-log-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "6.6",
+    "title": "Deploy SIEM or Log Analytic tool",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "b6e2945c-0b7b-40f5-9233-7a5323b5cdc6"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "6.7",
+    "title": "Regularly Review Logs",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "redshift-audit-logging-enabled",
+      "aurora-mysql-cluster-audit-logging",
+      "rds-aurora-mysql-audit-logging-enabled",
+      "guardduty-eks-protection-audit-enabled",
+      "opensearch-audit-logging-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "6.8",
+    "title": "Regularly Tune SIEM",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cloudwatch-alarm-settings-check",
+      "cloudformation-stack-drift-detection-check"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "7.1",
+    "title": "Ensure Use of Only Fully Supported Browsers and Email Clients",
+    "aws_rule_count": 4,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "cognito-user-pool-advanced-security-enabled",
+      "ses-malware-scanning-enabled",
+      "ecs-fargate-latest-platform-version",
+      "opensearch-https-required"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "7.10",
+    "title": "Sandbox All Email Attachments",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ses-malware-scanning-enabled",
+      "guardduty-malware-protection-enabled",
+      "inspector-ecr-scan-enabled",
+      "iam-external-access-analyzer-enabled",
+      "restricted-common-ports"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "7.2",
+    "title": "Disable Unnecessary or Unauthorized Browser or Email Client Plugins",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "aws_rules": [
+      "ses-malware-scanning-enabled",
+      "iam-external-access-analyzer-enabled",
+      "sagemaker-notebook-no-direct-internet-access",
+      "cognito-identity-pool-unauthenticated-logins",
+      "cognito-identity-pool-unauth-access-check"
+    ],
+    "azure_policy_guids": [
+      "06a78e20-9358-41c9-923c-fb736d382a4d"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "7.3",
+    "title": "Limit Use of Scripting Languages in Web Browsers and Email Clients",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ses-malware-scanning-enabled",
+      "cognito-user-pool-advanced-security-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "7.4",
+    "title": "Maintain and Enforce Network-Based URL Filters",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "aws_rules": [
+      "no-unrestricted-route-to-igw",
+      "opensearch-https-required",
+      "rds-proxy-tls-encryption",
+      "vpc-sg-port-restriction-check",
+      "appintegrations-application-approved-origins-check"
+    ],
+    "azure_policy_guids": [
+      "ca91455f-eace-4f96-be59-e6e2c35b4816"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "7.5",
+    "title": "Subscribe to URL-Categorization Service",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "aws_rules": [
+      "sns-topic-no-public-access",
+      "opensearch-https-required",
+      "no-unrestricted-route-to-igw",
+      "opensearch-access-control-enabled",
+      "iotsitewise-portal-tagged"
+    ],
+    "azure_policy_guids": [
+      "c0e996f8-39cf-4af9-9f45-83fbde810432"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "7.6",
+    "title": "Log all URL requests",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "waf-classic-logging-enabled",
+      "opensearch-logs-to-cloudwatch",
+      "opensearch-https-required",
+      "opensearch-audit-logging-enabled",
+      "route53-query-logging-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "7.7",
+    "title": "Use of DNS Filtering Services",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "opensearch-https-required",
+      "vpc-peering-dns-resolution-check",
+      "ses-malware-scanning-enabled",
+      "cognito-identity-pool-unauth-access-check",
+      "opensearch-access-control-enabled"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "7.8",
+    "title": "Implement DMARC and Enable Receiver-Side Verification",
+    "aws_rule_count": 3,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ses-malware-scanning-enabled",
+      "ses-sending-tls-required",
+      "mq-active-broker-ldap-authentication"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "7.9",
+    "title": "Block Unnecessary File Types",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "ses-malware-scanning-enabled",
+      "restricted-common-ports",
+      "ses-sending-tls-required",
+      "no-unrestricted-route-to-igw",
+      "iam-inline-policy-blocked-kms-actions"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "8.1",
+    "title": "Utilize Centrally Managed Anti-malware Software",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "152b15f7-8e1f-4c1f-ab71-8c010ba5dbc0"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "8.2",
+    "title": "Ensure Anti-Malware Software and Signatures are Updated",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "aws_rules": [
+      "ses-malware-scanning-enabled",
+      "guardduty-malware-protection-enabled",
+      "opensearch-update-check",
+      "ecs-fargate-latest-platform-version",
+      "transfer-connector-as2-signing-algorithm-check"
+    ],
+    "azure_policy_guids": [
+      "152b15f7-8e1f-4c1f-ab71-8c010ba5dbc0"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "8.3",
+    "title": "Enable Operating System Anti-Exploitation Features/ Deploy Anti-Exploit Technologies",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "aws_rules": [
+      "ecs-fargate-latest-platform-version",
+      "guardduty-malware-protection-enabled",
+      "inspector-ecr-scan-enabled",
+      "guardduty-ecs-protection-runtime-enabled",
+      "cognito-user-pool-advanced-security-enabled"
+    ],
+    "azure_policy_guids": [
+      "98728c90-32c7-4049-8429-847dc0f4fe37"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "8.4",
+    "title": "Configure Anti-Malware Scanning of Removable Devices",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "aws_rules": [
+      "guardduty-malware-protection-enabled",
+      "ecr-private-image-scanning-enabled",
+      "ses-malware-scanning-enabled",
+      "inspector-ecr-scan-enabled",
+      "iam-external-access-analyzer-enabled"
+    ],
+    "azure_policy_guids": [
+      "98728c90-32c7-4049-8429-847dc0f4fe37"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "8.5",
+    "title": "Configure Devices Not To Auto-Run Content",
+    "aws_rule_count": 5,
+    "azure_policy_count": 2,
+    "aws_rules": [
+      "autoscaling-launchconfig-requires-imdsv2",
+      "ecs-fargate-latest-platform-version",
+      "macie-auto-sensitive-data-discovery-check",
+      "iam-inline-policy-blocked-kms-actions",
+      "sagemaker-notebook-no-direct-internet-access"
+    ],
+    "azure_policy_guids": [
+      "0b60c0b2-2dc2-4e1c-b5c9-abbed971de53",
+      "1e66c121-a66a-4b1f-9b83-0fd99bf0fc2d"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "8.6",
+    "title": "Centralize Anti-Malware Logging",
+    "aws_rule_count": 4,
+    "azure_policy_count": 1,
+    "aws_rules": [
+      "guardduty-malware-protection-enabled",
+      "ses-malware-scanning-enabled",
+      "opensearch-logs-to-cloudwatch",
+      "opensearch-audit-logging-enabled"
+    ],
+    "azure_policy_guids": [
+      "12d4fa5e-1f9f-4c21-97a9-b99b3c6611b5"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "8.7",
+    "title": "Enable DNS Query Logging",
+    "aws_rule_count": 3,
+    "azure_policy_count": 1,
+    "aws_rules": [
+      "route53-query-logging-enabled",
+      "opensearch-audit-logging-enabled",
+      "opensearch-logs-to-cloudwatch"
+    ],
+    "azure_policy_guids": [
+      "a6abeaec-4d90-4a02-805f-6b26c4d3fbe9"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "8.8",
+    "title": "Enable Command-Line Audit Logging",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "codebuild-project-logging-enabled",
+      "opensearch-audit-logging-enabled",
+      "redshift-audit-logging-enabled",
+      "waf-classic-logging-enabled",
+      "fsx-windows-audit-log-configured"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "9.1",
+    "title": "Associate Active Ports, Services and Protocols to Asset Inventory",
+    "aws_rule_count": 1,
+    "azure_policy_count": 2,
+    "aws_rules": [
+      "vpc-sg-port-restriction-check"
+    ],
+    "azure_policy_guids": [
+      "c75248c1-ea1d-4a9c-8fc9-29a6aabd5da8",
+      "95bccee9-a7f8-4bec-9ee9-62c3473701fc"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "9.10",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "399b2637-a50f-4f95-96f8-3a145476eb15",
+      "4d24b6d4-5e53-4a4f-a7f4-618fa573ee4b"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "9.2",
+    "title": "Ensure Only Approved Ports, Protocols and Services Are Running",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "aws_rules": [
+      "vpc-sg-port-restriction-check",
+      "nacl-no-unrestricted-ssh-rdp",
+      "restricted-common-ports",
+      "vpc-sg-open-only-to-authorized-ports",
+      "netfw-stateless-rule-group-not-empty"
+    ],
+    "azure_policy_guids": [
+      "a4af4a39-4135-47fb-b175-47fbdf85311d"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "9.3",
+    "title": "Perform Regular Automated Port Scans",
+    "aws_rule_count": 5,
+    "azure_policy_count": 2,
+    "aws_rules": [
+      "vpc-sg-port-restriction-check",
+      "inspector-ec2-scan-enabled",
+      "iam-external-access-analyzer-enabled",
+      "cognito-identity-pool-unauth-access-check",
+      "redshift-unrestricted-port-access"
+    ],
+    "azure_policy_guids": [
+      "f9d614c5-c173-4d56-95a7-b4437057d193",
+      "f0e6e85b-9b9f-4a4b-b67b-f730d42f1b0b"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "9.4",
+    "title": "Apply Host-Based Firewalls or Port Filtering",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "aws_rules": [
+      "restricted-common-ports",
+      "vpc-sg-port-restriction-check",
+      "nacl-no-unrestricted-ssh-rdp",
+      "vpc-sg-open-only-to-authorized-ports",
+      "netfw-stateless-rule-group-not-empty"
+    ],
+    "azure_policy_guids": [],
+    "status": "AWS_ONLY"
+  },
+  {
+    "cis_id": "9.5",
+    "title": "Implement Application Firewalls",
+    "aws_rule_count": 5,
+    "azure_policy_count": 2,
+    "aws_rules": [
+      "vpc-sg-port-restriction-check",
+      "restricted-common-ports",
+      "cognito-identity-pool-unauth-access-check",
+      "cognito-userpool-cust-auth-threat-full-check",
+      "elbv2-targetgroup-protocol-encrypted"
+    ],
+    "azure_policy_guids": [
+      "0da106f2-4ca3-48e8-bc85-c638fe6aea8f",
+      "2b9ad585-36bc-4615-b300-fd4435808332"
+    ],
+    "status": "BOTH"
+  },
+  {
+    "cis_id": "9.6",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "f466b2a6-823d-470d-8ea5-b031e72d79ae",
+      "7261b898-8a84-4db8-9e04-18527132abb3"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "9.7",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "9c014953-ef68-4a98-82af-fd0f6b2306c8",
+      "7008174a-fd10-4ef0-817e-fc820a951d73"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "9.8",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "e1d1b522-02b0-4d18-a04f-5ab62d20445f",
+      "9d0b6ea4-93e2-4578-bf2f-6bb17d22b4bc"
+    ],
+    "status": "AZURE_ONLY"
+  },
+  {
+    "cis_id": "9.9",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "aws_rules": [],
+    "azure_policy_guids": [
+      "e2c1c086-2d84-4019-bff3-c44ccd95113c",
+      "8c122334-9d20-4eb8-89ea-ac9a705b74ae"
+    ],
+    "status": "AZURE_ONLY"
+  }
+]

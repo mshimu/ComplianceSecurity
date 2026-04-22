@@ -1,0 +1,160 @@
+{
+  "model_name": "Risk_LogReg",
+  "num_test_rows": 134,
+  "num_classes": 8,
+  "classes": [
+    "AssetVisibilityRisk",
+    "AuditFailure",
+    "DataExposure",
+    "EncryptionRisk",
+    "IdentityRisk",
+    "NetworkExposure",
+    "SecurityMisconfiguration",
+    "UnauthorizedAccess"
+  ],
+  "micro_f1": 0.8227848101265823,
+  "macro_f1": 0.6814659016303752,
+  "sample_f1": 0.832498223169865,
+  "subset_accuracy": 0.5447761194029851,
+  "provider_metrics": {
+    "aws": {
+      "count": 119,
+      "micro_f1": 0.832,
+      "macro_f1": 0.6697905447043377,
+      "sample_f1": 0.8378151260504202,
+      "subset_accuracy": 0.6050420168067226
+    },
+    "azure": {
+      "count": 15,
+      "micro_f1": 0.7878787878787878,
+      "macro_f1": 0.5458333333333334,
+      "sample_f1": 0.7903174603174604,
+      "subset_accuracy": 0.06666666666666667
+    }
+  },
+  "classwise_metrics": [
+    {
+      "class_name": "AssetVisibilityRisk",
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1": 0.96,
+      "support": 26,
+      "average_precision": 0.9604504406484603
+    },
+    {
+      "class_name": "AuditFailure",
+      "precision": 0.8421052631578947,
+      "recall": 0.8888888888888888,
+      "f1": 0.8648648648648649,
+      "support": 18,
+      "average_precision": 0.9109726607942124
+    },
+    {
+      "class_name": "DataExposure",
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "support": 8,
+      "average_precision": 0.48553780989125817
+    },
+    {
+      "class_name": "EncryptionRisk",
+      "precision": 0.6666666666666666,
+      "recall": 0.9090909090909091,
+      "f1": 0.7692307692307693,
+      "support": 11,
+      "average_precision": 0.6589455617757504
+    },
+    {
+      "class_name": "IdentityRisk",
+      "precision": 0.09090909090909091,
+      "recall": 1.0,
+      "f1": 0.16666666666666666,
+      "support": 1,
+      "average_precision": 1.0
+    },
+    {
+      "class_name": "NetworkExposure",
+      "precision": 0.3333333333333333,
+      "recall": 0.8571428571428571,
+      "f1": 0.48,
+      "support": 7,
+      "average_precision": 0.5855940355940356
+    },
+    {
+      "class_name": "SecurityMisconfiguration",
+      "precision": 0.9439252336448598,
+      "recall": 0.8347107438016529,
+      "f1": 0.8859649122807017,
+      "support": 121,
+      "average_precision": 0.9772771083181355
+    },
+    {
+      "class_name": "UnauthorizedAccess",
+      "precision": 0.825,
+      "recall": 0.825,
+      "f1": 0.825,
+      "support": 40,
+      "average_precision": 0.9315687827972323
+    }
+  ],
+  "multilabel_confusion": [
+    {
+      "class_name": "AssetVisibilityRisk",
+      "tp": 24,
+      "fp": 0,
+      "fn": 2,
+      "tn": 108
+    },
+    {
+      "class_name": "AuditFailure",
+      "tp": 16,
+      "fp": 3,
+      "fn": 2,
+      "tn": 113
+    },
+    {
+      "class_name": "DataExposure",
+      "tp": 4,
+      "fp": 4,
+      "fn": 4,
+      "tn": 122
+    },
+    {
+      "class_name": "EncryptionRisk",
+      "tp": 10,
+      "fp": 5,
+      "fn": 1,
+      "tn": 118
+    },
+    {
+      "class_name": "IdentityRisk",
+      "tp": 1,
+      "fp": 10,
+      "fn": 0,
+      "tn": 123
+    },
+    {
+      "class_name": "NetworkExposure",
+      "tp": 6,
+      "fp": 12,
+      "fn": 1,
+      "tn": 115
+    },
+    {
+      "class_name": "SecurityMisconfiguration",
+      "tp": 101,
+      "fp": 6,
+      "fn": 20,
+      "tn": 7
+    },
+    {
+      "class_name": "UnauthorizedAccess",
+      "tp": 33,
+      "fp": 7,
+      "fn": 7,
+      "tn": 87
+    }
+  ],
+  "num_unique_candidates": 134
+}

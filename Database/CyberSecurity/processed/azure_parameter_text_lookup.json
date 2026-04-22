@@ -1,0 +1,856 @@
+{
+  "effect-e9ac8f8e-ce22-4355-8f04-99b911d6be52": {
+    "display_name": "Effect for policy: External accounts with read permissions should be removed from your subscription",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: External accounts with read permissions should be removed from your subscription"
+  },
+  "effect-94e1c2ac-cbbe-4cac-a2b5-389c812dee87": {
+    "display_name": "Effect for policy: External accounts with write permissions should be removed from your subscription",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: External accounts with write permissions should be removed from your subscription"
+  },
+  "effect-339353f6-2387-4a45-abe4-7f529d121046": {
+    "display_name": "Effect for policy: External accounts with owner permissions should be removed from your subscription",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: External accounts with owner permissions should be removed from your subscription"
+  },
+  "effect-e3e008c3-56b9-4133-8fd7-d3347377402a": {
+    "display_name": "Effect for policy: MFA should be enabled on accounts with owner permissions on your subscription",
+    "description": "",
+    "deprecated": true,
+    "helper_like": false,
+    "text": "Effect for policy: MFA should be enabled on accounts with owner permissions on your subscription deprecated"
+  },
+  "effect-931e118d-50a1-4457-a5e4-78550e086c52": {
+    "display_name": "Effect for policy: MFA should be enabled accounts with write permissions on your subscription",
+    "description": "",
+    "deprecated": true,
+    "helper_like": false,
+    "text": "Effect for policy: MFA should be enabled accounts with write permissions on your subscription deprecated"
+  },
+  "effect-4da35fc9-c9e7-4960-aec9-797fe7d9051d": {
+    "display_name": "Effect for policy: Azure Defender for servers should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Azure Defender for servers should be enabled"
+  },
+  "effect-feedbf84-6b99-488c-acc2-71c829aa5ffc": {
+    "display_name": "Effect for policy: SQL databases should have vulnerability findings resolved",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: SQL databases should have vulnerability findings resolved"
+  },
+  "effect-3b980d31-7904-4bb7-8575-5665739a8052": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Security operations",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Security operations"
+  },
+  "effect-2913021d-f2fd-4f3d-b958-22354e2bdbcb": {
+    "display_name": "Effect for policy: Azure Defender for App Service should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Azure Defender for App Service should be enabled"
+  },
+  "effect-0a9fbe0d-c5c4-4da8-87d8-f4fd77338835": {
+    "display_name": "Effect for policy: Azure Defender for open-source relational databases should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Azure Defender for open-source relational databases should be enabled"
+  },
+  "effect-adbe85b5-83e6-4350-ab58-bf3a4f736e5e": {
+    "display_name": "Effect for policy: Microsoft Defender for Azure Cosmos DB should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Microsoft Defender for Azure Cosmos DB should be enabled"
+  },
+  "effect-7fe3b40f-802b-4cdd-8bd4-fd799c948cc2": {
+    "display_name": "Effect for policy: Azure Defender for Azure SQL Database servers should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Azure Defender for Azure SQL Database servers should be enabled"
+  },
+  "effect-6581d072-105e-4418-827f-bd446d56421b": {
+    "display_name": "Effect for policy: Azure Defender for SQL servers on machines should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Azure Defender for SQL servers on machines should be enabled"
+  },
+  "effect-308fbb08-4ab8-4e67-9b29-592e93fb94fa": {
+    "display_name": "Effect for policy: Azure Defender for Storage should be enabled",
+    "description": "",
+    "deprecated": true,
+    "helper_like": false,
+    "text": "Effect for policy: Azure Defender for Storage should be enabled deprecated"
+  },
+  "effect-640d2586-54d2-465f-877f-9ffc1d2109f4": {
+    "display_name": "Effect for policy: Microsoft Defender for Storage should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Microsoft Defender for Storage should be enabled"
+  },
+  "effect-1c988dd6-ade4-430f-a608-2a3e5b0a6d38": {
+    "display_name": "Effect for policy: Microsoft Defender for Containers should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Microsoft Defender for Containers should be enabled"
+  },
+  "effect-0e6763cc-5078-4e64-889d-ff4d9a839047": {
+    "display_name": "Effect for policy: Azure Defender for Key Vault should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Azure Defender for Key Vault should be enabled"
+  },
+  "effect-bdc59948-5574-49b3-bb91-76b7c986428d": {
+    "display_name": "Effect for policy: Azure Defender for DNS should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Azure Defender for DNS should be enabled"
+  },
+  "effect-c3d20c29-b36d-48fe-808b-99a87530ad99": {
+    "display_name": "Effect for policy: Azure Defender for Resource Manager should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Azure Defender for Resource Manager should be enabled"
+  },
+  "effect-475aae12-b88a-4572-8b36-9b712b2b3a17": {
+    "display_name": "Effect for policy: Auto provisioning of the Log Analytics agent should be enabled on your subscription",
+    "description": "",
+    "deprecated": true,
+    "helper_like": false,
+    "text": "Effect for policy: Auto provisioning of the Log Analytics agent should be enabled on your subscription deprecated"
+  },
+  "effect-4f4f78b8-e367-4b10-a341-d9a4ad5cf1c7": {
+    "display_name": "Effect for policy: Subscriptions should have a contact email address for security issues",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Subscriptions should have a contact email address for security issues"
+  },
+  "effect-6e2593d9-add6-4083-9c9b-4b7d2188c899": {
+    "display_name": "Effect for policy: Email notification for high severity alerts should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Email notification for high severity alerts should be enabled"
+  },
+  "effect-404c3081-a854-4457-ae30-26a93ef643f9": {
+    "display_name": "Effect for policy: Secure transfer to storage accounts should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Secure transfer to storage accounts should be enabled"
+  },
+  "effect-862e97cf-49fc-4a5c-9de4-40d4e2e7c8eb": {
+    "display_name": "Effect for policy: Azure Cosmos DB accounts should have firewall rules",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Azure Cosmos DB accounts should have firewall rules"
+  },
+  "effect-4fa4b6c0-31ca-4c0d-b10d-24b96f62a751": {
+    "display_name": "Effect for policy: Storage account public access should be disallowed",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Storage account public access should be disallowed"
+  },
+  "effect-34c877ad-507e-4c82-993e-3452a6e0ad3c": {
+    "display_name": "Effect for policy: Storage accounts should restrict network access",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Storage accounts should restrict network access"
+  },
+  "effect-2a1a9cdf-e04d-429a-8416-3bfb72a1b26f": {
+    "display_name": "Effect for policy: Storage accounts should restrict network access using virtual network rules",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Storage accounts should restrict network access using virtual network rules"
+  },
+  "effect-c9d007d0-c057-4772-b18c-01e546713bcd": {
+    "display_name": "Effect for policy: Storage accounts should allow access from trusted Microsoft services",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Storage accounts should allow access from trusted Microsoft services"
+  },
+  "effect-4733ea7b-a883-42fe-8cac-97454c2a9e4a": {
+    "display_name": "Effect for policy: Storage accounts should have infrastructure encryption",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Storage accounts should have infrastructure encryption"
+  },
+  "effect-bd876905-5b84-4f73-ab2d-2e7a7c4568d9": {
+    "display_name": "Effect for policy: Machines should be configured to periodically check for missing system updates",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Machines should be configured to periodically check for missing system updates"
+  },
+  "effect-6edd7eda-6dd8-40f7-810d-67160c639cd9": {
+    "display_name": "Effect for policy: Storage accounts should use private link",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Storage accounts should use private link"
+  },
+  "effect-6fac406b-40ca-413b-bf8e-0bf964659c25": {
+    "display_name": "Effect for policy: Storage account should use customer-managed key for encryption",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Storage account should use customer-managed key for encryption"
+  },
+  "effect-a451c1ef-c6ca-483d-87ed-f49761e3ffb5": {
+    "display_name": "Effect for policy: Audit usage of custom RBAC roles",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Audit usage of custom RBAC roles"
+  },
+  "effect-e802a67a-daf5-4436-9ea6-f6d821dd0c5d": {
+    "display_name": "Effect for policy: Enforce SSL connection should be enabled for MySQL database servers",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Enforce SSL connection should be enabled for MySQL database servers"
+  },
+  "effect-58440f8a-10c5-4151-bdce-dfbaad4a20b7": {
+    "display_name": "Effect for policy: CosmosDB accounts should use private link",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: CosmosDB accounts should use private link"
+  },
+  "effect-a6fb4358-5bf4-4ad7-ba82-2cd2f41ce5e9": {
+    "display_name": "Effect for policy: Auditing on SQL server should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Auditing on SQL server should be enabled"
+  },
+  "setting-a6fb4358-5bf4-4ad7-ba82-2cd2f41ce5e9": {
+    "display_name": "Required auditing setting for SQL servers",
+    "description": "",
+    "deprecated": false,
+    "helper_like": true,
+    "text": ""
+  },
+  "effect-0a370ff3-6cab-4e85-8995-295fd854c5b8": {
+    "display_name": "Effect for policy: SQL servers should use customer-managed keys to encrypt data at rest",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: SQL servers should use customer-managed keys to encrypt data at rest"
+  },
+  "effect-ca91455f-eace-4f96-be59-e6e2c35b4816": {
+    "display_name": "Effect for policy: Managed disks should be double encrypted with both platform-managed and customer-managed keys",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Managed disks should be double encrypted with both platform-managed and customer-managed keys"
+  },
+  "effect-5e1de0e3-42cb-4ebc-a86d-61d0c619ca48": {
+    "display_name": "Effect for policy: Public network access should be disabled for PostgreSQL flexible servers",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Public network access should be disabled for PostgreSQL flexible servers"
+  },
+  "effect-24fba194-95d6-48c0-aea7-f65bf859c598": {
+    "display_name": "Effect for policy: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+  },
+  "effect-b52376f7-9612-48a1-81cd-1ffe4b61032c": {
+    "display_name": "Effect for policy: Public network access should be disabled for PostgreSQL servers",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Public network access should be disabled for PostgreSQL servers"
+  },
+  "effect-fe83a0eb-a853-422d-aac2-1bffd182c5d0": {
+    "display_name": "Effect for policy: Storage accounts should have the specified minimum TLS version",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Storage accounts should have the specified minimum TLS version"
+  },
+  "effect-1b8ca024-1d5c-4dec-8995-b1a932b41780": {
+    "display_name": "Effect for policy: Public network access on Azure SQL Database should be disabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Public network access on Azure SQL Database should be disabled"
+  },
+  "effect-ac01ad65-10e5-46df-bdd9-6b0cad13e1d2": {
+    "display_name": "Effect for policy: SQL managed instances should use customer-managed keys to encrypt data at rest",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: SQL managed instances should use customer-managed keys to encrypt data at rest"
+  },
+  "effect-1f314764-cb73-4fc9-b863-8eca98ac36e9": {
+    "display_name": "Effect for policy: An Azure Active Directory administrator should be provisioned for SQL servers",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An Azure Active Directory administrator should be provisioned for SQL servers"
+  },
+  "effect-17k78e20-9358-41c9-923c-fb736d382a12": {
+    "display_name": "Effect for policy: Transparent Data Encryption on SQL databases should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Transparent Data Encryption on SQL databases should be enabled"
+  },
+  "effect-89099bee-89e0-4b26-a5f4-165451757743": {
+    "display_name": "Effect for policy: SQL servers should be configured with 90 days auditing retention or higher.",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: SQL servers should be configured with 90 days auditing retention or higher."
+  },
+  "effect-abfb4388-5bf4-4ad7-ba82-2cd2f41ceae9": {
+    "display_name": "Effect for policy: Advanced data security should be enabled on your SQL servers",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Advanced data security should be enabled on your SQL servers"
+  },
+  "effect-abfb7388-5bf4-4ad7-ba99-2cd2f41cebb9": {
+    "display_name": "Effect for policy: Advanced data security should be enabled on SQL Managed Instance",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Advanced data security should be enabled on SQL Managed Instance"
+  },
+  "effect-ef2a8f2a-b3d9-49cd-a8a8-9a3aaaf647d9": {
+    "display_name": "Effect for policy: Vulnerability assessment should be enabled on your SQL servers",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Vulnerability assessment should be enabled on your SQL servers"
+  },
+  "effect-1b7aa243-30e4-4c9e-bca8-d0d3022b634a": {
+    "display_name": "Effect for policy: Vulnerability assessment should be enabled on SQL Managed Instance",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Vulnerability assessment should be enabled on SQL Managed Instance"
+  },
+  "effect-d158790f-bfb0-486c-8631-2dc6b4e8e6af": {
+    "display_name": "Effect for policy: Enforce SSL connection should be enabled for PostgreSQL database servers",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Enforce SSL connection should be enabled for PostgreSQL database servers"
+  },
+  "effect-eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d": {
+    "display_name": "Effect for policy: Log checkpoints should be enabled for PostgreSQL database servers",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Log checkpoints should be enabled for PostgreSQL database servers"
+  },
+  "effect-eb6f77b9-bd53-4e35-a23d-7f65d5f0e442": {
+    "display_name": "Effect for policy: Log connections should be enabled for PostgreSQL database servers",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Log connections should be enabled for PostgreSQL database servers"
+  },
+  "effect-eb6f77b9-bd53-4e35-a23d-7f65d5f0e446": {
+    "display_name": "Effect for policy: Disconnections should be logged for PostgreSQL database servers.",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Disconnections should be logged for PostgreSQL database servers."
+  },
+  "effect-5345bb39-67dc-4960-a1bf-427e16b9a0bd": {
+    "display_name": "Effect for policy: Connection throttling should be enabled for PostgreSQL database servers",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Connection throttling should be enabled for PostgreSQL database servers"
+  },
+  "effect-cf820ca0-f99e-4f3e-84fb-66e913812d21": {
+    "display_name": "Effect for policy: Resource logs in Key Vault should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Resource logs in Key Vault should be enabled"
+  },
+  "requiredRetentionDays": {
+    "display_name": "Required retention period (days) for resource logs",
+    "description": "",
+    "deprecated": false,
+    "helper_like": true,
+    "text": ""
+  },
+  "effect-91a78b24-f231-4a8a-8da9-02c35b2b6510": {
+    "display_name": "Effect for policy: Resource logs in App Services should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Resource logs in App Services should be enabled"
+  },
+  "effect-428256e6-1fac-4f48-a757-df34c2b3336d": {
+    "display_name": "Effect for policy: Resource logs in Batch accounts should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Resource logs in Batch accounts should be enabled"
+  },
+  "effect-057ef27e-665e-4328-8ea3-04b3122bd9fb": {
+    "display_name": "Effect for policy: Resource logs in Azure Data Lake Store should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Resource logs in Azure Data Lake Store should be enabled"
+  },
+  "effect-c95c74d9-38fe-4f0d-af86-0c7d626a315c": {
+    "display_name": "Effect for policy: Resource logs in Data Lake Analytics should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Resource logs in Data Lake Analytics should be enabled"
+  },
+  "effect-83a214f7-d01a-484b-91a9-ed54470c9a6a": {
+    "display_name": "Effect for policy: Resource logs in Event Hub should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Resource logs in Event Hub should be enabled"
+  },
+  "effect-383856f8-de7f-44a2-81fc-e5135b5c2aa4": {
+    "display_name": "Effect for policy: Resource logs in IoT Hub should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Resource logs in IoT Hub should be enabled"
+  },
+  "effect-34f95f76-5386-4de7-b824-0d8478470c9d": {
+    "display_name": "Effect for policy: Resource logs in Logic Apps should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Resource logs in Logic Apps should be enabled"
+  },
+  "effect-b4330a05-a843-4bc8-bf9a-cacce50c67f4": {
+    "display_name": "Effect for policy: Resource logs in Search services should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Resource logs in Search services should be enabled"
+  },
+  "effect-f8d36e2f-389b-4ee4-898d-21aeb69a0f45": {
+    "display_name": "Effect for policy: Resource logs in Service Bus should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Resource logs in Service Bus should be enabled"
+  },
+  "effect-f9be5368-9bf5-4b84-9e0a-7850da98bb46": {
+    "display_name": "Effect for policy: Resource logs in Azure Stream Analytics should be enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Resource logs in Azure Stream Analytics should be enabled"
+  },
+  "effect-fbb99e8e-e444-4da0-9ff1-75c92f5a85b2": {
+    "display_name": "Effect for policy: Storage account containing the container with activity logs must be encrypted with BYOK",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Storage account containing the container with activity logs must be encrypted with BYOK"
+  },
+  "effect-27960feb-a23c-4577-8d36-ef8b5f35e0be": {
+    "display_name": "Effect for policy: All flow log resources should be in enabled state",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: All flow log resources should be in enabled state"
+  },
+  "effect-c251913d-7d24-4958-af87-478ed3b9ba41": {
+    "display_name": "Effect for policy: Flow logs should be configured for every network security group",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Flow logs should be configured for every network security group"
+  },
+  "effect-4c3c6c5f-0d47-4402-99b8-aa543dd8bcee": {
+    "display_name": "Effect for policy: Flow logs should be configured for every virtual network",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Flow logs should be configured for every virtual network"
+  },
+  "effect-c5447c04-a4d7-4ba8-a263-c9ee321a6858-MicrosoftAuthorization-policyAssignments-write": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Policy operations (Microsoft.Authorization/policyAssignments/write)",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Policy operations (Microsoft.Authorization/policyAssignments/write)"
+  },
+  "effect-c5447c04-a4d7-4ba8-a263-c9ee321a6858-MicrosoftAuthorization-policyAssignments-delete": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Policy operations (Microsoft.Authorization/policyAssignments/delete)",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Policy operations (Microsoft.Authorization/policyAssignments/delete)"
+  },
+  "effect-b954148f-4c11-4c38-8221-be76711e194a-MicrosoftNetwork-networkSecurityGroups-write": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Network/networkSecurityGroups/write)",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Network/networkSecurityGroups/write)"
+  },
+  "effect-b954148f-4c11-4c38-8221-be76711e194a-MicrosoftNetwork-networkSecurityGroups-delete": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Network/networkSecurityGroups/delete)",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Network/networkSecurityGroups/delete)"
+  },
+  "effect-b954148f-4c11-4c38-8221-be76711e194a-MicrosoftNetwork-networkSecurityGroups-securityRules-write": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Network/networkSecurityGroups/securityRules/write)",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Network/networkSecurityGroups/securityRules/write)"
+  },
+  "effect-b954148f-4c11-4c38-8221-be76711e194a-MicrosoftNetwork-networkSecurityGroups-securityRules-delete": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Network/networkSecurityGroups/securityRules/delete)",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Network/networkSecurityGroups/securityRules/delete)"
+  },
+  "effect-b954148f-4c11-4c38-8221-be76711e194a-MicrosoftSql-servers-firewallRules-write": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Sql/servers/firewallRules/write)",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Sql/servers/firewallRules/write)"
+  },
+  "effect-b954148f-4c11-4c38-8221-be76711e194a-MicrosoftSql-servers-firewallRules-delete": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Sql/servers/firewallRules/delete)",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Sql/servers/firewallRules/delete)"
+  },
+  "effect-b954148f-4c11-4c38-8221-be76711e194a-MicrosoftClassicNetwork-networkSecurityGroups-write": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.ClassicNetwork/networkSecurityGroups/write)",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.ClassicNetwork/networkSecurityGroups/write)"
+  },
+  "effect-b954148f-4c11-4c38-8221-be76711e194a-MicrosoftClassicNetwork-networkSecurityGroups-delete": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.ClassicNetwork/networkSecurityGroups/delete)",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.ClassicNetwork/networkSecurityGroups/delete)"
+  },
+  "effect-b954148f-4c11-4c38-8221-be76711e194a-MicrosoftClassicNetwork-networkSecurityGroups-securityRules-write": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.ClassicNetwork/networkSecurityGroups/securityRules/write)",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.ClassicNetwork/networkSecurityGroups/securityRules/write)"
+  },
+  "effect-b954148f-4c11-4c38-8221-be76711e194a-MicrosoftClassicNetwork-networkSecurityGroups-securityRules-delete": {
+    "display_name": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.ClassicNetwork/networkSecurityGroups/securityRules/delete)",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.ClassicNetwork/networkSecurityGroups/securityRules/delete)"
+  },
+  "effect-22730e10-96f6-4aac-ad84-9383d35b5917": {
+    "display_name": "Effect for policy: Management ports should be closed on your virtual machines",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Management ports should be closed on your virtual machines"
+  },
+  "resourceGroupName-b6e2945c-0b7b-40f5-9233-7a5323b5cdc6": {
+    "display_name": "Name of the resource group for Network Watcher",
+    "description": "Name of the resource group where Network Watchers are located",
+    "deprecated": false,
+    "helper_like": true,
+    "text": ""
+  },
+  "effect-0961003e-5a0a-4549-abde-af6a37f2724d": {
+    "display_name": "Effect for policy: Virtual machines should encrypt temp disks, caches, and data flows between Compute and Storage resources",
+    "description": "",
+    "deprecated": true,
+    "helper_like": false,
+    "text": "Effect for policy: Virtual machines should encrypt temp disks, caches, and data flows between Compute and Storage resources deprecated"
+  },
+  "effect-c0e996f8-39cf-4af9-9f45-83fbde810432": {
+    "display_name": "Effect for policy: Only approved VM extensions should be installed",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Only approved VM extensions should be installed"
+  },
+  "approvedExtensions-c0e996f8-39cf-4af9-9f45-83fbde810432": {
+    "display_name": "List of virtual machine extensions that are approved for use",
+    "description": "A semicolon-separated list of virtual machine extensions; to see a complete list of extensions, use the Azure PowerShell command Get-AzVMExtensionImage",
+    "deprecated": false,
+    "helper_like": true,
+    "text": ""
+  },
+  "effect-1f7c564c-0a90-4d44-b7e1-9d456cffaee8": {
+    "display_name": "Effect for policy: Endpoint protection should be installed on your machines",
+    "description": "",
+    "deprecated": true,
+    "helper_like": false,
+    "text": "Effect for policy: Endpoint protection should be installed on your machines deprecated"
+  },
+  "effect-152b15f7-8e1f-4c1f-ab71-8c010ba5dbc0": {
+    "display_name": "Effect for policy: Keys should have expiration dates set",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Keys should have expiration dates set"
+  },
+  "effect-98728c90-32c7-4049-8429-847dc0f4fe37": {
+    "display_name": "Effect for policy: Secrets should have expiration dates set",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Secrets should have expiration dates set"
+  },
+  "effect-0b60c0b2-2dc2-4e1c-b5c9-abbed971de53": {
+    "display_name": "Effect for policy: Key vault should have purge protection enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Key vault should have purge protection enabled"
+  },
+  "effect-1e66c121-a66a-4b1f-9b83-0fd99bf0fc2d": {
+    "display_name": "Effect for policy: Key vaults should have soft delete enabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Key vaults should have soft delete enabled"
+  },
+  "effect-12d4fa5e-1f9f-4c21-97a9-b99b3c6611b5": {
+    "display_name": "Effect for policy: Azure Key Vault should use RBAC permission model",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Azure Key Vault should use RBAC permission model"
+  },
+  "audit_effect-a6abeaec-4d90-4a02-805f-6b26c4d3fbe9": {
+    "display_name": "Audit effect for policy: Azure Key Vaults should use private link",
+    "description": "",
+    "deprecated": false,
+    "helper_like": true,
+    "text": ""
+  },
+  "effect-d8cf8476-a2ec-4916-896e-992351803c44": {
+    "display_name": "Effect for policy: Keys should have a rotation policy ensuring that their rotation is scheduled within the specified number of days after creation.",
+    "description": "",
+    "deprecated": true,
+    "helper_like": false,
+    "text": "Effect for policy: Keys should have a rotation policy ensuring that their rotation is scheduled within the specified number of days after creation. deprecated"
+  },
+  "maximumDaysToRotate-d8cf8476-a2ec-4916-896e-992351803c44": {
+    "display_name": "The maximum days to rotate Key",
+    "description": "",
+    "deprecated": true,
+    "helper_like": true,
+    "text": ""
+  },
+  "effect-c75248c1-ea1d-4a9c-8fc9-29a6aabd5da8": {
+    "display_name": "Effect for policy: Authentication should be enabled on your Function app",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Authentication should be enabled on your Function app"
+  },
+  "effect-5450f5bd-9c72-4390-a9c4-a7aba4edfdd2": {
+    "display_name": "Effect for policy: Cosmos DB database accounts should have local authentication methods disabled",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Cosmos DB database accounts should have local authentication methods disabled"
+  },
+  "effect-95bccee9-a7f8-4bec-9ee9-62c3473701fc": {
+    "display_name": "Effect for policy: Authentication should be enabled on your web app",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Authentication should be enabled on your web app"
+  },
+  "effect-a4af4a39-4135-47fb-b175-47fbdf85311d": {
+    "display_name": "Effect for policy: Web Application should only be accessible over HTTPS",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Web Application should only be accessible over HTTPS"
+  },
+  "effect-f9d614c5-c173-4d56-95a7-b4437057d193": {
+    "display_name": "Effect for policy: Latest TLS version should be used in your Function App",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Latest TLS version should be used in your Function App"
+  },
+  "effect-f0e6e85b-9b9f-4a4b-b67b-f730d42f1b0b": {
+    "display_name": "Effect for policy: Latest TLS version should be used in your Web App",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Latest TLS version should be used in your Web App"
+  },
+  "effect-eaebaea7-8013-4ceb-9d14-7eb32271373c": {
+    "display_name": "Effect for policy: Ensure Function app has 'Client Certificates (Incoming client certificates)' set to 'On'",
+    "description": "",
+    "deprecated": true,
+    "helper_like": false,
+    "text": "Effect for policy: Ensure Function app has 'Client Certificates (Incoming client certificates)' set to 'On' deprecated"
+  },
+  "effect-5bb220d9-2698-4ee4-8404-b9c30c9df609": {
+    "display_name": "Effect for policy: Ensure WEB app has 'Client Certificates (Incoming client certificates)' set to 'On'",
+    "description": "",
+    "deprecated": true,
+    "helper_like": false,
+    "text": "Effect for policy: Ensure WEB app has 'Client Certificates (Incoming client certificates)' set to 'On' deprecated"
+  },
+  "effect-0da106f2-4ca3-48e8-bc85-c638fe6aea8f": {
+    "display_name": "Effect for policy: Managed identity should be used in your Function App",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Managed identity should be used in your Function App"
+  },
+  "effect-2b9ad585-36bc-4615-b300-fd4435808332": {
+    "display_name": "Effect for policy: Managed identity should be used in your Web App",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Managed identity should be used in your Web App"
+  },
+  "effect-f466b2a6-823d-470d-8ea5-b031e72d79ae": {
+    "display_name": "Effect for policy: App Service app slots that use PHP should use a specified 'PHP version'",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: App Service app slots that use PHP should use a specified 'PHP version'"
+  },
+  "LinuxPHPVersion": {
+    "display_name": "Specify a supported PHP version for App Service",
+    "description": "",
+    "deprecated": false,
+    "helper_like": true,
+    "text": ""
+  },
+  "effect-7261b898-8a84-4db8-9e04-18527132abb3": {
+    "display_name": "Effect for policy: App Service apps that use PHP should use a specified 'PHP version'",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: App Service apps that use PHP should use a specified 'PHP version'"
+  },
+  "effect-9c014953-ef68-4a98-82af-fd0f6b2306c8": {
+    "display_name": "Effect for policy: App Service app slots that use Python should use a specified 'Python version'",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: App Service app slots that use Python should use a specified 'Python version'"
+  },
+  "LinuxPythonVersion": {
+    "display_name": "Linux Python version",
+    "description": "",
+    "deprecated": false,
+    "helper_like": true,
+    "text": ""
+  },
+  "effect-7008174a-fd10-4ef0-817e-fc820a951d73": {
+    "display_name": "Effect for policy: App Service apps that use Python should use a specified 'Python version'",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: App Service apps that use Python should use a specified 'Python version'"
+  },
+  "effect-e1d1b522-02b0-4d18-a04f-5ab62d20445f": {
+    "display_name": "Effect for policy: Function app slots that use Java should use a specified 'Java version'",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Function app slots that use Java should use a specified 'Java version'"
+  },
+  "LinuxJavaVersion": {
+    "display_name": "Linux Java version",
+    "description": "",
+    "deprecated": false,
+    "helper_like": true,
+    "text": ""
+  },
+  "effect-9d0b6ea4-93e2-4578-bf2f-6bb17d22b4bc": {
+    "display_name": "Effect for policy: Function apps that use Java should use a specified 'Java version'",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Function apps that use Java should use a specified 'Java version'"
+  },
+  "effect-e2c1c086-2d84-4019-bff3-c44ccd95113c": {
+    "display_name": "Effect for policy: Function apps should use latest 'HTTP Version'",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Function apps should use latest 'HTTP Version'"
+  },
+  "effect-8c122334-9d20-4eb8-89ea-ac9a705b74ae": {
+    "display_name": "Effect for policy: App Service apps should use latest 'HTTP Version'",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: App Service apps should use latest 'HTTP Version'"
+  },
+  "effect-399b2637-a50f-4f95-96f8-3a145476eb15": {
+    "display_name": "Effect for policy: Function apps should require FTPS only",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: Function apps should require FTPS only"
+  },
+  "effect-4d24b6d4-5e53-4a4f-a7f4-618fa573ee4b": {
+    "display_name": "Effect for policy: App Service apps should require FTPS only",
+    "description": "",
+    "deprecated": false,
+    "helper_like": false,
+    "text": "Effect for policy: App Service apps should require FTPS only"
+  }
+}

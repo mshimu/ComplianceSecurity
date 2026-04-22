@@ -1,0 +1,1599 @@
+[
+  {
+    "policy_guid": "5e1de0e3-42cb-4ebc-a86d-61d0c619ca48",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/5e1de0e3-42cb-4ebc-a86d-61d0c619ca48",
+    "policy_definition_reference_id": "5e1de0e3-42cb-4ebc-a86d-61d0c619ca48",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.3.7"
+    ],
+    "cis_ids": [
+      "4.3.7"
+    ],
+    "parameter_keys": [
+      "effect-5e1de0e3-42cb-4ebc-a86d-61d0c619ca48"
+    ],
+    "text": "Effect for policy: Public network access should be disabled for PostgreSQL flexible servers"
+  },
+  {
+    "policy_guid": "feedbf84-6b99-488c-acc2-71c829aa5ffc",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/feedbf84-6b99-488c-acc2-71c829aa5ffc",
+    "policy_definition_reference_id": "feedbf84-6b99-488c-acc2-71c829aa5ffc",
+    "definition_version": "4.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.2.5"
+    ],
+    "cis_ids": [
+      "4.2.5"
+    ],
+    "parameter_keys": [
+      "effect-feedbf84-6b99-488c-acc2-71c829aa5ffc"
+    ],
+    "text": "Effect for policy: SQL databases should have vulnerability findings resolved"
+  },
+  {
+    "policy_guid": "ca91455f-eace-4f96-be59-e6e2c35b4816",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/ca91455f-eace-4f96-be59-e6e2c35b4816",
+    "policy_definition_reference_id": "ca91455f-eace-4f96-be59-e6e2c35b4816",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_7.4"
+    ],
+    "cis_ids": [
+      "7.4"
+    ],
+    "parameter_keys": [
+      "effect-ca91455f-eace-4f96-be59-e6e2c35b4816"
+    ],
+    "text": "Effect for policy: Managed disks should be double encrypted with both platform-managed and customer-managed keys"
+  },
+  {
+    "policy_guid": "3b980d31-7904-4bb7-8575-5665739a8052",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/3b980d31-7904-4bb7-8575-5665739a8052",
+    "policy_definition_reference_id": "3b980d31-7904-4bb7-8575-5665739a8052-0",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.1.2"
+    ],
+    "cis_ids": [
+      "5.1.2"
+    ],
+    "parameter_keys": [
+      "effect-3b980d31-7904-4bb7-8575-5665739a8052",
+      "operationName"
+    ],
+    "text": "Effect for policy: An activity log alert should exist for specific Security operations"
+  },
+  {
+    "policy_guid": "a451c1ef-c6ca-483d-87ed-f49761e3ffb5",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/a451c1ef-c6ca-483d-87ed-f49761e3ffb5",
+    "policy_definition_reference_id": "a451c1ef-c6ca-483d-87ed-f49761e3ffb5",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_1.23"
+    ],
+    "cis_ids": [
+      "1.23"
+    ],
+    "parameter_keys": [
+      "effect-a451c1ef-c6ca-483d-87ed-f49761e3ffb5"
+    ],
+    "text": "Effect for policy: Audit usage of custom RBAC roles"
+  },
+  {
+    "policy_guid": "fe83a0eb-a853-422d-aac2-1bffd182c5d0",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/fe83a0eb-a853-422d-aac2-1bffd182c5d0",
+    "policy_definition_reference_id": "fe83a0eb-a853-422d-aac2-1bffd182c5d0",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_3.15"
+    ],
+    "cis_ids": [
+      "3.15"
+    ],
+    "parameter_keys": [
+      "effect-fe83a0eb-a853-422d-aac2-1bffd182c5d0"
+    ],
+    "text": "Effect for policy: Storage accounts should have the specified minimum TLS version"
+  },
+  {
+    "policy_guid": "e802a67a-daf5-4436-9ea6-f6d821dd0c5d",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/e802a67a-daf5-4436-9ea6-f6d821dd0c5d",
+    "policy_definition_reference_id": "e802a67a-daf5-4436-9ea6-f6d821dd0c5d",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.4.1"
+    ],
+    "cis_ids": [
+      "4.4.1"
+    ],
+    "parameter_keys": [
+      "effect-e802a67a-daf5-4436-9ea6-f6d821dd0c5d"
+    ],
+    "text": "Effect for policy: Enforce SSL connection should be enabled for MySQL database servers"
+  },
+  {
+    "policy_guid": "24fba194-95d6-48c0-aea7-f65bf859c598",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/24fba194-95d6-48c0-aea7-f65bf859c598",
+    "policy_definition_reference_id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.3.8"
+    ],
+    "cis_ids": [
+      "4.3.8"
+    ],
+    "parameter_keys": [
+      "effect-24fba194-95d6-48c0-aea7-f65bf859c598"
+    ],
+    "text": "Effect for policy: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+  },
+  {
+    "policy_guid": "1b8ca024-1d5c-4dec-8995-b1a932b41780",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/1b8ca024-1d5c-4dec-8995-b1a932b41780",
+    "policy_definition_reference_id": "1b8ca024-1d5c-4dec-8995-b1a932b41780",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.1.2"
+    ],
+    "cis_ids": [
+      "4.1.2"
+    ],
+    "parameter_keys": [
+      "effect-1b8ca024-1d5c-4dec-8995-b1a932b41780"
+    ],
+    "text": "Effect for policy: Public network access on Azure SQL Database should be disabled"
+  },
+  {
+    "policy_guid": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/b52376f7-9612-48a1-81cd-1ffe4b61032c",
+    "policy_definition_reference_id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.3.7"
+    ],
+    "cis_ids": [
+      "4.3.7"
+    ],
+    "parameter_keys": [
+      "effect-b52376f7-9612-48a1-81cd-1ffe4b61032c"
+    ],
+    "text": "Effect for policy: Public network access should be disabled for PostgreSQL servers"
+  },
+  {
+    "policy_guid": "e9ac8f8e-ce22-4355-8f04-99b911d6be52",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/e9ac8f8e-ce22-4355-8f04-99b911d6be52",
+    "policy_definition_reference_id": "e9ac8f8e-ce22-4355-8f04-99b911d6be52",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_1.5"
+    ],
+    "cis_ids": [
+      "1.5"
+    ],
+    "parameter_keys": [
+      "effect-e9ac8f8e-ce22-4355-8f04-99b911d6be52"
+    ],
+    "text": "Effect for policy: External accounts with read permissions should be removed from your subscription"
+  },
+  {
+    "policy_guid": "94e1c2ac-cbbe-4cac-a2b5-389c812dee87",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/94e1c2ac-cbbe-4cac-a2b5-389c812dee87",
+    "policy_definition_reference_id": "94e1c2ac-cbbe-4cac-a2b5-389c812dee87",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_1.5"
+    ],
+    "cis_ids": [
+      "1.5"
+    ],
+    "parameter_keys": [
+      "effect-94e1c2ac-cbbe-4cac-a2b5-389c812dee87"
+    ],
+    "text": "Effect for policy: External accounts with write permissions should be removed from your subscription"
+  },
+  {
+    "policy_guid": "339353f6-2387-4a45-abe4-7f529d121046",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/339353f6-2387-4a45-abe4-7f529d121046",
+    "policy_definition_reference_id": "339353f6-2387-4a45-abe4-7f529d121046",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_1.5"
+    ],
+    "cis_ids": [
+      "1.5"
+    ],
+    "parameter_keys": [
+      "effect-339353f6-2387-4a45-abe4-7f529d121046"
+    ],
+    "text": "Effect for policy: External accounts with owner permissions should be removed from your subscription"
+  },
+  {
+    "policy_guid": "4da35fc9-c9e7-4960-aec9-797fe7d9051d",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/4da35fc9-c9e7-4960-aec9-797fe7d9051d",
+    "policy_definition_reference_id": "4da35fc9-c9e7-4960-aec9-797fe7d9051d",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.1"
+    ],
+    "cis_ids": [
+      "2.1.1"
+    ],
+    "parameter_keys": [
+      "effect-4da35fc9-c9e7-4960-aec9-797fe7d9051d"
+    ],
+    "text": "Effect for policy: Azure Defender for servers should be enabled"
+  },
+  {
+    "policy_guid": "2913021d-f2fd-4f3d-b958-22354e2bdbcb",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/2913021d-f2fd-4f3d-b958-22354e2bdbcb",
+    "policy_definition_reference_id": "2913021d-f2fd-4f3d-b958-22354e2bdbcb",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.2"
+    ],
+    "cis_ids": [
+      "2.1.2"
+    ],
+    "parameter_keys": [
+      "effect-2913021d-f2fd-4f3d-b958-22354e2bdbcb"
+    ],
+    "text": "Effect for policy: Azure Defender for App Service should be enabled"
+  },
+  {
+    "policy_guid": "0a9fbe0d-c5c4-4da8-87d8-f4fd77338835",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/0a9fbe0d-c5c4-4da8-87d8-f4fd77338835",
+    "policy_definition_reference_id": "0a9fbe0d-c5c4-4da8-87d8-f4fd77338835",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.3",
+      "CIS_Azure_2.0.0_2.1.6"
+    ],
+    "cis_ids": [
+      "2.1.3",
+      "2.1.6"
+    ],
+    "parameter_keys": [
+      "effect-0a9fbe0d-c5c4-4da8-87d8-f4fd77338835"
+    ],
+    "text": "Effect for policy: Azure Defender for open-source relational databases should be enabled"
+  },
+  {
+    "policy_guid": "7fe3b40f-802b-4cdd-8bd4-fd799c948cc2",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/7fe3b40f-802b-4cdd-8bd4-fd799c948cc2",
+    "policy_definition_reference_id": "7fe3b40f-802b-4cdd-8bd4-fd799c948cc2",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.3",
+      "CIS_Azure_2.0.0_2.1.4"
+    ],
+    "cis_ids": [
+      "2.1.3",
+      "2.1.4"
+    ],
+    "parameter_keys": [
+      "effect-7fe3b40f-802b-4cdd-8bd4-fd799c948cc2"
+    ],
+    "text": "Effect for policy: Azure Defender for Azure SQL Database servers should be enabled"
+  },
+  {
+    "policy_guid": "6581d072-105e-4418-827f-bd446d56421b",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/6581d072-105e-4418-827f-bd446d56421b",
+    "policy_definition_reference_id": "6581d072-105e-4418-827f-bd446d56421b",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.3",
+      "CIS_Azure_2.0.0_2.1.5"
+    ],
+    "cis_ids": [
+      "2.1.3",
+      "2.1.5"
+    ],
+    "parameter_keys": [
+      "effect-6581d072-105e-4418-827f-bd446d56421b"
+    ],
+    "text": "Effect for policy: Azure Defender for SQL servers on machines should be enabled"
+  },
+  {
+    "policy_guid": "640d2586-54d2-465f-877f-9ffc1d2109f4",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/640d2586-54d2-465f-877f-9ffc1d2109f4",
+    "policy_definition_reference_id": "640d2586-54d2-465f-877f-9ffc1d2109f4",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.7"
+    ],
+    "cis_ids": [
+      "2.1.7"
+    ],
+    "parameter_keys": [
+      "effect-640d2586-54d2-465f-877f-9ffc1d2109f4"
+    ],
+    "text": "Effect for policy: Microsoft Defender for Storage should be enabled"
+  },
+  {
+    "policy_guid": "1c988dd6-ade4-430f-a608-2a3e5b0a6d38",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/1c988dd6-ade4-430f-a608-2a3e5b0a6d38",
+    "policy_definition_reference_id": "1c988dd6-ade4-430f-a608-2a3e5b0a6d38",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.8",
+      "CIS_Azure_2.0.0_2.1.17"
+    ],
+    "cis_ids": [
+      "2.1.8",
+      "2.1.17"
+    ],
+    "parameter_keys": [
+      "effect-1c988dd6-ade4-430f-a608-2a3e5b0a6d38"
+    ],
+    "text": "Effect for policy: Microsoft Defender for Containers should be enabled"
+  },
+  {
+    "policy_guid": "adbe85b5-83e6-4350-ab58-bf3a4f736e5e",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/adbe85b5-83e6-4350-ab58-bf3a4f736e5e",
+    "policy_definition_reference_id": "adbe85b5-83e6-4350-ab58-bf3a4f736e5e",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.3",
+      "CIS_Azure_2.0.0_2.1.9"
+    ],
+    "cis_ids": [
+      "2.1.3",
+      "2.1.9"
+    ],
+    "parameter_keys": [
+      "effect-adbe85b5-83e6-4350-ab58-bf3a4f736e5e"
+    ],
+    "text": "Effect for policy: Microsoft Defender for Azure Cosmos DB should be enabled"
+  },
+  {
+    "policy_guid": "0e6763cc-5078-4e64-889d-ff4d9a839047",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/0e6763cc-5078-4e64-889d-ff4d9a839047",
+    "policy_definition_reference_id": "0e6763cc-5078-4e64-889d-ff4d9a839047",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.10"
+    ],
+    "cis_ids": [
+      "2.1.10"
+    ],
+    "parameter_keys": [
+      "effect-0e6763cc-5078-4e64-889d-ff4d9a839047"
+    ],
+    "text": "Effect for policy: Azure Defender for Key Vault should be enabled"
+  },
+  {
+    "policy_guid": "c3d20c29-b36d-48fe-808b-99a87530ad99",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/c3d20c29-b36d-48fe-808b-99a87530ad99",
+    "policy_definition_reference_id": "c3d20c29-b36d-48fe-808b-99a87530ad99",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.12"
+    ],
+    "cis_ids": [
+      "2.1.12"
+    ],
+    "parameter_keys": [
+      "effect-c3d20c29-b36d-48fe-808b-99a87530ad99"
+    ],
+    "text": "Effect for policy: Azure Defender for Resource Manager should be enabled"
+  },
+  {
+    "policy_guid": "bd876905-5b84-4f73-ab2d-2e7a7c4568d9",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/bd876905-5b84-4f73-ab2d-2e7a7c4568d9",
+    "policy_definition_reference_id": "bd876905-5b84-4f73-ab2d-2e7a7c4568d9",
+    "definition_version": "3.*.*-preview",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.13"
+    ],
+    "cis_ids": [
+      "2.1.13"
+    ],
+    "parameter_keys": [
+      "effect-bd876905-5b84-4f73-ab2d-2e7a7c4568d9"
+    ],
+    "text": "Effect for policy: Machines should be configured to periodically check for missing system updates"
+  },
+  {
+    "policy_guid": "4f4f78b8-e367-4b10-a341-d9a4ad5cf1c7",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/4f4f78b8-e367-4b10-a341-d9a4ad5cf1c7",
+    "policy_definition_reference_id": "4f4f78b8-e367-4b10-a341-d9a4ad5cf1c7",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.19"
+    ],
+    "cis_ids": [
+      "2.1.19"
+    ],
+    "parameter_keys": [
+      "effect-4f4f78b8-e367-4b10-a341-d9a4ad5cf1c7"
+    ],
+    "text": "Effect for policy: Subscriptions should have a contact email address for security issues"
+  },
+  {
+    "policy_guid": "6e2593d9-add6-4083-9c9b-4b7d2188c899",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/6e2593d9-add6-4083-9c9b-4b7d2188c899",
+    "policy_definition_reference_id": "6e2593d9-add6-4083-9c9b-4b7d2188c899",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_2.1.20"
+    ],
+    "cis_ids": [
+      "2.1.20"
+    ],
+    "parameter_keys": [
+      "effect-6e2593d9-add6-4083-9c9b-4b7d2188c899"
+    ],
+    "text": "Effect for policy: Email notification for high severity alerts should be enabled"
+  },
+  {
+    "policy_guid": "404c3081-a854-4457-ae30-26a93ef643f9",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/404c3081-a854-4457-ae30-26a93ef643f9",
+    "policy_definition_reference_id": "404c3081-a854-4457-ae30-26a93ef643f9",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_3.1"
+    ],
+    "cis_ids": [
+      "3.1"
+    ],
+    "parameter_keys": [
+      "effect-404c3081-a854-4457-ae30-26a93ef643f9"
+    ],
+    "text": "Effect for policy: Secure transfer to storage accounts should be enabled"
+  },
+  {
+    "policy_guid": "4733ea7b-a883-42fe-8cac-97454c2a9e4a",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/4733ea7b-a883-42fe-8cac-97454c2a9e4a",
+    "policy_definition_reference_id": "4733ea7b-a883-42fe-8cac-97454c2a9e4a",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_3.2"
+    ],
+    "cis_ids": [
+      "3.2"
+    ],
+    "parameter_keys": [
+      "effect-4733ea7b-a883-42fe-8cac-97454c2a9e4a"
+    ],
+    "text": "Effect for policy: Storage accounts should have infrastructure encryption"
+  },
+  {
+    "policy_guid": "34c877ad-507e-4c82-993e-3452a6e0ad3c",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/34c877ad-507e-4c82-993e-3452a6e0ad3c",
+    "policy_definition_reference_id": "34c877ad-507e-4c82-993e-3452a6e0ad3c",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_3.8"
+    ],
+    "cis_ids": [
+      "3.8"
+    ],
+    "parameter_keys": [
+      "effect-34c877ad-507e-4c82-993e-3452a6e0ad3c"
+    ],
+    "text": "Effect for policy: Storage accounts should restrict network access"
+  },
+  {
+    "policy_guid": "2a1a9cdf-e04d-429a-8416-3bfb72a1b26f",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/2a1a9cdf-e04d-429a-8416-3bfb72a1b26f",
+    "policy_definition_reference_id": "2a1a9cdf-e04d-429a-8416-3bfb72a1b26f",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_3.8"
+    ],
+    "cis_ids": [
+      "3.8"
+    ],
+    "parameter_keys": [
+      "effect-2a1a9cdf-e04d-429a-8416-3bfb72a1b26f"
+    ],
+    "text": "Effect for policy: Storage accounts should restrict network access using virtual network rules"
+  },
+  {
+    "policy_guid": "c9d007d0-c057-4772-b18c-01e546713bcd",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/c9d007d0-c057-4772-b18c-01e546713bcd",
+    "policy_definition_reference_id": "c9d007d0-c057-4772-b18c-01e546713bcd",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_3.9"
+    ],
+    "cis_ids": [
+      "3.9"
+    ],
+    "parameter_keys": [
+      "effect-c9d007d0-c057-4772-b18c-01e546713bcd"
+    ],
+    "text": "Effect for policy: Storage accounts should allow access from trusted Microsoft services"
+  },
+  {
+    "policy_guid": "6edd7eda-6dd8-40f7-810d-67160c639cd9",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/6edd7eda-6dd8-40f7-810d-67160c639cd9",
+    "policy_definition_reference_id": "6edd7eda-6dd8-40f7-810d-67160c639cd9",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_3.10"
+    ],
+    "cis_ids": [
+      "3.10"
+    ],
+    "parameter_keys": [
+      "effect-6edd7eda-6dd8-40f7-810d-67160c639cd9"
+    ],
+    "text": "Effect for policy: Storage accounts should use private link"
+  },
+  {
+    "policy_guid": "6fac406b-40ca-413b-bf8e-0bf964659c25",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/6fac406b-40ca-413b-bf8e-0bf964659c25",
+    "policy_definition_reference_id": "6fac406b-40ca-413b-bf8e-0bf964659c25",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_3.12"
+    ],
+    "cis_ids": [
+      "3.12"
+    ],
+    "parameter_keys": [
+      "effect-6fac406b-40ca-413b-bf8e-0bf964659c25"
+    ],
+    "text": "Effect for policy: Storage account should use customer-managed key for encryption"
+  },
+  {
+    "policy_guid": "a6fb4358-5bf4-4ad7-ba82-2cd2f41ce5e9",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/a6fb4358-5bf4-4ad7-ba82-2cd2f41ce5e9",
+    "policy_definition_reference_id": "a6fb4358-5bf4-4ad7-ba82-2cd2f41ce5e9",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.1.1"
+    ],
+    "cis_ids": [
+      "4.1.1"
+    ],
+    "parameter_keys": [
+      "effect-a6fb4358-5bf4-4ad7-ba82-2cd2f41ce5e9",
+      "setting-a6fb4358-5bf4-4ad7-ba82-2cd2f41ce5e9"
+    ],
+    "text": "Effect for policy: Auditing on SQL server should be enabled"
+  },
+  {
+    "policy_guid": "0a370ff3-6cab-4e85-8995-295fd854c5b8",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/0a370ff3-6cab-4e85-8995-295fd854c5b8",
+    "policy_definition_reference_id": "0a370ff3-6cab-4e85-8995-295fd854c5b8",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.1.3"
+    ],
+    "cis_ids": [
+      "4.1.3"
+    ],
+    "parameter_keys": [
+      "effect-0a370ff3-6cab-4e85-8995-295fd854c5b8"
+    ],
+    "text": "Effect for policy: SQL servers should use customer-managed keys to encrypt data at rest"
+  },
+  {
+    "policy_guid": "ac01ad65-10e5-46df-bdd9-6b0cad13e1d2",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/ac01ad65-10e5-46df-bdd9-6b0cad13e1d2",
+    "policy_definition_reference_id": "ac01ad65-10e5-46df-bdd9-6b0cad13e1d2",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.1.3"
+    ],
+    "cis_ids": [
+      "4.1.3"
+    ],
+    "parameter_keys": [
+      "effect-ac01ad65-10e5-46df-bdd9-6b0cad13e1d2"
+    ],
+    "text": "Effect for policy: SQL managed instances should use customer-managed keys to encrypt data at rest"
+  },
+  {
+    "policy_guid": "1f314764-cb73-4fc9-b863-8eca98ac36e9",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/1f314764-cb73-4fc9-b863-8eca98ac36e9",
+    "policy_definition_reference_id": "1f314764-cb73-4fc9-b863-8eca98ac36e9",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.1.4"
+    ],
+    "cis_ids": [
+      "4.1.4"
+    ],
+    "parameter_keys": [
+      "effect-1f314764-cb73-4fc9-b863-8eca98ac36e9"
+    ],
+    "text": "Effect for policy: An Azure Active Directory administrator should be provisioned for SQL servers"
+  },
+  {
+    "policy_guid": "17k78e20-9358-41c9-923c-fb736d382a12",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/17k78e20-9358-41c9-923c-fb736d382a12",
+    "policy_definition_reference_id": "17k78e20-9358-41c9-923c-fb736d382a12",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.1.5"
+    ],
+    "cis_ids": [
+      "4.1.5"
+    ],
+    "parameter_keys": [
+      "effect-17k78e20-9358-41c9-923c-fb736d382a12"
+    ],
+    "text": "Effect for policy: Transparent Data Encryption on SQL databases should be enabled"
+  },
+  {
+    "policy_guid": "89099bee-89e0-4b26-a5f4-165451757743",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/89099bee-89e0-4b26-a5f4-165451757743",
+    "policy_definition_reference_id": "89099bee-89e0-4b26-a5f4-165451757743",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.1.6"
+    ],
+    "cis_ids": [
+      "4.1.6"
+    ],
+    "parameter_keys": [
+      "effect-89099bee-89e0-4b26-a5f4-165451757743"
+    ],
+    "text": "Effect for policy: SQL servers should be configured with 90 days auditing retention or higher."
+  },
+  {
+    "policy_guid": "abfb4388-5bf4-4ad7-ba82-2cd2f41ceae9",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/abfb4388-5bf4-4ad7-ba82-2cd2f41ceae9",
+    "policy_definition_reference_id": "abfb4388-5bf4-4ad7-ba82-2cd2f41ceae9",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.2.1"
+    ],
+    "cis_ids": [
+      "4.2.1"
+    ],
+    "parameter_keys": [
+      "effect-abfb4388-5bf4-4ad7-ba82-2cd2f41ceae9"
+    ],
+    "text": "Effect for policy: Advanced data security should be enabled on your SQL servers"
+  },
+  {
+    "policy_guid": "abfb7388-5bf4-4ad7-ba99-2cd2f41cebb9",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/abfb7388-5bf4-4ad7-ba99-2cd2f41cebb9",
+    "policy_definition_reference_id": "abfb7388-5bf4-4ad7-ba99-2cd2f41cebb9",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.2.1"
+    ],
+    "cis_ids": [
+      "4.2.1"
+    ],
+    "parameter_keys": [
+      "effect-abfb7388-5bf4-4ad7-ba99-2cd2f41cebb9"
+    ],
+    "text": "Effect for policy: Advanced data security should be enabled on SQL Managed Instance"
+  },
+  {
+    "policy_guid": "ef2a8f2a-b3d9-49cd-a8a8-9a3aaaf647d9",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/ef2a8f2a-b3d9-49cd-a8a8-9a3aaaf647d9",
+    "policy_definition_reference_id": "ef2a8f2a-b3d9-49cd-a8a8-9a3aaaf647d9",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.2.2",
+      "CIS_Azure_2.0.0_4.2.4",
+      "CIS_Azure_2.0.0_4.2.5"
+    ],
+    "cis_ids": [
+      "4.2.2",
+      "4.2.4",
+      "4.2.5"
+    ],
+    "parameter_keys": [
+      "effect-ef2a8f2a-b3d9-49cd-a8a8-9a3aaaf647d9"
+    ],
+    "text": "Effect for policy: Vulnerability assessment should be enabled on your SQL servers"
+  },
+  {
+    "policy_guid": "1b7aa243-30e4-4c9e-bca8-d0d3022b634a",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/1b7aa243-30e4-4c9e-bca8-d0d3022b634a",
+    "policy_definition_reference_id": "1b7aa243-30e4-4c9e-bca8-d0d3022b634a",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.2.2",
+      "CIS_Azure_2.0.0_4.2.3"
+    ],
+    "cis_ids": [
+      "4.2.2",
+      "4.2.3"
+    ],
+    "parameter_keys": [
+      "effect-1b7aa243-30e4-4c9e-bca8-d0d3022b634a"
+    ],
+    "text": "Effect for policy: Vulnerability assessment should be enabled on SQL Managed Instance"
+  },
+  {
+    "policy_guid": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+    "policy_definition_reference_id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.3.1"
+    ],
+    "cis_ids": [
+      "4.3.1"
+    ],
+    "parameter_keys": [
+      "effect-d158790f-bfb0-486c-8631-2dc6b4e8e6af"
+    ],
+    "text": "Effect for policy: Enforce SSL connection should be enabled for PostgreSQL database servers"
+  },
+  {
+    "policy_guid": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+    "policy_definition_reference_id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.3.2"
+    ],
+    "cis_ids": [
+      "4.3.2"
+    ],
+    "parameter_keys": [
+      "effect-eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d"
+    ],
+    "text": "Effect for policy: Log checkpoints should be enabled for PostgreSQL database servers"
+  },
+  {
+    "policy_guid": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+    "policy_definition_reference_id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.3.3"
+    ],
+    "cis_ids": [
+      "4.3.3"
+    ],
+    "parameter_keys": [
+      "effect-eb6f77b9-bd53-4e35-a23d-7f65d5f0e442"
+    ],
+    "text": "Effect for policy: Log connections should be enabled for PostgreSQL database servers"
+  },
+  {
+    "policy_guid": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+    "policy_definition_reference_id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.3.4"
+    ],
+    "cis_ids": [
+      "4.3.4"
+    ],
+    "parameter_keys": [
+      "effect-eb6f77b9-bd53-4e35-a23d-7f65d5f0e446"
+    ],
+    "text": "Effect for policy: Disconnections should be logged for PostgreSQL database servers."
+  },
+  {
+    "policy_guid": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+    "policy_definition_reference_id": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.3.5"
+    ],
+    "cis_ids": [
+      "4.3.5"
+    ],
+    "parameter_keys": [
+      "effect-5345bb39-67dc-4960-a1bf-427e16b9a0bd"
+    ],
+    "text": "Effect for policy: Connection throttling should be enabled for PostgreSQL database servers"
+  },
+  {
+    "policy_guid": "862e97cf-49fc-4a5c-9de4-40d4e2e7c8eb",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/862e97cf-49fc-4a5c-9de4-40d4e2e7c8eb",
+    "policy_definition_reference_id": "862e97cf-49fc-4a5c-9de4-40d4e2e7c8eb",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.5.1"
+    ],
+    "cis_ids": [
+      "4.5.1"
+    ],
+    "parameter_keys": [
+      "effect-862e97cf-49fc-4a5c-9de4-40d4e2e7c8eb"
+    ],
+    "text": "Effect for policy: Azure Cosmos DB accounts should have firewall rules"
+  },
+  {
+    "policy_guid": "58440f8a-10c5-4151-bdce-dfbaad4a20b7",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/58440f8a-10c5-4151-bdce-dfbaad4a20b7",
+    "policy_definition_reference_id": "58440f8a-10c5-4151-bdce-dfbaad4a20b7",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.5.2"
+    ],
+    "cis_ids": [
+      "4.5.2"
+    ],
+    "parameter_keys": [
+      "effect-58440f8a-10c5-4151-bdce-dfbaad4a20b7"
+    ],
+    "text": "Effect for policy: CosmosDB accounts should use private link"
+  },
+  {
+    "policy_guid": "5450f5bd-9c72-4390-a9c4-a7aba4edfdd2",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/5450f5bd-9c72-4390-a9c4-a7aba4edfdd2",
+    "policy_definition_reference_id": "5450f5bd-9c72-4390-a9c4-a7aba4edfdd2",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_4.5.3"
+    ],
+    "cis_ids": [
+      "4.5.3"
+    ],
+    "parameter_keys": [
+      "effect-5450f5bd-9c72-4390-a9c4-a7aba4edfdd2"
+    ],
+    "text": "Effect for policy: Cosmos DB database accounts should have local authentication methods disabled"
+  },
+  {
+    "policy_guid": "cf820ca0-f99e-4f3e-84fb-66e913812d21",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/cf820ca0-f99e-4f3e-84fb-66e913812d21",
+    "policy_definition_reference_id": "cf820ca0-f99e-4f3e-84fb-66e913812d21",
+    "definition_version": "5.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.4",
+      "CIS_Azure_2.0.0_5.1.5"
+    ],
+    "cis_ids": [
+      "5.4",
+      "5.1.5"
+    ],
+    "parameter_keys": [
+      "effect-cf820ca0-f99e-4f3e-84fb-66e913812d21",
+      "requiredRetentionDays"
+    ],
+    "text": "Effect for policy: Resource logs in Key Vault should be enabled"
+  },
+  {
+    "policy_guid": "91a78b24-f231-4a8a-8da9-02c35b2b6510",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/91a78b24-f231-4a8a-8da9-02c35b2b6510",
+    "policy_definition_reference_id": "91a78b24-f231-4a8a-8da9-02c35b2b6510",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.4"
+    ],
+    "cis_ids": [
+      "5.4"
+    ],
+    "parameter_keys": [
+      "effect-91a78b24-f231-4a8a-8da9-02c35b2b6510"
+    ],
+    "text": "Effect for policy: Resource logs in App Services should be enabled"
+  },
+  {
+    "policy_guid": "428256e6-1fac-4f48-a757-df34c2b3336d",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/428256e6-1fac-4f48-a757-df34c2b3336d",
+    "policy_definition_reference_id": "428256e6-1fac-4f48-a757-df34c2b3336d",
+    "definition_version": "5.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.4"
+    ],
+    "cis_ids": [
+      "5.4"
+    ],
+    "parameter_keys": [
+      "effect-428256e6-1fac-4f48-a757-df34c2b3336d",
+      "requiredRetentionDays"
+    ],
+    "text": "Effect for policy: Resource logs in Batch accounts should be enabled"
+  },
+  {
+    "policy_guid": "057ef27e-665e-4328-8ea3-04b3122bd9fb",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/057ef27e-665e-4328-8ea3-04b3122bd9fb",
+    "policy_definition_reference_id": "057ef27e-665e-4328-8ea3-04b3122bd9fb",
+    "definition_version": "5.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.4"
+    ],
+    "cis_ids": [
+      "5.4"
+    ],
+    "parameter_keys": [
+      "effect-057ef27e-665e-4328-8ea3-04b3122bd9fb",
+      "requiredRetentionDays"
+    ],
+    "text": "Effect for policy: Resource logs in Azure Data Lake Store should be enabled"
+  },
+  {
+    "policy_guid": "c95c74d9-38fe-4f0d-af86-0c7d626a315c",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/c95c74d9-38fe-4f0d-af86-0c7d626a315c",
+    "policy_definition_reference_id": "c95c74d9-38fe-4f0d-af86-0c7d626a315c",
+    "definition_version": "5.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.4"
+    ],
+    "cis_ids": [
+      "5.4"
+    ],
+    "parameter_keys": [
+      "effect-c95c74d9-38fe-4f0d-af86-0c7d626a315c",
+      "requiredRetentionDays"
+    ],
+    "text": "Effect for policy: Resource logs in Data Lake Analytics should be enabled"
+  },
+  {
+    "policy_guid": "83a214f7-d01a-484b-91a9-ed54470c9a6a",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/83a214f7-d01a-484b-91a9-ed54470c9a6a",
+    "policy_definition_reference_id": "83a214f7-d01a-484b-91a9-ed54470c9a6a",
+    "definition_version": "5.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.4"
+    ],
+    "cis_ids": [
+      "5.4"
+    ],
+    "parameter_keys": [
+      "effect-83a214f7-d01a-484b-91a9-ed54470c9a6a",
+      "requiredRetentionDays"
+    ],
+    "text": "Effect for policy: Resource logs in Event Hub should be enabled"
+  },
+  {
+    "policy_guid": "383856f8-de7f-44a2-81fc-e5135b5c2aa4",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/383856f8-de7f-44a2-81fc-e5135b5c2aa4",
+    "policy_definition_reference_id": "383856f8-de7f-44a2-81fc-e5135b5c2aa4",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.4"
+    ],
+    "cis_ids": [
+      "5.4"
+    ],
+    "parameter_keys": [
+      "effect-383856f8-de7f-44a2-81fc-e5135b5c2aa4",
+      "requiredRetentionDays"
+    ],
+    "text": "Effect for policy: Resource logs in IoT Hub should be enabled"
+  },
+  {
+    "policy_guid": "34f95f76-5386-4de7-b824-0d8478470c9d",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/34f95f76-5386-4de7-b824-0d8478470c9d",
+    "policy_definition_reference_id": "34f95f76-5386-4de7-b824-0d8478470c9d",
+    "definition_version": "5.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.4"
+    ],
+    "cis_ids": [
+      "5.4"
+    ],
+    "parameter_keys": [
+      "effect-34f95f76-5386-4de7-b824-0d8478470c9d",
+      "requiredRetentionDays"
+    ],
+    "text": "Effect for policy: Resource logs in Logic Apps should be enabled"
+  },
+  {
+    "policy_guid": "b4330a05-a843-4bc8-bf9a-cacce50c67f4",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/b4330a05-a843-4bc8-bf9a-cacce50c67f4",
+    "policy_definition_reference_id": "b4330a05-a843-4bc8-bf9a-cacce50c67f4",
+    "definition_version": "5.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.4"
+    ],
+    "cis_ids": [
+      "5.4"
+    ],
+    "parameter_keys": [
+      "effect-b4330a05-a843-4bc8-bf9a-cacce50c67f4",
+      "requiredRetentionDays"
+    ],
+    "text": "Effect for policy: Resource logs in Search services should be enabled"
+  },
+  {
+    "policy_guid": "f8d36e2f-389b-4ee4-898d-21aeb69a0f45",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/f8d36e2f-389b-4ee4-898d-21aeb69a0f45",
+    "policy_definition_reference_id": "f8d36e2f-389b-4ee4-898d-21aeb69a0f45",
+    "definition_version": "5.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.4"
+    ],
+    "cis_ids": [
+      "5.4"
+    ],
+    "parameter_keys": [
+      "effect-f8d36e2f-389b-4ee4-898d-21aeb69a0f45",
+      "requiredRetentionDays"
+    ],
+    "text": "Effect for policy: Resource logs in Service Bus should be enabled"
+  },
+  {
+    "policy_guid": "f9be5368-9bf5-4b84-9e0a-7850da98bb46",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/f9be5368-9bf5-4b84-9e0a-7850da98bb46",
+    "policy_definition_reference_id": "f9be5368-9bf5-4b84-9e0a-7850da98bb46",
+    "definition_version": "5.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.4"
+    ],
+    "cis_ids": [
+      "5.4"
+    ],
+    "parameter_keys": [
+      "effect-f9be5368-9bf5-4b84-9e0a-7850da98bb46",
+      "requiredRetentionDays"
+    ],
+    "text": "Effect for policy: Resource logs in Azure Stream Analytics should be enabled"
+  },
+  {
+    "policy_guid": "4fa4b6c0-31ca-4c0d-b10d-24b96f62a751",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/4fa4b6c0-31ca-4c0d-b10d-24b96f62a751",
+    "policy_definition_reference_id": "4fa4b6c0-31ca-4c0d-b10d-24b96f62a751",
+    "definition_version": "3.*.*-preview",
+    "group_names": [
+      "CIS_Azure_2.0.0_3.7",
+      "CIS_Azure_2.0.0_5.1.3"
+    ],
+    "cis_ids": [
+      "3.7",
+      "5.1.3"
+    ],
+    "parameter_keys": [
+      "effect-4fa4b6c0-31ca-4c0d-b10d-24b96f62a751"
+    ],
+    "text": "Effect for policy: Storage account public access should be disallowed"
+  },
+  {
+    "policy_guid": "fbb99e8e-e444-4da0-9ff1-75c92f5a85b2",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/fbb99e8e-e444-4da0-9ff1-75c92f5a85b2",
+    "policy_definition_reference_id": "fbb99e8e-e444-4da0-9ff1-75c92f5a85b2",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.1.4"
+    ],
+    "cis_ids": [
+      "5.1.4"
+    ],
+    "parameter_keys": [
+      "effect-fbb99e8e-e444-4da0-9ff1-75c92f5a85b2"
+    ],
+    "text": "Effect for policy: Storage account containing the container with activity logs must be encrypted with BYOK"
+  },
+  {
+    "policy_guid": "27960feb-a23c-4577-8d36-ef8b5f35e0be",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/27960feb-a23c-4577-8d36-ef8b5f35e0be",
+    "policy_definition_reference_id": "27960feb-a23c-4577-8d36-ef8b5f35e0be",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.1.6"
+    ],
+    "cis_ids": [
+      "5.1.6"
+    ],
+    "parameter_keys": [
+      "effect-27960feb-a23c-4577-8d36-ef8b5f35e0be"
+    ],
+    "text": "Effect for policy: All flow log resources should be in enabled state"
+  },
+  {
+    "policy_guid": "c251913d-7d24-4958-af87-478ed3b9ba41",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/c251913d-7d24-4958-af87-478ed3b9ba41",
+    "policy_definition_reference_id": "c251913d-7d24-4958-af87-478ed3b9ba41",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.1.6"
+    ],
+    "cis_ids": [
+      "5.1.6"
+    ],
+    "parameter_keys": [
+      "effect-c251913d-7d24-4958-af87-478ed3b9ba41"
+    ],
+    "text": "Effect for policy: Flow logs should be configured for every network security group"
+  },
+  {
+    "policy_guid": "4c3c6c5f-0d47-4402-99b8-aa543dd8bcee",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/4c3c6c5f-0d47-4402-99b8-aa543dd8bcee",
+    "policy_definition_reference_id": "4c3c6c5f-0d47-4402-99b8-aa543dd8bcee",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.1.6"
+    ],
+    "cis_ids": [
+      "5.1.6"
+    ],
+    "parameter_keys": [
+      "effect-4c3c6c5f-0d47-4402-99b8-aa543dd8bcee"
+    ],
+    "text": "Effect for policy: Flow logs should be configured for every virtual network"
+  },
+  {
+    "policy_guid": "c5447c04-a4d7-4ba8-a263-c9ee321a6858",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/c5447c04-a4d7-4ba8-a263-c9ee321a6858",
+    "policy_definition_reference_id": "c5447c04-a4d7-4ba8-a263-c9ee321a6858-0",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.1.2",
+      "CIS_Azure_2.0.0_5.2.1",
+      "CIS_Azure_2.0.0_5.2.2"
+    ],
+    "cis_ids": [
+      "5.1.2",
+      "5.2.1",
+      "5.2.2"
+    ],
+    "parameter_keys": [
+      "effect-c5447c04-a4d7-4ba8-a263-c9ee321a6858-MicrosoftAuthorization-policyAssignments-write",
+      "operationName"
+    ],
+    "text": "Effect for policy: An activity log alert should exist for specific Policy operations (Microsoft.Authorization/policyAssignments/write)"
+  },
+  {
+    "policy_guid": "b954148f-4c11-4c38-8221-be76711e194a",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/b954148f-4c11-4c38-8221-be76711e194a",
+    "policy_definition_reference_id": "b954148f-4c11-4c38-8221-be76711e194a-0",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_5.1.2",
+      "CIS_Azure_2.0.0_5.2.3",
+      "CIS_Azure_2.0.0_5.2.4",
+      "CIS_Azure_2.0.0_5.2.5",
+      "CIS_Azure_2.0.0_5.2.6",
+      "CIS_Azure_2.0.0_5.2.7",
+      "CIS_Azure_2.0.0_5.2.8"
+    ],
+    "cis_ids": [
+      "5.1.2",
+      "5.2.3",
+      "5.2.4",
+      "5.2.5",
+      "5.2.6",
+      "5.2.7",
+      "5.2.8"
+    ],
+    "parameter_keys": [
+      "effect-b954148f-4c11-4c38-8221-be76711e194a-MicrosoftNetwork-networkSecurityGroups-write",
+      "operationName"
+    ],
+    "text": "Effect for policy: An activity log alert should exist for specific Administrative operations (Microsoft.Network/networkSecurityGroups/write)"
+  },
+  {
+    "policy_guid": "22730e10-96f6-4aac-ad84-9383d35b5917",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/22730e10-96f6-4aac-ad84-9383d35b5917",
+    "policy_definition_reference_id": "22730e10-96f6-4aac-ad84-9383d35b5917",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_6.1",
+      "CIS_Azure_2.0.0_6.2"
+    ],
+    "cis_ids": [
+      "6.1",
+      "6.2"
+    ],
+    "parameter_keys": [
+      "effect-22730e10-96f6-4aac-ad84-9383d35b5917"
+    ],
+    "text": "Effect for policy: Management ports should be closed on your virtual machines"
+  },
+  {
+    "policy_guid": "b6e2945c-0b7b-40f5-9233-7a5323b5cdc6",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/b6e2945c-0b7b-40f5-9233-7a5323b5cdc6",
+    "policy_definition_reference_id": "b6e2945c-0b7b-40f5-9233-7a5323b5cdc6",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_6.6"
+    ],
+    "cis_ids": [
+      "6.6"
+    ],
+    "parameter_keys": [
+      "resourceGroupName-b6e2945c-0b7b-40f5-9233-7a5323b5cdc6"
+    ],
+    "text": "Azure policy for CIS control 6.6"
+  },
+  {
+    "policy_guid": "06a78e20-9358-41c9-923c-fb736d382a4d",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/06a78e20-9358-41c9-923c-fb736d382a4d",
+    "policy_definition_reference_id": "06a78e20-9358-41c9-923c-fb736d382a4d",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_7.2"
+    ],
+    "cis_ids": [
+      "7.2"
+    ],
+    "parameter_keys": [],
+    "text": "Azure policy for CIS control 7.2"
+  },
+  {
+    "policy_guid": "c0e996f8-39cf-4af9-9f45-83fbde810432",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/c0e996f8-39cf-4af9-9f45-83fbde810432",
+    "policy_definition_reference_id": "c0e996f8-39cf-4af9-9f45-83fbde810432",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_7.5"
+    ],
+    "cis_ids": [
+      "7.5"
+    ],
+    "parameter_keys": [
+      "effect-c0e996f8-39cf-4af9-9f45-83fbde810432",
+      "approvedExtensions-c0e996f8-39cf-4af9-9f45-83fbde810432"
+    ],
+    "text": "Effect for policy: Only approved VM extensions should be installed"
+  },
+  {
+    "policy_guid": "152b15f7-8e1f-4c1f-ab71-8c010ba5dbc0",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/152b15f7-8e1f-4c1f-ab71-8c010ba5dbc0",
+    "policy_definition_reference_id": "152b15f7-8e1f-4c1f-ab71-8c010ba5dbc0",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_8.1",
+      "CIS_Azure_2.0.0_8.2"
+    ],
+    "cis_ids": [
+      "8.1",
+      "8.2"
+    ],
+    "parameter_keys": [
+      "effect-152b15f7-8e1f-4c1f-ab71-8c010ba5dbc0"
+    ],
+    "text": "Effect for policy: Keys should have expiration dates set"
+  },
+  {
+    "policy_guid": "98728c90-32c7-4049-8429-847dc0f4fe37",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/98728c90-32c7-4049-8429-847dc0f4fe37",
+    "policy_definition_reference_id": "98728c90-32c7-4049-8429-847dc0f4fe37",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_8.3",
+      "CIS_Azure_2.0.0_8.4"
+    ],
+    "cis_ids": [
+      "8.3",
+      "8.4"
+    ],
+    "parameter_keys": [
+      "effect-98728c90-32c7-4049-8429-847dc0f4fe37"
+    ],
+    "text": "Effect for policy: Secrets should have expiration dates set"
+  },
+  {
+    "policy_guid": "0b60c0b2-2dc2-4e1c-b5c9-abbed971de53",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/0b60c0b2-2dc2-4e1c-b5c9-abbed971de53",
+    "policy_definition_reference_id": "0b60c0b2-2dc2-4e1c-b5c9-abbed971de53",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_8.5"
+    ],
+    "cis_ids": [
+      "8.5"
+    ],
+    "parameter_keys": [
+      "effect-0b60c0b2-2dc2-4e1c-b5c9-abbed971de53"
+    ],
+    "text": "Effect for policy: Key vault should have purge protection enabled"
+  },
+  {
+    "policy_guid": "1e66c121-a66a-4b1f-9b83-0fd99bf0fc2d",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/1e66c121-a66a-4b1f-9b83-0fd99bf0fc2d",
+    "policy_definition_reference_id": "1e66c121-a66a-4b1f-9b83-0fd99bf0fc2d",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_8.5"
+    ],
+    "cis_ids": [
+      "8.5"
+    ],
+    "parameter_keys": [
+      "effect-1e66c121-a66a-4b1f-9b83-0fd99bf0fc2d"
+    ],
+    "text": "Effect for policy: Key vaults should have soft delete enabled"
+  },
+  {
+    "policy_guid": "12d4fa5e-1f9f-4c21-97a9-b99b3c6611b5",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/12d4fa5e-1f9f-4c21-97a9-b99b3c6611b5",
+    "policy_definition_reference_id": "12d4fa5e-1f9f-4c21-97a9-b99b3c6611b5",
+    "definition_version": "1.*.*-preview",
+    "group_names": [
+      "CIS_Azure_2.0.0_8.6"
+    ],
+    "cis_ids": [
+      "8.6"
+    ],
+    "parameter_keys": [
+      "effect-12d4fa5e-1f9f-4c21-97a9-b99b3c6611b5"
+    ],
+    "text": "Effect for policy: Azure Key Vault should use RBAC permission model"
+  },
+  {
+    "policy_guid": "a6abeaec-4d90-4a02-805f-6b26c4d3fbe9",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/a6abeaec-4d90-4a02-805f-6b26c4d3fbe9",
+    "policy_definition_reference_id": "a6abeaec-4d90-4a02-805f-6b26c4d3fbe9",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_8.7"
+    ],
+    "cis_ids": [
+      "8.7"
+    ],
+    "parameter_keys": [
+      "audit_effect-a6abeaec-4d90-4a02-805f-6b26c4d3fbe9"
+    ],
+    "text": "Azure policy for CIS control 8.7"
+  },
+  {
+    "policy_guid": "c75248c1-ea1d-4a9c-8fc9-29a6aabd5da8",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/c75248c1-ea1d-4a9c-8fc9-29a6aabd5da8",
+    "policy_definition_reference_id": "c75248c1-ea1d-4a9c-8fc9-29a6aabd5da8",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.1"
+    ],
+    "cis_ids": [
+      "9.1"
+    ],
+    "parameter_keys": [
+      "effect-c75248c1-ea1d-4a9c-8fc9-29a6aabd5da8"
+    ],
+    "text": "Effect for policy: Authentication should be enabled on your Function app"
+  },
+  {
+    "policy_guid": "95bccee9-a7f8-4bec-9ee9-62c3473701fc",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/95bccee9-a7f8-4bec-9ee9-62c3473701fc",
+    "policy_definition_reference_id": "95bccee9-a7f8-4bec-9ee9-62c3473701fc",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.1"
+    ],
+    "cis_ids": [
+      "9.1"
+    ],
+    "parameter_keys": [
+      "effect-95bccee9-a7f8-4bec-9ee9-62c3473701fc"
+    ],
+    "text": "Effect for policy: Authentication should be enabled on your web app"
+  },
+  {
+    "policy_guid": "a4af4a39-4135-47fb-b175-47fbdf85311d",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/a4af4a39-4135-47fb-b175-47fbdf85311d",
+    "policy_definition_reference_id": "a4af4a39-4135-47fb-b175-47fbdf85311d",
+    "definition_version": "4.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.2"
+    ],
+    "cis_ids": [
+      "9.2"
+    ],
+    "parameter_keys": [
+      "effect-a4af4a39-4135-47fb-b175-47fbdf85311d"
+    ],
+    "text": "Effect for policy: Web Application should only be accessible over HTTPS"
+  },
+  {
+    "policy_guid": "f9d614c5-c173-4d56-95a7-b4437057d193",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/f9d614c5-c173-4d56-95a7-b4437057d193",
+    "policy_definition_reference_id": "f9d614c5-c173-4d56-95a7-b4437057d193",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.3"
+    ],
+    "cis_ids": [
+      "9.3"
+    ],
+    "parameter_keys": [
+      "effect-f9d614c5-c173-4d56-95a7-b4437057d193"
+    ],
+    "text": "Effect for policy: Latest TLS version should be used in your Function App"
+  },
+  {
+    "policy_guid": "f0e6e85b-9b9f-4a4b-b67b-f730d42f1b0b",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/f0e6e85b-9b9f-4a4b-b67b-f730d42f1b0b",
+    "policy_definition_reference_id": "f0e6e85b-9b9f-4a4b-b67b-f730d42f1b0b",
+    "definition_version": "2.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.3"
+    ],
+    "cis_ids": [
+      "9.3"
+    ],
+    "parameter_keys": [
+      "effect-f0e6e85b-9b9f-4a4b-b67b-f730d42f1b0b"
+    ],
+    "text": "Effect for policy: Latest TLS version should be used in your Web App"
+  },
+  {
+    "policy_guid": "0da106f2-4ca3-48e8-bc85-c638fe6aea8f",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/0da106f2-4ca3-48e8-bc85-c638fe6aea8f",
+    "policy_definition_reference_id": "0da106f2-4ca3-48e8-bc85-c638fe6aea8f",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.5"
+    ],
+    "cis_ids": [
+      "9.5"
+    ],
+    "parameter_keys": [
+      "effect-0da106f2-4ca3-48e8-bc85-c638fe6aea8f"
+    ],
+    "text": "Effect for policy: Managed identity should be used in your Function App"
+  },
+  {
+    "policy_guid": "2b9ad585-36bc-4615-b300-fd4435808332",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/2b9ad585-36bc-4615-b300-fd4435808332",
+    "policy_definition_reference_id": "2b9ad585-36bc-4615-b300-fd4435808332",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.5"
+    ],
+    "cis_ids": [
+      "9.5"
+    ],
+    "parameter_keys": [
+      "effect-2b9ad585-36bc-4615-b300-fd4435808332"
+    ],
+    "text": "Effect for policy: Managed identity should be used in your Web App"
+  },
+  {
+    "policy_guid": "f466b2a6-823d-470d-8ea5-b031e72d79ae",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/f466b2a6-823d-470d-8ea5-b031e72d79ae",
+    "policy_definition_reference_id": "f466b2a6-823d-470d-8ea5-b031e72d79ae",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.6"
+    ],
+    "cis_ids": [
+      "9.6"
+    ],
+    "parameter_keys": [
+      "effect-f466b2a6-823d-470d-8ea5-b031e72d79ae",
+      "LinuxPHPVersion"
+    ],
+    "text": "Effect for policy: App Service app slots that use PHP should use a specified 'PHP version'"
+  },
+  {
+    "policy_guid": "7261b898-8a84-4db8-9e04-18527132abb3",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/7261b898-8a84-4db8-9e04-18527132abb3",
+    "policy_definition_reference_id": "7261b898-8a84-4db8-9e04-18527132abb3",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.6"
+    ],
+    "cis_ids": [
+      "9.6"
+    ],
+    "parameter_keys": [
+      "effect-7261b898-8a84-4db8-9e04-18527132abb3",
+      "LinuxPHPVersion"
+    ],
+    "text": "Effect for policy: App Service apps that use PHP should use a specified 'PHP version'"
+  },
+  {
+    "policy_guid": "9c014953-ef68-4a98-82af-fd0f6b2306c8",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/9c014953-ef68-4a98-82af-fd0f6b2306c8",
+    "policy_definition_reference_id": "9c014953-ef68-4a98-82af-fd0f6b2306c8",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.7"
+    ],
+    "cis_ids": [
+      "9.7"
+    ],
+    "parameter_keys": [
+      "effect-9c014953-ef68-4a98-82af-fd0f6b2306c8",
+      "LinuxPythonVersion"
+    ],
+    "text": "Effect for policy: App Service app slots that use Python should use a specified 'Python version'"
+  },
+  {
+    "policy_guid": "7008174a-fd10-4ef0-817e-fc820a951d73",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/7008174a-fd10-4ef0-817e-fc820a951d73",
+    "policy_definition_reference_id": "7008174a-fd10-4ef0-817e-fc820a951d73",
+    "definition_version": "4.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.7"
+    ],
+    "cis_ids": [
+      "9.7"
+    ],
+    "parameter_keys": [
+      "effect-7008174a-fd10-4ef0-817e-fc820a951d73",
+      "LinuxPythonVersion"
+    ],
+    "text": "Effect for policy: App Service apps that use Python should use a specified 'Python version'"
+  },
+  {
+    "policy_guid": "e1d1b522-02b0-4d18-a04f-5ab62d20445f",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/e1d1b522-02b0-4d18-a04f-5ab62d20445f",
+    "policy_definition_reference_id": "e1d1b522-02b0-4d18-a04f-5ab62d20445f",
+    "definition_version": "1.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.8"
+    ],
+    "cis_ids": [
+      "9.8"
+    ],
+    "parameter_keys": [
+      "effect-e1d1b522-02b0-4d18-a04f-5ab62d20445f",
+      "LinuxJavaVersion"
+    ],
+    "text": "Effect for policy: Function app slots that use Java should use a specified 'Java version'"
+  },
+  {
+    "policy_guid": "9d0b6ea4-93e2-4578-bf2f-6bb17d22b4bc",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/9d0b6ea4-93e2-4578-bf2f-6bb17d22b4bc",
+    "policy_definition_reference_id": "9d0b6ea4-93e2-4578-bf2f-6bb17d22b4bc",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.8"
+    ],
+    "cis_ids": [
+      "9.8"
+    ],
+    "parameter_keys": [
+      "effect-9d0b6ea4-93e2-4578-bf2f-6bb17d22b4bc",
+      "LinuxJavaVersion"
+    ],
+    "text": "Effect for policy: Function apps that use Java should use a specified 'Java version'"
+  },
+  {
+    "policy_guid": "e2c1c086-2d84-4019-bff3-c44ccd95113c",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/e2c1c086-2d84-4019-bff3-c44ccd95113c",
+    "policy_definition_reference_id": "e2c1c086-2d84-4019-bff3-c44ccd95113c",
+    "definition_version": "4.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.9"
+    ],
+    "cis_ids": [
+      "9.9"
+    ],
+    "parameter_keys": [
+      "effect-e2c1c086-2d84-4019-bff3-c44ccd95113c"
+    ],
+    "text": "Effect for policy: Function apps should use latest 'HTTP Version'"
+  },
+  {
+    "policy_guid": "8c122334-9d20-4eb8-89ea-ac9a705b74ae",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/8c122334-9d20-4eb8-89ea-ac9a705b74ae",
+    "policy_definition_reference_id": "8c122334-9d20-4eb8-89ea-ac9a705b74ae",
+    "definition_version": "4.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.9"
+    ],
+    "cis_ids": [
+      "9.9"
+    ],
+    "parameter_keys": [
+      "effect-8c122334-9d20-4eb8-89ea-ac9a705b74ae"
+    ],
+    "text": "Effect for policy: App Service apps should use latest 'HTTP Version'"
+  },
+  {
+    "policy_guid": "399b2637-a50f-4f95-96f8-3a145476eb15",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/399b2637-a50f-4f95-96f8-3a145476eb15",
+    "policy_definition_reference_id": "399b2637-a50f-4f95-96f8-3a145476eb15",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.10"
+    ],
+    "cis_ids": [
+      "9.10"
+    ],
+    "parameter_keys": [
+      "effect-399b2637-a50f-4f95-96f8-3a145476eb15"
+    ],
+    "text": "Effect for policy: Function apps should require FTPS only"
+  },
+  {
+    "policy_guid": "4d24b6d4-5e53-4a4f-a7f4-618fa573ee4b",
+    "policy_definition_id": "/providers/Microsoft.Authorization/policyDefinitions/4d24b6d4-5e53-4a4f-a7f4-618fa573ee4b",
+    "policy_definition_reference_id": "4d24b6d4-5e53-4a4f-a7f4-618fa573ee4b",
+    "definition_version": "3.*.*",
+    "group_names": [
+      "CIS_Azure_2.0.0_9.10"
+    ],
+    "cis_ids": [
+      "9.10"
+    ],
+    "parameter_keys": [
+      "effect-4d24b6d4-5e53-4a4f-a7f4-618fa573ee4b"
+    ],
+    "text": "Effect for policy: App Service apps should require FTPS only"
+  }
+]

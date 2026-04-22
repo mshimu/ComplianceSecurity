@@ -1,0 +1,5134 @@
+[
+  {
+    "cause": "access-keys-rotated",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "access-keys-rotated",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "account-part-of-organizations",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "account-part-of-organizations",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "acm-certificate-expiration-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "acm-certificate-expiration-check",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "acm-certificate-rsa-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "acm-certificate-transparent-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "acm-certificate-transparent-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "acm-pca-root-ca-disabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "acmpca-certificate-authority-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "acmpca-certificate-authority-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "active-mq-supported-version",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "active-mq-supported-version",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "alb-desync-mode-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "alb-http-drop-invalid-header-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "alb-http-to-https-redirection-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "alb-http-to-https-redirection-check",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "alb-internal-scheme-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "alb-listener-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "alb-listener-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "alb-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "alb-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "alb-waf-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-app-branch-auto-deletion-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-app-build-spec-configured",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-app-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-app-no-environment-variables",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-app-platform-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-app-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "amplify-app-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-branch-auto-build-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-branch-build-spec-configured",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-branch-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-branch-framework-configured",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-branch-performance-mode-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-branch-pull-request-preview-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "amplify-branch-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "amplify-branch-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "api-gw-associated-with-waf",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "api-gw-associated-with-waf",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "api-gw-cache-enabled-and-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "api-gw-endpoint-type-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "api-gw-execution-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "api-gw-execution-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "api-gw-rest-api-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "api-gw-rest-api-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "api-gw-ssl-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "api-gw-stage-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "api-gw-stage-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "api-gw-xray-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "api-gwv2-access-logs-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "api-gwv2-access-logs-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "api-gwv2-authorization-type-configured",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "api-gwv2-authorization-type-configured",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "api-gwv2-stage-default-route-detailed-metrics-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "apigateway-domain-name-tls-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "apigateway-domain-name-tls-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "apigateway-stage-access-logs-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "apigateway-stage-access-logs-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "apigateway-stage-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "apigatewayv2-integration-private-https-enabled",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "apigatewayv2-integration-private-https-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "apigatewayv2-stage-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-application-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-application-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appconfig-application-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-configuration-profile-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appconfig-configuration-profile-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-configuration-profile-validators-not-empty",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-deployment-strategy-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-deployment-strategy-minimum-final-bake-time",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-deployment-strategy-replicate-to-ssm",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-deployment-strategy-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appconfig-deployment-strategy-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-environment-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-environment-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appconfig-environment-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-extension-association-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appconfig-extension-association-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-freeform-profile-config-storage",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appconfig-hosted-configuration-version-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appflow-flow-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appflow-flow-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appintegrations-application-approved-origins-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "appintegrations-application-approved-origins-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appintegrations-application-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appintegrations-application-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appintegrations-event-integration-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appintegrations-event-integration-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appintegrations-event-integration-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-gateway-route-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appmesh-gateway-route-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-mesh-deny-tcp-forwarding",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-mesh-deny-tcp-forwarding",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "appmesh-mesh-ip-pref-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-mesh-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appmesh-mesh-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-route-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appmesh-route-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-virtual-gateway-backend-defaults-tls",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "appmesh-virtual-gateway-backend-defaults-tls",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-virtual-gateway-listeners-health-check-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-virtual-gateway-logging-file-path-exists",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "appmesh-virtual-gateway-logging-file-path-exists",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "appmesh-virtual-gateway-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appmesh-virtual-gateway-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-virtual-node-backend-defaults-tls-on",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "appmesh-virtual-node-backend-defaults-tls-on",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-virtual-node-cloud-map-ip-pref-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-virtual-node-cloud-map-ip-pref-check",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appmesh-virtual-node-dns-ip-pref-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-virtual-node-dns-ip-pref-check",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appmesh-virtual-node-listeners-health-check-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-virtual-node-listeners-outlier-detect-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "appmesh-virtual-node-listeners-outlier-detect-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-virtual-node-logging-file-path-exists",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "appmesh-virtual-node-logging-file-path-exists",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "appmesh-virtual-node-service-backends-tls-enforced",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "appmesh-virtual-node-service-backends-tls-enforced",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-virtual-node-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appmesh-virtual-node-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-virtual-router-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appmesh-virtual-router-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appmesh-virtual-service-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "appmesh-virtual-service-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "approved-amis-by-id",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "approved-amis-by-tag",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "apprunner-service-in-vpc",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "apprunner-service-in-vpc",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "apprunner-service-ip-address-type-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "apprunner-service-max-unhealthy-threshold",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "apprunner-service-no-public-access",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "apprunner-service-no-public-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "apprunner-service-observability-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "apprunner-service-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "apprunner-service-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "apprunner-vpc-connector-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "apprunner-vpc-connector-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appstream-fleet-in-vpc",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appsync-associated-with-waf",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "appsync-associated-with-waf",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appsync-authorization-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "appsync-authorization-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appsync-cache-ct-encryption-at-rest",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "appsync-cache-ct-encryption-at-rest",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appsync-cache-ct-encryption-in-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "appsync-cache-ct-encryption-in-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appsync-cache-encryption-at-rest",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "appsync-cache-encryption-at-rest",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appsync-graphql-api-xray-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "appsync-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "appsync-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "aps-rule-groups-namespace-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "aps-rule-groups-namespace-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "athena-data-catalog-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "athena-prepared-statement-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "athena-workgroup-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "athena-workgroup-encrypted-at-rest",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "athena-workgroup-encrypted-at-rest",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "athena-workgroup-enforce-workgroup-configuration",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "athena-workgroup-engine-version-auto-upgrade",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "athena-workgroup-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "athena-workgroup-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "auditmanager-assessment-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "auditmanager-assessment-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "aurora-global-database-encryption-at-rest",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "aurora-global-database-encryption-at-rest",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "aurora-last-backup-recovery-point-created",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "aurora-meets-restore-time-target",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "aurora-mysql-backtracking-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "aurora-mysql-cluster-audit-logging",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "aurora-mysql-cluster-audit-logging",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "aurora-resources-in-logically-air-gapped-vault",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "aurora-resources-protected-by-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "autoscaling-capacity-rebalancing",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "autoscaling-group-elb-healthcheck-required",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "autoscaling-launch-config-hop-limit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "autoscaling-launch-config-public-ip-disabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "autoscaling-launch-template",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "autoscaling-launchconfig-requires-imdsv2",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "autoscaling-multiple-az",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "autoscaling-multiple-instance-types",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "backup-plan-min-frequency-and-min-retention-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "backup-recovery-point-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "backup-recovery-point-manual-deletion-disabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "backup-recovery-point-manual-deletion-disabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "backup-recovery-point-minimum-retention-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "batch-compute-environment-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "batch-compute-environment-managed",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "batch-compute-environment-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "batch-compute-environment-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "batch-job-queue-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "batch-job-queue-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "batch-job-queue-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "batch-managed-compute-env-allocation-strategy-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "batch-managed-compute-env-compute-resources-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "batch-managed-compute-env-compute-resources-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "batch-managed-compute-environment-using-launch-template",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "batch-managed-spot-compute-environment-max-bid",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "batch-scheduling-policy-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "batch-scheduling-policy-tagged",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "beanstalk-enhanced-health-reporting-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "beanstalk-enhanced-health-reporting-enabled",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "cassandra-keyspace-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "cassandra-keyspace-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "clb-desync-mode-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "clb-multiple-az",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloud-trail-cloud-watch-logs-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloud-trail-cloud-watch-logs-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloud-trail-encryption-enabled",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "cloud-trail-encryption-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloud-trail-log-file-validation-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloud-trail-log-file-validation-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudformation-stack-drift-detection-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cloudformation-stack-drift-detection-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudformation-stack-notification-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudformation-stack-service-role-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudformation-termination-protection-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-accesslogs-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudfront-accesslogs-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cloudfront-associated-with-waf",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cloudfront-associated-with-waf",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-custom-ssl-certificate",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-default-root-object-configured",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-distribution-key-group-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-no-deprecated-ssl-protocols",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-no-deprecated-ssl-protocols",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "cloudfront-origin-access-identity-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cloudfront-origin-access-identity-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-origin-failover-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-origin-lambda-url-oac-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cloudfront-origin-lambda-url-oac-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-s3-origin-access-control-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cloudfront-s3-origin-access-control-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-s3-origin-non-existent-bucket",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-s3-origin-non-existent-bucket",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "cloudfront-security-policy-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cloudfront-security-policy-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-sni-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-sni-enabled",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "cloudfront-ssl-policy-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-ssl-policy-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cloudfront-traffic-to-origin-encrypted",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cloudfront-traffic-to-origin-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudfront-viewer-policy-https",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cloudfront-viewer-policy-https",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudtrail-all-read-s3-data-event-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudtrail-all-read-s3-data-event-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudtrail-all-write-s3-data-event-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudtrail-all-write-s3-data-event-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudtrail-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudtrail-enabled",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "cloudtrail-event-data-store-multi-region",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudtrail-event-data-store-multi-region",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudtrail-s3-bucket-access-logging",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudtrail-s3-bucket-access-logging",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cloudtrail-s3-bucket-public-access-prohibited",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "cloudtrail-s3-bucket-public-access-prohibited",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cloudtrail-s3-dataevents-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudtrail-s3-dataevents-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudtrail-security-trail-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudwatch-alarm-action-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudwatch-alarm-action-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudwatch-alarm-action-enabled-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudwatch-alarm-action-enabled-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudwatch-alarm-description",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudwatch-alarm-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudwatch-alarm-resource-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudwatch-alarm-resource-check",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "cloudwatch-alarm-settings-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudwatch-log-group-encrypted",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cloudwatch-log-group-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cloudwatch-metric-stream-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "cloudwatch-metric-stream-tagged",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "cmk-backing-key-rotation-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cmk-backing-key-rotation-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codeartifact-repository-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "codeartifact-repository-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codebuild-project-artifact-encryption",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codebuild-project-artifact-encryption",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "codebuild-project-environment-privileged-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codebuild-project-environment-privileged-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "codebuild-project-envvar-awscred-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "codebuild-project-envvar-awscred-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codebuild-project-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "codebuild-project-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codebuild-project-s3-logs-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codebuild-project-s3-logs-encrypted",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "codebuild-project-source-repo-url-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codebuild-project-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "codebuild-project-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codebuild-report-group-encrypted-at-rest",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codebuild-report-group-encrypted-at-rest",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "codebuild-report-group-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "codebuild-report-group-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codedeploy-auto-rollback-monitor-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codedeploy-deployment-group-auto-rollback-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codedeploy-deployment-group-outdated-instances-update",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codedeploy-ec2-minimum-healthy-hosts-configured",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codedeploy-lambda-allatonce-traffic-shift-disabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codeguruprofiler-profiling-group-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "codeguruprofiler-profiling-group-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codegurureviewer-repository-association-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "codegurureviewer-repository-association-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "codepipeline-region-fanout-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cognito-identity-pool-unauth-access-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cognito-identity-pool-unauth-access-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cognito-identity-pool-unauthenticated-logins",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cognito-identity-pool-unauthenticated-logins",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cognito-user-pool-advanced-security-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cognito-user-pool-advanced-security-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cognito-user-pool-deletion-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cognito-user-pool-deletion-protection-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cognito-user-pool-mfa-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cognito-user-pool-mfa-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cognito-user-pool-password-policy-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cognito-user-pool-password-policy-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cognito-user-pool-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "cognito-user-pool-tagged",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cognito-userpool-cust-auth-threat-full-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "cognito-userpool-cust-auth-threat-full-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "connect-instance-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "connect-instance-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "custom-eventbus-policy-attached",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "custom-eventbus-policy-attached",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "custom-schema-registry-policy-attached",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "custom-schema-registry-policy-attached",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "customerprofiles-domain-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "customerprofiles-domain-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "customerprofiles-object-type-allow-profile-creation",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "customerprofiles-object-type-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "customerprofiles-object-type-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cw-loggroup-retention-period-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "cw-loggroup-retention-period-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "datasync-location-object-storage-using-https",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "datasync-location-object-storage-using-https",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "datasync-task-data-verification-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "datasync-task-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "datasync-task-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "datasync-task-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "datasync-task-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dax-encryption-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dax-encryption-enabled",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "dax-tls-endpoint-encryption",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "dax-tls-endpoint-encryption",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "db-instance-backup-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "desired-instance-type",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "desired-instance-type",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "devicefarm-instance-profile-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "devicefarm-instance-profile-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "devicefarm-project-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "devicefarm-project-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "devicefarm-test-grid-project-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "devicefarm-test-grid-project-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dms-auto-minor-version-upgrade-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dms-endpoint-ssl-configured",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dms-endpoint-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "dms-endpoint-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dms-mongo-db-authentication-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "dms-mongo-db-authentication-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dms-neptune-iam-authorization-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "dms-neptune-iam-authorization-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dms-redis-tls-enabled",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "dms-redis-tls-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dms-replication-instance-multi-az-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dms-replication-not-public",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "dms-replication-not-public",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dms-replication-task-sourcedb-logging",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "dms-replication-task-sourcedb-logging",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dms-replication-task-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "dms-replication-task-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dms-replication-task-targetdb-logging",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "dms-replication-task-targetdb-logging",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "docdb-cluster-audit-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "docdb-cluster-audit-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "docdb-cluster-backup-retention-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "docdb-cluster-deletion-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "docdb-cluster-encrypted",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "docdb-cluster-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "docdb-cluster-encrypted-in-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "docdb-cluster-encrypted-in-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "docdb-cluster-snapshot-public-prohibited",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dynamodb-autoscaling-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dynamodb-in-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dynamodb-last-backup-recovery-point-created",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dynamodb-meets-restore-time-target",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dynamodb-pitr-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dynamodb-resources-protected-by-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dynamodb-table-deletion-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dynamodb-table-encrypted-kms",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "dynamodb-table-encrypted-kms",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "dynamodb-table-encryption-enabled",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "dynamodb-throughput-limit-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ebs-in-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ebs-last-backup-recovery-point-created",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ebs-meets-restore-time-target",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ebs-optimized-instance",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ebs-resources-in-logically-air-gapped-vault",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ebs-resources-protected-by-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ebs-snapshot-block-public-access",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ebs-snapshot-block-public-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "ebs-snapshot-public-restorable-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-capacity-reservation-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-capacity-reservation-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-carrier-gateway-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-carrier-gateway-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-client-vpn-connection-log-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "ec2-client-vpn-connection-log-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-client-vpn-endpoint-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-client-vpn-endpoint-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-client-vpn-not-authorize-all",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "ec2-client-vpn-not-authorize-all",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-dhcp-options-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-dhcp-options-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-ebs-encryption-by-default",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-ebs-encryption-by-default",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "ec2-enis-source-destination-check-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-fleet-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-fleet-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-imdsv2-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-instance-detailed-monitoring-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-instance-launched-with-allowed-ami",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-instance-managed-by-systems-manager",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-instance-managed-by-systems-manager",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "ec2-instance-multiple-eni-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-instance-no-public-ip",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-instance-profile-attached",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "ec2-instance-profile-attached",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-instances-in-vpc",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "ec2-ipamscope-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-ipamscope-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-last-backup-recovery-point-created",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-launch-template-imdsv2-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-launch-template-public-ip-disabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-launch-template-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-launch-template-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-launch-templates-ebs-volume-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-launch-templates-ebs-volume-encrypted",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "ec2-launchtemplate-ebs-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-managedinstance-applications-blacklisted",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-managedinstance-applications-blacklisted",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "ec2-managedinstance-applications-required",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "ec2-managedinstance-association-compliance-status-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-managedinstance-patch-compliance-status-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-meets-restore-time-target",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-network-insights-access-scope-analysis-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-network-insights-access-scope-analysis-tagged",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "ec2-network-insights-access-scope-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-network-insights-access-scope-tagged",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "ec2-network-insights-analysis-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-network-insights-analysis-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-network-insights-path-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-network-insights-path-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-no-amazon-key-pair",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-paravirtual-instance-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-prefix-list-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-prefix-list-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-resources-in-logically-air-gapped-vault",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-resources-protected-by-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-security-group-attached-to-eni",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-security-group-attached-to-eni",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "ec2-security-group-attached-to-eni-periodic",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "ec2-security-group-attached-to-eni-periodic",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-spot-fleet-request-ct-encryption-at-rest",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "ec2-spot-fleet-request-ct-encryption-at-rest",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-stopped-instance",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-stopped-instance",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "ec2-token-hop-limit-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-traffic-mirror-filter-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-traffic-mirror-filter-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-traffic-mirror-filter-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-traffic-mirror-session-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-traffic-mirror-session-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-traffic-mirror-session-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-traffic-mirror-target-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-traffic-mirror-target-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-traffic-mirror-target-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-transit-gateway-auto-vpc-attach-disabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-transit-gateway-multicast-domain-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-transit-gateway-multicast-domain-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-volume-inuse-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-vpn-connection-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "ec2-vpn-connection-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ec2-vpn-connection-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ec2-vpn-connection-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecr-private-image-scanning-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecr-private-lifecycle-policy-configured",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "ecr-private-lifecycle-policy-configured",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecr-private-tag-immutability-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecr-repository-cmk-encryption-enabled",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "ecr-repository-cmk-encryption-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecr-repository-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ecr-repository-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-awsvpc-networking-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-capacity-provider-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ecs-capacity-provider-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-capacity-provider-termination-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-container-insights-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-containers-nonprivileged",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "ecs-containers-nonprivileged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-containers-readonly-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "ecs-containers-readonly-access",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-fargate-latest-platform-version",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-fargate-latest-platform-version",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "ecs-no-environment-secrets",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-service-propagate-tags-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-task-definition-efs-encryption-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-task-definition-efs-encryption-enabled",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "ecs-task-definition-linux-user-non-root",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-task-definition-log-configuration",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-task-definition-memory-hard-limit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-task-definition-network-mode-not-host",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-task-definition-nonroot-user",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-task-definition-pid-mode-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-task-definition-user-for-host-mode-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "ecs-task-definition-user-for-host-mode-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ecs-task-definition-windows-user-non-admin",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "efs-access-point-enforce-root-directory",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "efs-access-point-enforce-root-directory",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "efs-access-point-enforce-user-identity",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "efs-access-point-enforce-user-identity",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "efs-automatic-backups-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "efs-automatic-backups-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "efs-encrypted-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "efs-encrypted-check",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "efs-file-system-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "efs-file-system-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "efs-filesystem-ct-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "efs-filesystem-ct-encrypted",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "efs-in-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "efs-last-backup-recovery-point-created",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "efs-meets-restore-time-target",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "efs-mount-target-public-accessible",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "efs-mount-target-public-accessible",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "efs-resources-in-logically-air-gapped-vault",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "efs-resources-protected-by-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "eip-attached",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "eks-addon-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "eks-addon-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "eks-cluster-log-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "eks-cluster-log-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "eks-cluster-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "eks-cluster-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "eks-cluster-oldest-supported-version",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "eks-cluster-oldest-supported-version",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "eks-cluster-secrets-encrypted",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "eks-cluster-secrets-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "eks-cluster-supported-version",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "eks-cluster-supported-version",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "eks-endpoint-no-public-access",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "eks-endpoint-no-public-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "eks-fargate-profile-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "eks-fargate-profile-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "eks-secrets-encrypted",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "elastic-beanstalk-logs-to-cloudwatch",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elastic-beanstalk-logs-to-cloudwatch",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "elastic-beanstalk-managed-updates-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticache-auto-minor-version-upgrade-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticache-automatic-backup-check-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticache-rbac-auth-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "elasticache-rbac-auth-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticache-redis-cluster-automatic-backup-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticache-repl-grp-auto-failover-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticache-repl-grp-encrypted-at-rest",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "elasticache-repl-grp-encrypted-at-rest",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticache-repl-grp-encrypted-in-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "elasticache-repl-grp-encrypted-in-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticache-repl-grp-redis-auth-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticache-subnet-group-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticache-supported-engine-version",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticache-supported-engine-version",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "elasticbeanstalk-application-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticbeanstalk-application-version-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticbeanstalk-environment-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticsearch-encrypted-at-rest",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "elasticsearch-encrypted-at-rest",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticsearch-in-vpc-only",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticsearch-logs-to-cloudwatch",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "elasticsearch-logs-to-cloudwatch",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticsearch-node-to-node-encryption-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elasticsearch-node-to-node-encryption-check",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "elb-acm-certificate-required",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "elb-cross-zone-load-balancing-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elb-custom-security-policy-ssl-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "elb-deletion-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elb-internal-scheme-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elb-logging-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "elb-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "elb-predefined-security-policy-ssl-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "elb-predefined-security-policy-ssl-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elb-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "elb-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elb-tls-https-listeners-only",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elb-tls-https-listeners-only",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "elbv2-acm-certificate-required",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elbv2-listener-encryption-in-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "elbv2-listener-encryption-in-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elbv2-multiple-az",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elbv2-predefined-security-policy-ssl-check",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "elbv2-predefined-security-policy-ssl-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "elbv2-targetgroup-healthcheck-protocol-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "elbv2-targetgroup-healthcheck-protocol-encrypted",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "elbv2-targetgroup-protocol-encrypted",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "elbv2-targetgroup-protocol-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "emr-block-public-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "emr-block-public-access",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "emr-kerberos-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "emr-master-no-public-ip",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "emr-security-configuration-encryption-rest",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "emr-security-configuration-encryption-rest",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "emr-security-configuration-encryption-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "emr-security-configuration-encryption-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "encrypted-volumes",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "encrypted-volumes",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "event-data-store-cmk-encryption-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "event-data-store-cmk-encryption-enabled",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "eventschemas-discoverer-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "eventschemas-discoverer-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "eventschemas-registry-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "eventschemas-registry-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "evidently-launch-description",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "evidently-launch-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "evidently-launch-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "evidently-launch-tagged",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "evidently-project-description",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "evidently-project-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "evidently-project-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "evidently-project-tagged",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "evidently-segment-description",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "evidently-segment-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "evidently-segment-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "evidently-segment-tagged",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "fis-experiment-template-log-configuration-exists",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "fis-experiment-template-log-configuration-exists",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "fis-experiment-template-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "fis-experiment-template-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "fms-shield-resource-policy-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "fms-shield-resource-policy-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "fms-webacl-resource-policy-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "fms-webacl-rulegroup-association-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "frauddetector-entity-type-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "frauddetector-entity-type-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "frauddetector-label-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "frauddetector-label-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "frauddetector-outcome-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "frauddetector-outcome-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "frauddetector-variable-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "frauddetector-variable-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "fsx-last-backup-recovery-point-created",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "fsx-lustre-copy-tags-to-backups",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "fsx-meets-restore-time-target",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "fsx-ontap-deployment-type-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "fsx-openzfs-copy-tags-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "fsx-openzfs-deployment-type-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "fsx-resources-protected-by-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "fsx-windows-audit-log-configured",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "fsx-windows-audit-log-configured",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "fsx-windows-deployment-type-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "glb-listener-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "glb-listener-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "glb-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "glb-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "global-endpoint-event-replication-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "glue-job-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "glue-job-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "glue-ml-transform-encrypted-at-rest",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "glue-ml-transform-encrypted-at-rest",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "glue-ml-transform-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "glue-ml-transform-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "glue-spark-job-supported-version",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "glue-spark-job-supported-version",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "groundstation-config-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "groundstation-config-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "groundstation-dataflowendpointgroup-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "groundstation-dataflowendpointgroup-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "groundstation-missionprofile-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "groundstation-missionprofile-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "guardduty-ec2-protection-runtime-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "guardduty-ec2-protection-runtime-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "guardduty-ecs-protection-runtime-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "guardduty-ecs-protection-runtime-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "guardduty-eks-protection-audit-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "guardduty-eks-protection-audit-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "guardduty-eks-protection-runtime-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "guardduty-eks-protection-runtime-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "guardduty-enabled-centralized",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "guardduty-lambda-protection-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "guardduty-lambda-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "guardduty-malware-protection-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "guardduty-malware-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "guardduty-non-archived-findings",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "guardduty-non-archived-findings",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "guardduty-rds-protection-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "guardduty-rds-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "guardduty-runtime-monitoring-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "guardduty-runtime-monitoring-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "guardduty-s3-protection-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "guardduty-s3-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "healthlake-fhirdatastore-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "healthlake-fhirdatastore-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-customer-policy-blocked-kms-actions",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-customer-policy-blocked-kms-actions",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-external-access-analyzer-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-external-access-analyzer-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-group-has-users-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-inline-policy-blocked-kms-actions",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-inline-policy-blocked-kms-actions",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-no-inline-policy-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-no-inline-policy-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-oidc-provider-client-id-list-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-oidc-provider-client-id-list-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-oidc-provider-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iam-oidc-provider-tagged",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-password-policy",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-password-policy",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-policy-blacklisted-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-policy-blacklisted-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-policy-description",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-policy-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-policy-in-use",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-policy-in-use",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "iam-policy-no-statements-with-admin-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-policy-no-statements-with-admin-access",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-policy-no-statements-with-full-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-policy-no-statements-with-full-access",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-role-managed-policy-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-role-managed-policy-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-root-access-key-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-root-access-key-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-saml-provider-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iam-saml-provider-tagged",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-server-certificate-expiration-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-server-certificate-expiration-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-server-certificate-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iam-server-certificate-tagged",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-user-group-membership-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-user-group-membership-check",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iam-user-mfa-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-user-mfa-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-user-no-policies-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-user-no-policies-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iam-user-unused-credentials-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iam-user-unused-credentials-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "imagebuilder-distributionconfiguration-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "imagebuilder-distributionconfiguration-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "imagebuilder-imagepipeline-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "imagebuilder-imagepipeline-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "imagebuilder-imagerecipe-ebs-volumes-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "imagebuilder-imagerecipe-ebs-volumes-encrypted",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "imagebuilder-imagerecipe-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "imagebuilder-imagerecipe-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "imagebuilder-infrastructureconfiguration-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "imagebuilder-infrastructureconfiguration-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "inspector-ec2-scan-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "inspector-ecr-scan-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "inspector-lambda-code-scan-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "inspector-lambda-standard-scan-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "internet-gateway-authorized-vpc-only",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iot-authorizer-token-signing-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iot-authorizer-token-signing-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "iot-job-template-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iot-job-template-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iot-provisioning-template-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iot-provisioning-template-jitp",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iot-provisioning-template-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iot-provisioning-template-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iot-scheduled-audit-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iot-scheduled-audit-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iotdevicedefender-custom-metric-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iotdevicedefender-custom-metric-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iotevents-alarm-model-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iotevents-alarm-model-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iotevents-detector-model-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iotevents-detector-model-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iotevents-input-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iotevents-input-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iotsitewise-asset-model-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iotsitewise-asset-model-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iotsitewise-dashboard-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iotsitewise-dashboard-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iotsitewise-gateway-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iotsitewise-gateway-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iotsitewise-portal-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iotsitewise-portal-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iotsitewise-project-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iotsitewise-project-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iottwinmaker-component-type-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iottwinmaker-component-type-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iottwinmaker-entity-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iottwinmaker-entity-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iottwinmaker-scene-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iottwinmaker-scene-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iottwinmaker-sync-job-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iottwinmaker-sync-job-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iottwinmaker-workspace-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iottwinmaker-workspace-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iotwireless-fuota-task-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iotwireless-fuota-task-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iotwireless-multicast-group-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iotwireless-multicast-group-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "iotwireless-service-profile-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "iotwireless-service-profile-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ivs-channel-playback-authorization-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "ivs-channel-playback-authorization-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ivs-channel-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ivs-channel-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ivs-playback-key-pair-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ivs-playback-key-pair-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ivs-recording-configuration-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ivs-recording-configuration-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "kinesis-firehose-delivery-stream-encrypted",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "kinesis-firehose-delivery-stream-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "kinesis-stream-backup-retention-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "kinesis-stream-encrypted",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "kinesis-stream-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "kinesis-video-stream-minimum-data-retention",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "kinesisvideo-signalingchannel-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "kinesisvideo-signalingchannel-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "kinesisvideo-stream-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "kinesisvideo-stream-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "kms-cmk-not-scheduled-for-deletion",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "kms-cmk-not-scheduled-for-deletion",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "kms-key-policy-no-public-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "kms-key-policy-no-public-access",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "kms-key-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "kms-key-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lambda-concurrency-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lambda-dlq-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lambda-function-application-log-level-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "lambda-function-application-log-level-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lambda-function-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lambda-function-log-format-json",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "lambda-function-log-format-json",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lambda-function-public-access-prohibited",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "lambda-function-public-access-prohibited",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "lambda-function-settings-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lambda-function-system-log-level-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "lambda-function-system-log-level-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lambda-function-xray-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lambda-inside-vpc",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "lambda-inside-vpc",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lambda-vpc-multi-az-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lightsail-bucket-allow-public-overrides-disabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lightsail-bucket-object-versioning-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lightsail-bucket-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "lightsail-bucket-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lightsail-certificate-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "lightsail-certificate-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "lightsail-disk-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "lightsail-disk-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "macie-auto-sensitive-data-discovery-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "macie-auto-sensitive-data-discovery-check",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "macie-status-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "mariadb-publish-logs-to-cloudwatch-logs",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "mariadb-publish-logs-to-cloudwatch-logs",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "mediapackage-packagingconfiguration-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "mediapackage-packagingconfiguration-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "mediatailor-playbackconfiguration-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "mediatailor-playbackconfiguration-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "memorydb-subnetgroup-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "memorydb-subnetgroup-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "mfa-enabled-for-iam-console-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "mfa-enabled-for-iam-console-access",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "mq-active-broker-ldap-authentication",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "mq-active-deployment-mode",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "mq-active-single-instance-broker-storage-type-efs",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "mq-auto-minor-version-upgrade-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "mq-automatic-minor-version-upgrade-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "mq-broker-general-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "mq-broker-general-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "mq-cloudwatch-audit-log-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "mq-cloudwatch-audit-log-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "mq-cloudwatch-audit-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "mq-cloudwatch-audit-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "mq-no-public-access",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "mq-no-public-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "mq-rabbit-deployment-mode",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "msk-cluster-public-access-disabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "msk-cluster-public-access-disabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "msk-cluster-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "msk-cluster-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "msk-connect-connector-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "msk-connect-connector-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "msk-enhanced-monitoring-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "msk-in-cluster-node-require-tls",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "msk-in-cluster-node-require-tls",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "msk-unrestricted-access-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "msk-unrestricted-access-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "multi-region-cloudtrail-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "multi-region-cloudtrail-enabled",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "nacl-no-unrestricted-ssh-rdp",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "nacl-no-unrestricted-ssh-rdp",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "neptune-cluster-backup-retention-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "neptune-cluster-cloudwatch-log-export-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "neptune-cluster-cloudwatch-log-export-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "neptune-cluster-copy-tags-to-snapshot-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "neptune-cluster-deletion-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "neptune-cluster-encrypted",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "neptune-cluster-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "neptune-cluster-iam-database-authentication",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "neptune-cluster-iam-database-authentication",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "neptune-cluster-multi-az-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "neptune-cluster-snapshot-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "neptune-cluster-snapshot-iam-database-auth-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "neptune-cluster-snapshot-iam-database-auth-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "neptune-cluster-snapshot-public-prohibited",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "netfw-deletion-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "netfw-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "netfw-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "netfw-multi-az-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "netfw-policy-default-action-fragment-packets",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "netfw-policy-default-action-fragment-packets",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "netfw-policy-default-action-full-packets",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "netfw-policy-default-action-full-packets",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "netfw-policy-rule-group-associated",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "netfw-policy-rule-group-associated",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "netfw-stateless-rule-group-not-empty",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "netfw-subnet-change-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "nlb-cross-zone-load-balancing-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "nlb-internal-scheme-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "nlb-listener-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "nlb-listener-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "nlb-logging-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "nlb-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "nlb-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "nlb-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "no-unrestricted-route-to-igw",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "no-unrestricted-route-to-igw",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "opensearch-access-control-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "opensearch-access-control-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "opensearch-audit-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "opensearch-audit-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "opensearch-data-node-fault-tolerance",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "opensearch-encrypted-at-rest",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "opensearch-encrypted-at-rest",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "opensearch-https-required",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "opensearch-https-required",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "opensearch-in-vpc-only",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "opensearch-logs-to-cloudwatch",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "opensearch-logs-to-cloudwatch",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "opensearch-node-to-node-encryption-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "opensearch-node-to-node-encryption-check",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "opensearch-primary-node-fault-tolerance",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "opensearch-update-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "opensearchserverless-collection-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "opensearchserverless-collection-standbyreplicas-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "panorama-package-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "panorama-package-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rabbit-mq-supported-version",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rabbit-mq-supported-version",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "rds-aurora-mysql-audit-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "rds-aurora-mysql-audit-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-aurora-postgresql-logs-to-cloudwatch",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-aurora-postgresql-logs-to-cloudwatch",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "rds-automatic-minor-version-upgrade-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-cluster-auto-minor-version-upgrade-enable",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-cluster-backup-retention-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-cluster-default-admin-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-cluster-deletion-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-cluster-encrypted-at-rest",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-cluster-encrypted-at-rest",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "rds-cluster-iam-authentication-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "rds-cluster-iam-authentication-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-cluster-multi-az-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-db-security-group-not-allowed",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-db-security-group-not-allowed",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "rds-enhanced-monitoring-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-event-subscription-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "rds-event-subscription-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-global-cluster-aurora-mysql-supported-version",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-global-cluster-aurora-mysql-supported-version",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "rds-in-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-in-backup-plan",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "rds-instance-default-admin-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-instance-deletion-protection-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-instance-iam-authentication-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "rds-instance-iam-authentication-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-instance-public-access-check",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "rds-instance-public-access-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "rds-instance-subnet-igw-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-last-backup-recovery-point-created",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "rds-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-mariadb-instance-encrypted-in-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "rds-mariadb-instance-encrypted-in-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-meets-restore-time-target",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-multi-az-support",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "rds-mysql-cluster-copy-tags-to-snapshot-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-mysql-instance-encrypted-in-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "rds-mysql-instance-encrypted-in-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-option-group-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "rds-option-group-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-pgsql-cluster-copy-tags-to-snapshot-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-postgres-instance-encrypted-in-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "rds-postgres-instance-encrypted-in-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-postgresql-logs-to-cloudwatch",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-postgresql-logs-to-cloudwatch",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "rds-proxy-tls-encryption",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "rds-proxy-tls-encryption",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-resources-protected-by-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-snapshot-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-snapshots-public-prohibited",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-sql-server-logs-to-cloudwatch",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-sql-server-logs-to-cloudwatch",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "rds-sqlserver-encrypted-in-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "rds-sqlserver-encrypted-in-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rds-storage-encrypted",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "rds-storage-encrypted",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-audit-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "redshift-audit-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-backup-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-cluster-configuration-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "redshift-cluster-configuration-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-cluster-kms-enabled",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "redshift-cluster-kms-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-cluster-maintenancesettings-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-cluster-multi-az-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-cluster-parameter-group-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "redshift-cluster-parameter-group-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-cluster-public-access-check",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "redshift-cluster-public-access-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "redshift-cluster-subnet-group-multi-az",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-default-admin-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-default-db-name-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-enhanced-vpc-routing-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-require-tls-ssl",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "redshift-require-tls-ssl",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-serverless-default-admin-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-serverless-default-db-name-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-serverless-namespace-cmk-encryption",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "redshift-serverless-namespace-cmk-encryption",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-serverless-publish-logs-to-cloudwatch",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-serverless-publish-logs-to-cloudwatch",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "redshift-serverless-workgroup-encrypted-in-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-serverless-workgroup-encrypted-in-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "redshift-serverless-workgroup-no-public-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "redshift-serverless-workgroup-no-public-access",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-serverless-workgroup-routes-within-vpc",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "redshift-unrestricted-port-access",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "redshift-unrestricted-port-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "required-tags",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "resiliencehub-app-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "resiliencehub-app-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "resiliencehub-resiliencypolicy-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "resiliencehub-resiliencypolicy-tagged",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "restricted-common-ports",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "restricted-ssh",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "restricted-ssh",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "root-account-hardware-mfa-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "root-account-hardware-mfa-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "root-account-mfa-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "root-account-mfa-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-health-check-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "route53-health-check-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-hosted-zone-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "route53-hosted-zone-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-query-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "route53-query-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-recovery-control-cluster-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "route53-recovery-control-cluster-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-recovery-readiness-cell-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "route53-recovery-readiness-cell-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-recovery-readiness-readiness-check-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "route53-recovery-readiness-readiness-check-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-recovery-readiness-recovery-group-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "route53-recovery-readiness-recovery-group-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-recovery-readiness-resource-set-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "route53-recovery-readiness-resource-set-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-resolver-firewall-domain-list-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "route53-resolver-firewall-domain-list-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-resolver-firewall-rule-group-association-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "route53-resolver-firewall-rule-group-association-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-resolver-firewall-rule-group-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "route53-resolver-firewall-rule-group-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-resolver-resolver-endpoint-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "route53-resolver-resolver-endpoint-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "route53-resolver-resolver-rule-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "route53-resolver-resolver-rule-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rum-app-monitor-cloudwatch-logs-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "rum-app-monitor-cloudwatch-logs-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "rum-app-monitor-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "rum-app-monitor-tagged",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "s3-access-point-in-vpc-only",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-access-point-in-vpc-only",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-access-point-public-access-blocks",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-access-point-public-access-blocks",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-account-level-public-access-blocks",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-account-level-public-access-blocks",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-account-level-public-access-blocks-periodic",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-account-level-public-access-blocks-periodic",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-bucket-acl-prohibited",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-bucket-acl-prohibited",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-bucket-blacklisted-actions-prohibited",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-bucket-blacklisted-actions-prohibited",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-bucket-cross-region-replication-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-bucket-cross-region-replication-enabled",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-bucket-default-lock-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-bucket-default-lock-enabled",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-bucket-level-public-access-prohibited",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-bucket-level-public-access-prohibited",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-bucket-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "s3-bucket-logging-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-bucket-mfa-delete-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-bucket-mfa-delete-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-bucket-policy-grantee-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-bucket-policy-grantee-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "s3-bucket-policy-not-more-permissive",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-bucket-policy-not-more-permissive",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-bucket-public-read-prohibited",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-bucket-public-read-prohibited",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-bucket-public-write-prohibited",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-bucket-public-write-prohibited",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-bucket-replication-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-bucket-replication-enabled",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-bucket-server-side-encryption-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-bucket-server-side-encryption-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-bucket-ssl-requests-only",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-bucket-ssl-requests-only",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-bucket-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "s3-bucket-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-bucket-versioning-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-bucket-versioning-enabled",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-default-encryption-kms",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "s3-default-encryption-kms",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-directory-bucket-lifecycle-policy-rule-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-directory-bucket-lifecycle-policy-rule-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-event-notifications-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-event-notifications-enabled",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-last-backup-recovery-point-created",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-last-backup-recovery-point-created",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-lifecycle-policy-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-lifecycle-policy-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-meets-restore-time-target",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-meets-restore-time-target",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-resources-in-logically-air-gapped-vault",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-resources-in-logically-air-gapped-vault",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-resources-protected-by-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3-resources-protected-by-backup-plan",
+    "effect": "DataExposure"
+  },
+  {
+    "cause": "s3-version-lifecycle-policy-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "s3-version-lifecycle-policy-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "s3express-dir-bucket-lifecycle-rules-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-app-image-config-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "sagemaker-app-image-config-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-data-quality-job-encrypt-in-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "sagemaker-data-quality-job-encrypt-in-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-data-quality-job-isolation",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-domain-in-vpc",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "sagemaker-domain-in-vpc",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-domain-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "sagemaker-domain-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-endpoint-config-prod-instance-count",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-endpoint-configuration-kms-key-configured",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-endpoint-configuration-kms-key-configured",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "sagemaker-feature-group-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "sagemaker-feature-group-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-featuregroup-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-image-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-image-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "sagemaker-image-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-inferenceexperiment-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "sagemaker-inferenceexperiment-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-model-bias-job-encrypt-in-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "sagemaker-model-bias-job-encrypt-in-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-model-bias-job-isolation",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-model-explainability-job-encrypt-in-transit",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "sagemaker-model-explainability-job-encrypt-in-transit",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-model-in-vpc",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-model-isolation-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-monitoring-schedule-isolation",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-notebook-instance-inside-vpc",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-notebook-instance-kms-key-configured",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-notebook-instance-kms-key-configured",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "sagemaker-notebook-instance-platform-version",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-notebook-instance-platform-version",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "sagemaker-notebook-instance-root-access-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "sagemaker-notebook-instance-root-access-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-notebook-no-direct-internet-access",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sagemaker-notebook-no-direct-internet-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "secretsmanager-rotation-enabled-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "secretsmanager-scheduled-rotation-success-check",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "secretsmanager-scheduled-rotation-success-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "secretsmanager-secret-periodic-rotation",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "secretsmanager-secret-unused",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "secretsmanager-secret-unused",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "secretsmanager-using-cmk",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "secretsmanager-using-cmk",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "security-account-information-provided",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "securityhub-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "service-catalog-portfolio-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "service-catalog-portfolio-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "service-catalog-shared-within-organization",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "service-catalog-shared-within-organization",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "service-vpc-endpoint-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ses-malware-scanning-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ses-sending-tls-required",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "ses-sending-tls-required",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "shield-drt-access",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "shield-drt-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "signer-signingprofile-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "signer-signingprofile-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sns-encrypted-kms",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sns-encrypted-kms",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "sns-topic-message-delivery-notification-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "sns-topic-message-delivery-notification-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sns-topic-no-public-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "sns-topic-no-public-access",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sqs-queue-dlq-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sqs-queue-no-public-access",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "sqs-queue-no-public-access",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "sqs-queue-policy-full-access-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "sqs-queue-policy-full-access-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ssm-automation-block-public-sharing",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ssm-automation-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "ssm-automation-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ssm-document-not-public",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "ssm-document-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "ssm-document-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "step-functions-state-machine-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "step-functions-state-machine-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "stepfunctions-state-machine-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "stepfunctions-state-machine-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "storagegateway-last-backup-recovery-point-created",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "storagegateway-resources-in-logically-air-gapped-vault",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "storagegateway-resources-protected-by-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "subnet-auto-assign-public-ip-disabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-agreement-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-agreement-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "transfer-agreement-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-certificate-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-certificate-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "transfer-certificate-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-connector-as2-encryption-algorithm-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-connector-as2-encryption-algorithm-check",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "transfer-connector-as2-mdn-signing-algorithm-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-connector-as2-signing-algorithm-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-connector-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "transfer-connector-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-connector-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "transfer-connector-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-family-server-no-ftp",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-profile-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "transfer-profile-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-workflow-description",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "transfer-workflow-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "transfer-workflow-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "virtualmachine-last-backup-recovery-point-created",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "virtualmachine-resources-in-logically-air-gapped-vault",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "virtualmachine-resources-protected-by-backup-plan",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "vpc-default-security-group-closed",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "vpc-default-security-group-closed",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "vpc-endpoint-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "vpc-flow-logs-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "vpc-network-acl-unused-check",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "vpc-network-acl-unused-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "vpc-peering-dns-resolution-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "vpc-sg-open-only-to-authorized-ports",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "vpc-sg-open-only-to-authorized-ports",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "vpc-sg-port-restriction-check",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "vpc-sg-port-restriction-check",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "vpc-vpn-2-tunnels-up",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "waf-classic-logging-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "waf-classic-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "waf-global-rule-not-empty",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "waf-global-rulegroup-not-empty",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "waf-global-webacl-not-empty",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "waf-regional-rule-not-empty",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "waf-regional-rulegroup-not-empty",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "waf-regional-webacl-not-empty",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "wafv2-logging-enabled",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "wafv2-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "wafv2-rulegroup-logging-enabled",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "wafv2-rulegroup-logging-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "wafv2-rulegroup-not-empty",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "wafv2-webacl-not-empty",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "workspaces-connection-alias-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "workspaces-connection-alias-tagged",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "workspaces-root-volume-encryption-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "workspaces-root-volume-encryption-enabled",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "workspaces-user-volume-encryption-enabled",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "workspaces-user-volume-encryption-enabled",
+    "effect": "EncryptionRisk"
+  },
+  {
+    "cause": "workspaces-workspace-tagged",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "workspaces-workspace-tagged",
+    "effect": "SecurityMisconfiguration"
+  }
+]

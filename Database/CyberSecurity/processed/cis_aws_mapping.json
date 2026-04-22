@@ -1,0 +1,4076 @@
+[
+  {
+    "cis_id": "1.6",
+    "cis_title": "Address Unauthorized Assets",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.3794775605201721
+  },
+  {
+    "cis_id": "1.6",
+    "cis_title": "Address Unauthorized Assets",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.3503073453903198
+  },
+  {
+    "cis_id": "1.6",
+    "cis_title": "Address Unauthorized Assets",
+    "aws_rule": "vpc-network-acl-unused-check",
+    "aws_identifier": "VPC_NETWORK_ACL_UNUSED_CHECK",
+    "score": 0.34174060821533203
+  },
+  {
+    "cis_id": "1.6",
+    "cis_title": "Address Unauthorized Assets",
+    "aws_rule": "iam-customer-policy-blocked-kms-actions",
+    "aws_identifier": "IAM_CUSTOMER_POLICY_BLOCKED_KMS_ACTIONS",
+    "score": 0.33418071269989014
+  },
+  {
+    "cis_id": "1.6",
+    "cis_title": "Address Unauthorized Assets",
+    "aws_rule": "guardduty-enabled-centralized",
+    "aws_identifier": "GUARDDUTY_ENABLED_CENTRALIZED",
+    "score": 0.3319598436355591
+  },
+  {
+    "cis_id": "1.7",
+    "cis_title": "Deploy Port Level Access Control",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.41461828351020813
+  },
+  {
+    "cis_id": "1.7",
+    "cis_title": "Deploy Port Level Access Control",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.4095692038536072
+  },
+  {
+    "cis_id": "1.7",
+    "cis_title": "Deploy Port Level Access Control",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.3873068690299988
+  },
+  {
+    "cis_id": "1.7",
+    "cis_title": "Deploy Port Level Access Control",
+    "aws_rule": "cognito-user-pool-mfa-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_MFA_ENABLED",
+    "score": 0.3574245572090149
+  },
+  {
+    "cis_id": "1.7",
+    "cis_title": "Deploy Port Level Access Control",
+    "aws_rule": "restricted-common-ports",
+    "aws_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+    "score": 0.3562643229961395
+  },
+  {
+    "cis_id": "1.8",
+    "cis_title": "Utilize Client Certificates to Authenticate Hardware Assets",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.31956425309181213
+  },
+  {
+    "cis_id": "1.8",
+    "cis_title": "Utilize Client Certificates to Authenticate Hardware Assets",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.31956425309181213
+  },
+  {
+    "cis_id": "2.2",
+    "cis_title": "Ensure Software is Supported by Vendor",
+    "aws_rule": "sagemaker-notebook-instance-platform-version",
+    "aws_identifier": "SAGEMAKER_NOTEBOOK_INSTANCE_PLATFORM_VERSION",
+    "score": 0.35475289821624756
+  },
+  {
+    "cis_id": "2.2",
+    "cis_title": "Ensure Software is Supported by Vendor",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.3017883002758026
+  },
+  {
+    "cis_id": "2.6",
+    "cis_title": "Address unapproved software",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.36630648374557495
+  },
+  {
+    "cis_id": "2.6",
+    "cis_title": "Address unapproved software",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.3663032054901123
+  },
+  {
+    "cis_id": "2.6",
+    "cis_title": "Address unapproved software",
+    "aws_rule": "appintegrations-application-approved-origins-check",
+    "aws_identifier": "APPINTEGRATIONS_APPLICATION_APPROVED_ORIGINS_CHECK",
+    "score": 0.34961819648742676
+  },
+  {
+    "cis_id": "2.6",
+    "cis_title": "Address unapproved software",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.3463093042373657
+  },
+  {
+    "cis_id": "2.6",
+    "cis_title": "Address unapproved software",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.3453613519668579
+  },
+  {
+    "cis_id": "2.7",
+    "cis_title": "Utilize Application Whitelisting",
+    "aws_rule": "ec2-managedinstance-applications-blacklisted",
+    "aws_identifier": "EC2_MANAGEDINSTANCE_APPLICATIONS_BLACKLISTED",
+    "score": 0.3934824466705322
+  },
+  {
+    "cis_id": "2.7",
+    "cis_title": "Utilize Application Whitelisting",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.38107168674468994
+  },
+  {
+    "cis_id": "2.7",
+    "cis_title": "Utilize Application Whitelisting",
+    "aws_rule": "codebuild-project-environment-privileged-check",
+    "aws_identifier": "CODEBUILD_PROJECT_ENVIRONMENT_PRIVILEGED_CHECK",
+    "score": 0.3809724450111389
+  },
+  {
+    "cis_id": "2.7",
+    "cis_title": "Utilize Application Whitelisting",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3799225687980652
+  },
+  {
+    "cis_id": "2.7",
+    "cis_title": "Utilize Application Whitelisting",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.36441561579704285
+  },
+  {
+    "cis_id": "2.8",
+    "cis_title": "Implement Application Whitelisting of Libraries",
+    "aws_rule": "ec2-managedinstance-applications-blacklisted",
+    "aws_identifier": "EC2_MANAGEDINSTANCE_APPLICATIONS_BLACKLISTED",
+    "score": 0.36308765411376953
+  },
+  {
+    "cis_id": "2.8",
+    "cis_title": "Implement Application Whitelisting of Libraries",
+    "aws_rule": "codebuild-project-environment-privileged-check",
+    "aws_identifier": "CODEBUILD_PROJECT_ENVIRONMENT_PRIVILEGED_CHECK",
+    "score": 0.3186682462692261
+  },
+  {
+    "cis_id": "2.8",
+    "cis_title": "Implement Application Whitelisting of Libraries",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.31828999519348145
+  },
+  {
+    "cis_id": "2.8",
+    "cis_title": "Implement Application Whitelisting of Libraries",
+    "aws_rule": "appintegrations-application-approved-origins-check",
+    "aws_identifier": "APPINTEGRATIONS_APPLICATION_APPROVED_ORIGINS_CHECK",
+    "score": 0.3172798454761505
+  },
+  {
+    "cis_id": "2.8",
+    "cis_title": "Implement Application Whitelisting of Libraries",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3113413453102112
+  },
+  {
+    "cis_id": "2.9",
+    "cis_title": "Implement Application Whitelisting of Scripts",
+    "aws_rule": "ec2-managedinstance-applications-blacklisted",
+    "aws_identifier": "EC2_MANAGEDINSTANCE_APPLICATIONS_BLACKLISTED",
+    "score": 0.4157978892326355
+  },
+  {
+    "cis_id": "2.9",
+    "cis_title": "Implement Application Whitelisting of Scripts",
+    "aws_rule": "codebuild-project-environment-privileged-check",
+    "aws_identifier": "CODEBUILD_PROJECT_ENVIRONMENT_PRIVILEGED_CHECK",
+    "score": 0.3956097960472107
+  },
+  {
+    "cis_id": "2.9",
+    "cis_title": "Implement Application Whitelisting of Scripts",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3762094974517822
+  },
+  {
+    "cis_id": "2.9",
+    "cis_title": "Implement Application Whitelisting of Scripts",
+    "aws_rule": "guardduty-malware-protection-enabled",
+    "aws_identifier": "GUARDDUTY_MALWARE_PROTECTION_ENABLED",
+    "score": 0.36764511466026306
+  },
+  {
+    "cis_id": "2.9",
+    "cis_title": "Implement Application Whitelisting of Scripts",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.36384522914886475
+  },
+  {
+    "cis_id": "3.1",
+    "cis_title": "Run Automated Vulnerability Scanning Tools",
+    "aws_rule": "inspector-ec2-scan-enabled",
+    "aws_identifier": "INSPECTOR_EC2_SCAN_ENABLED",
+    "score": 0.3210121989250183
+  },
+  {
+    "cis_id": "3.1",
+    "cis_title": "Run Automated Vulnerability Scanning Tools",
+    "aws_rule": "inspector-lambda-standard-scan-enabled",
+    "aws_identifier": "INSPECTOR_LAMBDA_STANDARD_SCAN_ENABLED",
+    "score": 0.3120273947715759
+  },
+  {
+    "cis_id": "3.1",
+    "cis_title": "Run Automated Vulnerability Scanning Tools",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.30350691080093384
+  },
+  {
+    "cis_id": "3.1",
+    "cis_title": "Run Automated Vulnerability Scanning Tools",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.301568865776062
+  },
+  {
+    "cis_id": "3.1",
+    "cis_title": "Run Automated Vulnerability Scanning Tools",
+    "aws_rule": "inspector-ecr-scan-enabled",
+    "aws_identifier": "INSPECTOR_ECR_SCAN_ENABLED",
+    "score": 0.30073535442352295
+  },
+  {
+    "cis_id": "3.2",
+    "cis_title": "Perform Authenticated Vulnerability Scanning",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.3873583674430847
+  },
+  {
+    "cis_id": "3.2",
+    "cis_title": "Perform Authenticated Vulnerability Scanning",
+    "aws_rule": "inspector-ec2-scan-enabled",
+    "aws_identifier": "INSPECTOR_EC2_SCAN_ENABLED",
+    "score": 0.37206393480300903
+  },
+  {
+    "cis_id": "3.2",
+    "cis_title": "Perform Authenticated Vulnerability Scanning",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.37105104327201843
+  },
+  {
+    "cis_id": "3.2",
+    "cis_title": "Perform Authenticated Vulnerability Scanning",
+    "aws_rule": "inspector-ecr-scan-enabled",
+    "aws_identifier": "INSPECTOR_ECR_SCAN_ENABLED",
+    "score": 0.3701472878456116
+  },
+  {
+    "cis_id": "3.2",
+    "cis_title": "Perform Authenticated Vulnerability Scanning",
+    "aws_rule": "inspector-lambda-standard-scan-enabled",
+    "aws_identifier": "INSPECTOR_LAMBDA_STANDARD_SCAN_ENABLED",
+    "score": 0.36964723467826843
+  },
+  {
+    "cis_id": "3.3",
+    "cis_title": "Protect Dedicated Assessment Accounts",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.37407463788986206
+  },
+  {
+    "cis_id": "3.3",
+    "cis_title": "Protect Dedicated Assessment Accounts",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3700793385505676
+  },
+  {
+    "cis_id": "3.3",
+    "cis_title": "Protect Dedicated Assessment Accounts",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.3599165081977844
+  },
+  {
+    "cis_id": "3.3",
+    "cis_title": "Protect Dedicated Assessment Accounts",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.35391491651535034
+  },
+  {
+    "cis_id": "3.3",
+    "cis_title": "Protect Dedicated Assessment Accounts",
+    "aws_rule": "mfa-enabled-for-iam-console-access",
+    "aws_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
+    "score": 0.3455180525779724
+  },
+  {
+    "cis_id": "3.4",
+    "cis_title": "Deploy Automated Operating System Patch Management Tools",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.34591877460479736
+  },
+  {
+    "cis_id": "3.4",
+    "cis_title": "Deploy Automated Operating System Patch Management Tools",
+    "aws_rule": "elastic-beanstalk-managed-updates-enabled",
+    "aws_identifier": "ELASTIC_BEANSTALK_MANAGED_UPDATES_ENABLED",
+    "score": 0.3354828357696533
+  },
+  {
+    "cis_id": "3.4",
+    "cis_title": "Deploy Automated Operating System Patch Management Tools",
+    "aws_rule": "ec2-managedinstance-patch-compliance-status-check",
+    "aws_identifier": "EC2_MANAGEDINSTANCE_PATCH_COMPLIANCE_STATUS_CHECK",
+    "score": 0.32741183042526245
+  },
+  {
+    "cis_id": "3.4",
+    "cis_title": "Deploy Automated Operating System Patch Management Tools",
+    "aws_rule": "codedeploy-auto-rollback-monitor-enabled",
+    "aws_identifier": "CODEDEPLOY_AUTO_ROLLBACK_MONITOR_ENABLED",
+    "score": 0.30092906951904297
+  },
+  {
+    "cis_id": "3.5",
+    "cis_title": "Deploy Automated Software Patch Management Tools",
+    "aws_rule": "ec2-managedinstance-patch-compliance-status-check",
+    "aws_identifier": "EC2_MANAGEDINSTANCE_PATCH_COMPLIANCE_STATUS_CHECK",
+    "score": 0.34956544637680054
+  },
+  {
+    "cis_id": "3.5",
+    "cis_title": "Deploy Automated Software Patch Management Tools",
+    "aws_rule": "elastic-beanstalk-managed-updates-enabled",
+    "aws_identifier": "ELASTIC_BEANSTALK_MANAGED_UPDATES_ENABLED",
+    "score": 0.3400295674800873
+  },
+  {
+    "cis_id": "3.5",
+    "cis_title": "Deploy Automated Software Patch Management Tools",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.3141007721424103
+  },
+  {
+    "cis_id": "3.5",
+    "cis_title": "Deploy Automated Software Patch Management Tools",
+    "aws_rule": "codedeploy-auto-rollback-monitor-enabled",
+    "aws_identifier": "CODEDEPLOY_AUTO_ROLLBACK_MONITOR_ENABLED",
+    "score": 0.30955183506011963
+  },
+  {
+    "cis_id": "3.6",
+    "cis_title": "Compare Back-to-back Vulnerability Scans",
+    "aws_rule": "cloudwatch-alarm-settings-check",
+    "aws_identifier": "CLOUDWATCH_ALARM_SETTINGS_CHECK",
+    "score": 0.34293150901794434
+  },
+  {
+    "cis_id": "3.6",
+    "cis_title": "Compare Back-to-back Vulnerability Scans",
+    "aws_rule": "guardduty-non-archived-findings",
+    "aws_identifier": "GUARDDUTY_NON_ARCHIVED_FINDINGS",
+    "score": 0.32666099071502686
+  },
+  {
+    "cis_id": "4.1",
+    "cis_title": "Maintain Inventory of Administrative Accounts",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3872624337673187
+  },
+  {
+    "cis_id": "4.1",
+    "cis_title": "Maintain Inventory of Administrative Accounts",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.3460100293159485
+  },
+  {
+    "cis_id": "4.1",
+    "cis_title": "Maintain Inventory of Administrative Accounts",
+    "aws_rule": "root-account-mfa-enabled",
+    "aws_identifier": "ROOT_ACCOUNT_MFA_ENABLED",
+    "score": 0.33092764019966125
+  },
+  {
+    "cis_id": "4.1",
+    "cis_title": "Maintain Inventory of Administrative Accounts",
+    "aws_rule": "mfa-enabled-for-iam-console-access",
+    "aws_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
+    "score": 0.33082693815231323
+  },
+  {
+    "cis_id": "4.1",
+    "cis_title": "Maintain Inventory of Administrative Accounts",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.3299044966697693
+  },
+  {
+    "cis_id": "4.2",
+    "cis_title": "Change Default Passwords",
+    "aws_rule": "iam-password-policy",
+    "aws_identifier": "IAM_PASSWORD_POLICY",
+    "score": 0.3800574541091919
+  },
+  {
+    "cis_id": "4.2",
+    "cis_title": "Change Default Passwords",
+    "aws_rule": "cognito-user-pool-password-policy-check",
+    "aws_identifier": "COGNITO_USER_POOL_PASSWORD_POLICY_CHECK",
+    "score": 0.3592943549156189
+  },
+  {
+    "cis_id": "4.2",
+    "cis_title": "Change Default Passwords",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.3224978446960449
+  },
+  {
+    "cis_id": "4.2",
+    "cis_title": "Change Default Passwords",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3142554461956024
+  },
+  {
+    "cis_id": "4.2",
+    "cis_title": "Change Default Passwords",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.31191161274909973
+  },
+  {
+    "cis_id": "4.3",
+    "cis_title": "Ensure the Use of Dedicated Administrative Accounts",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.38276755809783936
+  },
+  {
+    "cis_id": "4.3",
+    "cis_title": "Ensure the Use of Dedicated Administrative Accounts",
+    "aws_rule": "root-account-mfa-enabled",
+    "aws_identifier": "ROOT_ACCOUNT_MFA_ENABLED",
+    "score": 0.35154250264167786
+  },
+  {
+    "cis_id": "4.3",
+    "cis_title": "Ensure the Use of Dedicated Administrative Accounts",
+    "aws_rule": "mfa-enabled-for-iam-console-access",
+    "aws_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
+    "score": 0.3339557945728302
+  },
+  {
+    "cis_id": "4.3",
+    "cis_title": "Ensure the Use of Dedicated Administrative Accounts",
+    "aws_rule": "iam-policy-no-statements-with-admin-access",
+    "aws_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_ADMIN_ACCESS",
+    "score": 0.32941561937332153
+  },
+  {
+    "cis_id": "4.3",
+    "cis_title": "Ensure the Use of Dedicated Administrative Accounts",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.3254351019859314
+  },
+  {
+    "cis_id": "4.4",
+    "cis_title": "Use Unique Passwords",
+    "aws_rule": "cognito-user-pool-password-policy-check",
+    "aws_identifier": "COGNITO_USER_POOL_PASSWORD_POLICY_CHECK",
+    "score": 0.3884354531764984
+  },
+  {
+    "cis_id": "4.4",
+    "cis_title": "Use Unique Passwords",
+    "aws_rule": "root-account-mfa-enabled",
+    "aws_identifier": "ROOT_ACCOUNT_MFA_ENABLED",
+    "score": 0.3711680769920349
+  },
+  {
+    "cis_id": "4.4",
+    "cis_title": "Use Unique Passwords",
+    "aws_rule": "cognito-user-pool-mfa-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_MFA_ENABLED",
+    "score": 0.35623401403427124
+  },
+  {
+    "cis_id": "4.4",
+    "cis_title": "Use Unique Passwords",
+    "aws_rule": "iam-password-policy",
+    "aws_identifier": "IAM_PASSWORD_POLICY",
+    "score": 0.35571974515914917
+  },
+  {
+    "cis_id": "4.4",
+    "cis_title": "Use Unique Passwords",
+    "aws_rule": "mfa-enabled-for-iam-console-access",
+    "aws_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
+    "score": 0.3503454923629761
+  },
+  {
+    "cis_id": "4.5",
+    "cis_title": "Use Multifactor Authentication For All Administrative Access",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.4404461979866028
+  },
+  {
+    "cis_id": "4.5",
+    "cis_title": "Use Multifactor Authentication For All Administrative Access",
+    "aws_rule": "mfa-enabled-for-iam-console-access",
+    "aws_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
+    "score": 0.43291425704956055
+  },
+  {
+    "cis_id": "4.5",
+    "cis_title": "Use Multifactor Authentication For All Administrative Access",
+    "aws_rule": "cognito-user-pool-mfa-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_MFA_ENABLED",
+    "score": 0.4301624298095703
+  },
+  {
+    "cis_id": "4.5",
+    "cis_title": "Use Multifactor Authentication For All Administrative Access",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.4075806736946106
+  },
+  {
+    "cis_id": "4.5",
+    "cis_title": "Use Multifactor Authentication For All Administrative Access",
+    "aws_rule": "root-account-mfa-enabled",
+    "aws_identifier": "ROOT_ACCOUNT_MFA_ENABLED",
+    "score": 0.4048847258090973
+  },
+  {
+    "cis_id": "4.7",
+    "cis_title": "Limit Access to Script Tools",
+    "aws_rule": "codebuild-project-environment-privileged-check",
+    "aws_identifier": "CODEBUILD_PROJECT_ENVIRONMENT_PRIVILEGED_CHECK",
+    "score": 0.4062988758087158
+  },
+  {
+    "cis_id": "4.7",
+    "cis_title": "Limit Access to Script Tools",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.4036431312561035
+  },
+  {
+    "cis_id": "4.7",
+    "cis_title": "Limit Access to Script Tools",
+    "aws_rule": "iam-policy-no-statements-with-admin-access",
+    "aws_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_ADMIN_ACCESS",
+    "score": 0.39676839113235474
+  },
+  {
+    "cis_id": "4.7",
+    "cis_title": "Limit Access to Script Tools",
+    "aws_rule": "iam-policy-no-statements-with-full-access",
+    "aws_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_FULL_ACCESS",
+    "score": 0.3751574158668518
+  },
+  {
+    "cis_id": "4.7",
+    "cis_title": "Limit Access to Script Tools",
+    "aws_rule": "iam-customer-policy-blocked-kms-actions",
+    "aws_identifier": "IAM_CUSTOMER_POLICY_BLOCKED_KMS_ACTIONS",
+    "score": 0.37145310640335083
+  },
+  {
+    "cis_id": "4.8",
+    "cis_title": "Log and Alert on Changes to Administrative Group Membership",
+    "aws_rule": "codedeploy-auto-rollback-monitor-enabled",
+    "aws_identifier": "CODEDEPLOY_AUTO_ROLLBACK_MONITOR_ENABLED",
+    "score": 0.38107314705848694
+  },
+  {
+    "cis_id": "4.8",
+    "cis_title": "Log and Alert on Changes to Administrative Group Membership",
+    "aws_rule": "rds-cluster-default-admin-check",
+    "aws_identifier": "RDS_CLUSTER_DEFAULT_ADMIN_CHECK",
+    "score": 0.37649762630462646
+  },
+  {
+    "cis_id": "4.8",
+    "cis_title": "Log and Alert on Changes to Administrative Group Membership",
+    "aws_rule": "rds-instance-default-admin-check",
+    "aws_identifier": "RDS_INSTANCE_DEFAULT_ADMIN_CHECK",
+    "score": 0.37177106738090515
+  },
+  {
+    "cis_id": "4.8",
+    "cis_title": "Log and Alert on Changes to Administrative Group Membership",
+    "aws_rule": "transfer-connector-logging-enabled",
+    "aws_identifier": "TRANSFER_CONNECTOR_LOGGING_ENABLED",
+    "score": 0.3539730906486511
+  },
+  {
+    "cis_id": "4.8",
+    "cis_title": "Log and Alert on Changes to Administrative Group Membership",
+    "aws_rule": "iam-group-has-users-check",
+    "aws_identifier": "IAM_GROUP_HAS_USERS_CHECK",
+    "score": 0.35120394825935364
+  },
+  {
+    "cis_id": "4.9",
+    "cis_title": "Log and Alert on Unsuccessful Administrative Account Login",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.42414796352386475
+  },
+  {
+    "cis_id": "4.9",
+    "cis_title": "Log and Alert on Unsuccessful Administrative Account Login",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3886179029941559
+  },
+  {
+    "cis_id": "4.9",
+    "cis_title": "Log and Alert on Unsuccessful Administrative Account Login",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.3840516209602356
+  },
+  {
+    "cis_id": "4.9",
+    "cis_title": "Log and Alert on Unsuccessful Administrative Account Login",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.377358078956604
+  },
+  {
+    "cis_id": "4.9",
+    "cis_title": "Log and Alert on Unsuccessful Administrative Account Login",
+    "aws_rule": "root-account-mfa-enabled",
+    "aws_identifier": "ROOT_ACCOUNT_MFA_ENABLED",
+    "score": 0.3623797297477722
+  },
+  {
+    "cis_id": "5.1",
+    "cis_title": "Establish Secure Configurations",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3039182424545288
+  },
+  {
+    "cis_id": "5.4",
+    "cis_title": "Deploy System Configuration Management Tools",
+    "aws_rule": "codedeploy-auto-rollback-monitor-enabled",
+    "aws_identifier": "CODEDEPLOY_AUTO_ROLLBACK_MONITOR_ENABLED",
+    "score": 0.4345329999923706
+  },
+  {
+    "cis_id": "5.4",
+    "cis_title": "Deploy System Configuration Management Tools",
+    "aws_rule": "appconfig-deployment-strategy-replicate-to-ssm",
+    "aws_identifier": "APPCONFIG_DEPLOYMENT_STRATEGY_REPLICATE_TO_SSM",
+    "score": 0.3731544613838196
+  },
+  {
+    "cis_id": "5.4",
+    "cis_title": "Deploy System Configuration Management Tools",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.3461582660675049
+  },
+  {
+    "cis_id": "5.4",
+    "cis_title": "Deploy System Configuration Management Tools",
+    "aws_rule": "appconfig-deployment-strategy-minimum-final-bake-time",
+    "aws_identifier": "APPCONFIG_DEPLOYMENT_STRATEGY_MINIMUM_FINAL_BAKE_TIME",
+    "score": 0.3383801281452179
+  },
+  {
+    "cis_id": "5.4",
+    "cis_title": "Deploy System Configuration Management Tools",
+    "aws_rule": "codedeploy-lambda-allatonce-traffic-shift-disabled",
+    "aws_identifier": "CODEDEPLOY_LAMBDA_ALLATONCE_TRAFFIC_SHIFT_DISABLED",
+    "score": 0.32982027530670166
+  },
+  {
+    "cis_id": "5.5",
+    "cis_title": "Implement Automated Configuration Monitoring Systems",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.38355153799057007
+  },
+  {
+    "cis_id": "5.5",
+    "cis_title": "Implement Automated Configuration Monitoring Systems",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.3812597692012787
+  },
+  {
+    "cis_id": "5.5",
+    "cis_title": "Implement Automated Configuration Monitoring Systems",
+    "aws_rule": "guardduty-enabled-centralized",
+    "aws_identifier": "GUARDDUTY_ENABLED_CENTRALIZED",
+    "score": 0.37528878450393677
+  },
+  {
+    "cis_id": "5.5",
+    "cis_title": "Implement Automated Configuration Monitoring Systems",
+    "aws_rule": "codedeploy-auto-rollback-monitor-enabled",
+    "aws_identifier": "CODEDEPLOY_AUTO_ROLLBACK_MONITOR_ENABLED",
+    "score": 0.3709567189216614
+  },
+  {
+    "cis_id": "5.5",
+    "cis_title": "Implement Automated Configuration Monitoring Systems",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.36616653203964233
+  },
+  {
+    "cis_id": "6.2",
+    "cis_title": "Activate audit logging",
+    "aws_rule": "redshift-audit-logging-enabled",
+    "aws_identifier": "REDSHIFT_AUDIT_LOGGING_ENABLED",
+    "score": 0.4259151816368103
+  },
+  {
+    "cis_id": "6.2",
+    "cis_title": "Activate audit logging",
+    "aws_rule": "opensearch-audit-logging-enabled",
+    "aws_identifier": "OPENSEARCH_AUDIT_LOGGING_ENABLED",
+    "score": 0.3990883529186249
+  },
+  {
+    "cis_id": "6.2",
+    "cis_title": "Activate audit logging",
+    "aws_rule": "rds-aurora-mysql-audit-logging-enabled",
+    "aws_identifier": "RDS_AURORA_MYSQL_AUDIT_LOGGING_ENABLED",
+    "score": 0.39630866050720215
+  },
+  {
+    "cis_id": "6.2",
+    "cis_title": "Activate audit logging",
+    "aws_rule": "aurora-mysql-cluster-audit-logging",
+    "aws_identifier": "AURORA_MYSQL_CLUSTER_AUDIT_LOGGING",
+    "score": 0.39165908098220825
+  },
+  {
+    "cis_id": "6.2",
+    "cis_title": "Activate audit logging",
+    "aws_rule": "waf-classic-logging-enabled",
+    "aws_identifier": "WAF_CLASSIC_LOGGING_ENABLED",
+    "score": 0.3842219114303589
+  },
+  {
+    "cis_id": "6.3",
+    "cis_title": "Enable Detailed Logging",
+    "aws_rule": "nlb-logging-enabled",
+    "aws_identifier": "NLB_LOGGING_ENABLED",
+    "score": 0.3770889341831207
+  },
+  {
+    "cis_id": "6.3",
+    "cis_title": "Enable Detailed Logging",
+    "aws_rule": "transfer-connector-logging-enabled",
+    "aws_identifier": "TRANSFER_CONNECTOR_LOGGING_ENABLED",
+    "score": 0.36533740162849426
+  },
+  {
+    "cis_id": "6.3",
+    "cis_title": "Enable Detailed Logging",
+    "aws_rule": "redshift-audit-logging-enabled",
+    "aws_identifier": "REDSHIFT_AUDIT_LOGGING_ENABLED",
+    "score": 0.3645488917827606
+  },
+  {
+    "cis_id": "6.3",
+    "cis_title": "Enable Detailed Logging",
+    "aws_rule": "step-functions-state-machine-logging-enabled",
+    "aws_identifier": "STEP_FUNCTIONS_STATE_MACHINE_LOGGING_ENABLED",
+    "score": 0.3634718060493469
+  },
+  {
+    "cis_id": "6.3",
+    "cis_title": "Enable Detailed Logging",
+    "aws_rule": "waf-classic-logging-enabled",
+    "aws_identifier": "WAF_CLASSIC_LOGGING_ENABLED",
+    "score": 0.3605133295059204
+  },
+  {
+    "cis_id": "6.4",
+    "cis_title": "Ensure adequate storage for logs",
+    "aws_rule": "ecs-task-definition-log-configuration",
+    "aws_identifier": "ECS_TASK_DEFINITION_LOG_CONFIGURATION",
+    "score": 0.392348051071167
+  },
+  {
+    "cis_id": "6.4",
+    "cis_title": "Ensure adequate storage for logs",
+    "aws_rule": "nlb-logging-enabled",
+    "aws_identifier": "NLB_LOGGING_ENABLED",
+    "score": 0.37368518114089966
+  },
+  {
+    "cis_id": "6.4",
+    "cis_title": "Ensure adequate storage for logs",
+    "aws_rule": "elastic-beanstalk-logs-to-cloudwatch",
+    "aws_identifier": "ELASTIC_BEANSTALK_LOGS_TO_CLOUDWATCH",
+    "score": 0.36520618200302124
+  },
+  {
+    "cis_id": "6.4",
+    "cis_title": "Ensure adequate storage for logs",
+    "aws_rule": "eks-cluster-log-enabled",
+    "aws_identifier": "EKS_CLUSTER_LOG_ENABLED",
+    "score": 0.3650951385498047
+  },
+  {
+    "cis_id": "6.4",
+    "cis_title": "Ensure adequate storage for logs",
+    "aws_rule": "eks-cluster-logging-enabled",
+    "aws_identifier": "EKS_CLUSTER_LOGGING_ENABLED",
+    "score": 0.3592037856578827
+  },
+  {
+    "cis_id": "6.5",
+    "cis_title": "Central Log Management",
+    "aws_rule": "nlb-logging-enabled",
+    "aws_identifier": "NLB_LOGGING_ENABLED",
+    "score": 0.37197476625442505
+  },
+  {
+    "cis_id": "6.5",
+    "cis_title": "Central Log Management",
+    "aws_rule": "redshift-audit-logging-enabled",
+    "aws_identifier": "REDSHIFT_AUDIT_LOGGING_ENABLED",
+    "score": 0.364088773727417
+  },
+  {
+    "cis_id": "6.5",
+    "cis_title": "Central Log Management",
+    "aws_rule": "aurora-mysql-cluster-audit-logging",
+    "aws_identifier": "AURORA_MYSQL_CLUSTER_AUDIT_LOGGING",
+    "score": 0.3575471341609955
+  },
+  {
+    "cis_id": "6.5",
+    "cis_title": "Central Log Management",
+    "aws_rule": "dms-replication-task-sourcedb-logging",
+    "aws_identifier": "DMS_REPLICATION_TASK_SOURCEDB_LOGGING",
+    "score": 0.3467957675457001
+  },
+  {
+    "cis_id": "6.5",
+    "cis_title": "Central Log Management",
+    "aws_rule": "eks-cluster-log-enabled",
+    "aws_identifier": "EKS_CLUSTER_LOG_ENABLED",
+    "score": 0.34657904505729675
+  },
+  {
+    "cis_id": "6.7",
+    "cis_title": "Regularly Review Logs",
+    "aws_rule": "redshift-audit-logging-enabled",
+    "aws_identifier": "REDSHIFT_AUDIT_LOGGING_ENABLED",
+    "score": 0.43469107151031494
+  },
+  {
+    "cis_id": "6.7",
+    "cis_title": "Regularly Review Logs",
+    "aws_rule": "aurora-mysql-cluster-audit-logging",
+    "aws_identifier": "AURORA_MYSQL_CLUSTER_AUDIT_LOGGING",
+    "score": 0.42844435572624207
+  },
+  {
+    "cis_id": "6.7",
+    "cis_title": "Regularly Review Logs",
+    "aws_rule": "rds-aurora-mysql-audit-logging-enabled",
+    "aws_identifier": "RDS_AURORA_MYSQL_AUDIT_LOGGING_ENABLED",
+    "score": 0.4150247573852539
+  },
+  {
+    "cis_id": "6.7",
+    "cis_title": "Regularly Review Logs",
+    "aws_rule": "guardduty-eks-protection-audit-enabled",
+    "aws_identifier": "GUARDDUTY_EKS_PROTECTION_AUDIT_ENABLED",
+    "score": 0.39860057830810547
+  },
+  {
+    "cis_id": "6.7",
+    "cis_title": "Regularly Review Logs",
+    "aws_rule": "opensearch-audit-logging-enabled",
+    "aws_identifier": "OPENSEARCH_AUDIT_LOGGING_ENABLED",
+    "score": 0.397281289100647
+  },
+  {
+    "cis_id": "6.8",
+    "cis_title": "Regularly Tune SIEM",
+    "aws_rule": "cloudwatch-alarm-settings-check",
+    "aws_identifier": "CLOUDWATCH_ALARM_SETTINGS_CHECK",
+    "score": 0.3188571333885193
+  },
+  {
+    "cis_id": "6.8",
+    "cis_title": "Regularly Tune SIEM",
+    "aws_rule": "cloudformation-stack-drift-detection-check",
+    "aws_identifier": "CLOUDFORMATION_STACK_DRIFT_DETECTION_CHECK",
+    "score": 0.30783867835998535
+  },
+  {
+    "cis_id": "7.1",
+    "cis_title": "Ensure Use of Only Fully Supported Browsers and Email Clients",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3181168735027313
+  },
+  {
+    "cis_id": "7.1",
+    "cis_title": "Ensure Use of Only Fully Supported Browsers and Email Clients",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.31658661365509033
+  },
+  {
+    "cis_id": "7.1",
+    "cis_title": "Ensure Use of Only Fully Supported Browsers and Email Clients",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.3070175051689148
+  },
+  {
+    "cis_id": "7.1",
+    "cis_title": "Ensure Use of Only Fully Supported Browsers and Email Clients",
+    "aws_rule": "opensearch-https-required",
+    "aws_identifier": "OPENSEARCH_HTTPS_REQUIRED",
+    "score": 0.3022042512893677
+  },
+  {
+    "cis_id": "7.2",
+    "cis_title": "Disable Unnecessary or Unauthorized Browser or Email Client Plugins",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.3518889546394348
+  },
+  {
+    "cis_id": "7.2",
+    "cis_title": "Disable Unnecessary or Unauthorized Browser or Email Client Plugins",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.3286299705505371
+  },
+  {
+    "cis_id": "7.2",
+    "cis_title": "Disable Unnecessary or Unauthorized Browser or Email Client Plugins",
+    "aws_rule": "sagemaker-notebook-no-direct-internet-access",
+    "aws_identifier": "SAGEMAKER_NOTEBOOK_NO_DIRECT_INTERNET_ACCESS",
+    "score": 0.32676780223846436
+  },
+  {
+    "cis_id": "7.2",
+    "cis_title": "Disable Unnecessary or Unauthorized Browser or Email Client Plugins",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.31370940804481506
+  },
+  {
+    "cis_id": "7.2",
+    "cis_title": "Disable Unnecessary or Unauthorized Browser or Email Client Plugins",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.30387556552886963
+  },
+  {
+    "cis_id": "7.3",
+    "cis_title": "Limit Use of Scripting Languages in Web Browsers and Email Clients",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.3322977125644684
+  },
+  {
+    "cis_id": "7.3",
+    "cis_title": "Limit Use of Scripting Languages in Web Browsers and Email Clients",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3187832236289978
+  },
+  {
+    "cis_id": "7.4",
+    "cis_title": "Maintain and Enforce Network-Based URL Filters",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.5009547472000122
+  },
+  {
+    "cis_id": "7.4",
+    "cis_title": "Maintain and Enforce Network-Based URL Filters",
+    "aws_rule": "opensearch-https-required",
+    "aws_identifier": "OPENSEARCH_HTTPS_REQUIRED",
+    "score": 0.4750988483428955
+  },
+  {
+    "cis_id": "7.4",
+    "cis_title": "Maintain and Enforce Network-Based URL Filters",
+    "aws_rule": "rds-proxy-tls-encryption",
+    "aws_identifier": "RDS_PROXY_TLS_ENCRYPTION",
+    "score": 0.4133172929286957
+  },
+  {
+    "cis_id": "7.4",
+    "cis_title": "Maintain and Enforce Network-Based URL Filters",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.41213327646255493
+  },
+  {
+    "cis_id": "7.4",
+    "cis_title": "Maintain and Enforce Network-Based URL Filters",
+    "aws_rule": "appintegrations-application-approved-origins-check",
+    "aws_identifier": "APPINTEGRATIONS_APPLICATION_APPROVED_ORIGINS_CHECK",
+    "score": 0.40184181928634644
+  },
+  {
+    "cis_id": "7.5",
+    "cis_title": "Subscribe to URL-Categorization Service",
+    "aws_rule": "sns-topic-no-public-access",
+    "aws_identifier": "SNS_TOPIC_NO_PUBLIC_ACCESS",
+    "score": 0.407077819108963
+  },
+  {
+    "cis_id": "7.5",
+    "cis_title": "Subscribe to URL-Categorization Service",
+    "aws_rule": "opensearch-https-required",
+    "aws_identifier": "OPENSEARCH_HTTPS_REQUIRED",
+    "score": 0.394520103931427
+  },
+  {
+    "cis_id": "7.5",
+    "cis_title": "Subscribe to URL-Categorization Service",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.3914511501789093
+  },
+  {
+    "cis_id": "7.5",
+    "cis_title": "Subscribe to URL-Categorization Service",
+    "aws_rule": "opensearch-access-control-enabled",
+    "aws_identifier": "OPENSEARCH_ACCESS_CONTROL_ENABLED",
+    "score": 0.3913859724998474
+  },
+  {
+    "cis_id": "7.5",
+    "cis_title": "Subscribe to URL-Categorization Service",
+    "aws_rule": "iotsitewise-portal-tagged",
+    "aws_identifier": "IOTSITEWISE_PORTAL_TAGGED",
+    "score": 0.3855845332145691
+  },
+  {
+    "cis_id": "7.6",
+    "cis_title": "Log all URL requests",
+    "aws_rule": "waf-classic-logging-enabled",
+    "aws_identifier": "WAF_CLASSIC_LOGGING_ENABLED",
+    "score": 0.351757287979126
+  },
+  {
+    "cis_id": "7.6",
+    "cis_title": "Log all URL requests",
+    "aws_rule": "opensearch-logs-to-cloudwatch",
+    "aws_identifier": "OPENSEARCH_LOGS_TO_CLOUDWATCH",
+    "score": 0.34275931119918823
+  },
+  {
+    "cis_id": "7.6",
+    "cis_title": "Log all URL requests",
+    "aws_rule": "opensearch-https-required",
+    "aws_identifier": "OPENSEARCH_HTTPS_REQUIRED",
+    "score": 0.3404173254966736
+  },
+  {
+    "cis_id": "7.6",
+    "cis_title": "Log all URL requests",
+    "aws_rule": "opensearch-audit-logging-enabled",
+    "aws_identifier": "OPENSEARCH_AUDIT_LOGGING_ENABLED",
+    "score": 0.332105815410614
+  },
+  {
+    "cis_id": "7.6",
+    "cis_title": "Log all URL requests",
+    "aws_rule": "route53-query-logging-enabled",
+    "aws_identifier": "ROUTE53_QUERY_LOGGING_ENABLED",
+    "score": 0.316680908203125
+  },
+  {
+    "cis_id": "7.7",
+    "cis_title": "Use of DNS Filtering Services",
+    "aws_rule": "opensearch-https-required",
+    "aws_identifier": "OPENSEARCH_HTTPS_REQUIRED",
+    "score": 0.35657352209091187
+  },
+  {
+    "cis_id": "7.7",
+    "cis_title": "Use of DNS Filtering Services",
+    "aws_rule": "vpc-peering-dns-resolution-check",
+    "aws_identifier": "VPC_PEERING_DNS_RESOLUTION_CHECK",
+    "score": 0.33935976028442383
+  },
+  {
+    "cis_id": "7.7",
+    "cis_title": "Use of DNS Filtering Services",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.33643752336502075
+  },
+  {
+    "cis_id": "7.7",
+    "cis_title": "Use of DNS Filtering Services",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.326263427734375
+  },
+  {
+    "cis_id": "7.7",
+    "cis_title": "Use of DNS Filtering Services",
+    "aws_rule": "opensearch-access-control-enabled",
+    "aws_identifier": "OPENSEARCH_ACCESS_CONTROL_ENABLED",
+    "score": 0.325464129447937
+  },
+  {
+    "cis_id": "7.8",
+    "cis_title": "Implement DMARC and Enable Receiver-Side Verification",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.3831518888473511
+  },
+  {
+    "cis_id": "7.8",
+    "cis_title": "Implement DMARC and Enable Receiver-Side Verification",
+    "aws_rule": "ses-sending-tls-required",
+    "aws_identifier": "SES_SENDING_TLS_REQUIRED",
+    "score": 0.33068305253982544
+  },
+  {
+    "cis_id": "7.8",
+    "cis_title": "Implement DMARC and Enable Receiver-Side Verification",
+    "aws_rule": "mq-active-broker-ldap-authentication",
+    "aws_identifier": "MQ_ACTIVE_BROKER_LDAP_AUTHENTICATION",
+    "score": 0.30416688323020935
+  },
+  {
+    "cis_id": "7.9",
+    "cis_title": "Block Unnecessary File Types",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.39352622628211975
+  },
+  {
+    "cis_id": "7.9",
+    "cis_title": "Block Unnecessary File Types",
+    "aws_rule": "restricted-common-ports",
+    "aws_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+    "score": 0.3315395712852478
+  },
+  {
+    "cis_id": "7.9",
+    "cis_title": "Block Unnecessary File Types",
+    "aws_rule": "ses-sending-tls-required",
+    "aws_identifier": "SES_SENDING_TLS_REQUIRED",
+    "score": 0.30554255843162537
+  },
+  {
+    "cis_id": "7.9",
+    "cis_title": "Block Unnecessary File Types",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.3045008182525635
+  },
+  {
+    "cis_id": "7.9",
+    "cis_title": "Block Unnecessary File Types",
+    "aws_rule": "iam-inline-policy-blocked-kms-actions",
+    "aws_identifier": "IAM_INLINE_POLICY_BLOCKED_KMS_ACTIONS",
+    "score": 0.3035842180252075
+  },
+  {
+    "cis_id": "7.10",
+    "cis_title": "Sandbox All Email Attachments",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.486346960067749
+  },
+  {
+    "cis_id": "7.10",
+    "cis_title": "Sandbox All Email Attachments",
+    "aws_rule": "guardduty-malware-protection-enabled",
+    "aws_identifier": "GUARDDUTY_MALWARE_PROTECTION_ENABLED",
+    "score": 0.3933502435684204
+  },
+  {
+    "cis_id": "7.10",
+    "cis_title": "Sandbox All Email Attachments",
+    "aws_rule": "inspector-ecr-scan-enabled",
+    "aws_identifier": "INSPECTOR_ECR_SCAN_ENABLED",
+    "score": 0.3298281729221344
+  },
+  {
+    "cis_id": "7.10",
+    "cis_title": "Sandbox All Email Attachments",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.31813645362854004
+  },
+  {
+    "cis_id": "7.10",
+    "cis_title": "Sandbox All Email Attachments",
+    "aws_rule": "restricted-common-ports",
+    "aws_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+    "score": 0.31540799140930176
+  },
+  {
+    "cis_id": "8.2",
+    "cis_title": "Ensure Anti-Malware Software and Signatures are Updated",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.3243216872215271
+  },
+  {
+    "cis_id": "8.2",
+    "cis_title": "Ensure Anti-Malware Software and Signatures are Updated",
+    "aws_rule": "guardduty-malware-protection-enabled",
+    "aws_identifier": "GUARDDUTY_MALWARE_PROTECTION_ENABLED",
+    "score": 0.3179563283920288
+  },
+  {
+    "cis_id": "8.2",
+    "cis_title": "Ensure Anti-Malware Software and Signatures are Updated",
+    "aws_rule": "opensearch-update-check",
+    "aws_identifier": "OPENSEARCH_UPDATE_CHECK",
+    "score": 0.3078887462615967
+  },
+  {
+    "cis_id": "8.2",
+    "cis_title": "Ensure Anti-Malware Software and Signatures are Updated",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.3063024878501892
+  },
+  {
+    "cis_id": "8.2",
+    "cis_title": "Ensure Anti-Malware Software and Signatures are Updated",
+    "aws_rule": "transfer-connector-as2-signing-algorithm-check",
+    "aws_identifier": "TRANSFER_CONNECTOR_AS2_SIGNING_ALGORITHM_CHECK",
+    "score": 0.3044673502445221
+  },
+  {
+    "cis_id": "8.3",
+    "cis_title": "Enable Operating System Anti-Exploitation Features/ Deploy Anti-Exploit Technologies",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.3409093916416168
+  },
+  {
+    "cis_id": "8.3",
+    "cis_title": "Enable Operating System Anti-Exploitation Features/ Deploy Anti-Exploit Technologies",
+    "aws_rule": "guardduty-malware-protection-enabled",
+    "aws_identifier": "GUARDDUTY_MALWARE_PROTECTION_ENABLED",
+    "score": 0.3400520980358124
+  },
+  {
+    "cis_id": "8.3",
+    "cis_title": "Enable Operating System Anti-Exploitation Features/ Deploy Anti-Exploit Technologies",
+    "aws_rule": "inspector-ecr-scan-enabled",
+    "aws_identifier": "INSPECTOR_ECR_SCAN_ENABLED",
+    "score": 0.3303437829017639
+  },
+  {
+    "cis_id": "8.3",
+    "cis_title": "Enable Operating System Anti-Exploitation Features/ Deploy Anti-Exploit Technologies",
+    "aws_rule": "guardduty-ecs-protection-runtime-enabled",
+    "aws_identifier": "GUARDDUTY_ECS_PROTECTION_RUNTIME_ENABLED",
+    "score": 0.32347142696380615
+  },
+  {
+    "cis_id": "8.3",
+    "cis_title": "Enable Operating System Anti-Exploitation Features/ Deploy Anti-Exploit Technologies",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3148157298564911
+  },
+  {
+    "cis_id": "8.4",
+    "cis_title": "Configure Anti-Malware Scanning of Removable Devices",
+    "aws_rule": "guardduty-malware-protection-enabled",
+    "aws_identifier": "GUARDDUTY_MALWARE_PROTECTION_ENABLED",
+    "score": 0.38807564973831177
+  },
+  {
+    "cis_id": "8.4",
+    "cis_title": "Configure Anti-Malware Scanning of Removable Devices",
+    "aws_rule": "ecr-private-image-scanning-enabled",
+    "aws_identifier": "ECR_PRIVATE_IMAGE_SCANNING_ENABLED",
+    "score": 0.3640420436859131
+  },
+  {
+    "cis_id": "8.4",
+    "cis_title": "Configure Anti-Malware Scanning of Removable Devices",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.35747653245925903
+  },
+  {
+    "cis_id": "8.4",
+    "cis_title": "Configure Anti-Malware Scanning of Removable Devices",
+    "aws_rule": "inspector-ecr-scan-enabled",
+    "aws_identifier": "INSPECTOR_ECR_SCAN_ENABLED",
+    "score": 0.3484802842140198
+  },
+  {
+    "cis_id": "8.4",
+    "cis_title": "Configure Anti-Malware Scanning of Removable Devices",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.3314611315727234
+  },
+  {
+    "cis_id": "8.5",
+    "cis_title": "Configure Devices Not To Auto-Run Content",
+    "aws_rule": "autoscaling-launchconfig-requires-imdsv2",
+    "aws_identifier": "AUTOSCALING_LAUNCHCONFIG_REQUIRES_IMDSV2",
+    "score": 0.36862245202064514
+  },
+  {
+    "cis_id": "8.5",
+    "cis_title": "Configure Devices Not To Auto-Run Content",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.3370250165462494
+  },
+  {
+    "cis_id": "8.5",
+    "cis_title": "Configure Devices Not To Auto-Run Content",
+    "aws_rule": "macie-auto-sensitive-data-discovery-check",
+    "aws_identifier": "MACIE_AUTO_SENSITIVE_DATA_DISCOVERY_CHECK",
+    "score": 0.3287689685821533
+  },
+  {
+    "cis_id": "8.5",
+    "cis_title": "Configure Devices Not To Auto-Run Content",
+    "aws_rule": "iam-inline-policy-blocked-kms-actions",
+    "aws_identifier": "IAM_INLINE_POLICY_BLOCKED_KMS_ACTIONS",
+    "score": 0.3262189030647278
+  },
+  {
+    "cis_id": "8.5",
+    "cis_title": "Configure Devices Not To Auto-Run Content",
+    "aws_rule": "sagemaker-notebook-no-direct-internet-access",
+    "aws_identifier": "SAGEMAKER_NOTEBOOK_NO_DIRECT_INTERNET_ACCESS",
+    "score": 0.3179057836532593
+  },
+  {
+    "cis_id": "8.6",
+    "cis_title": "Centralize Anti-Malware Logging",
+    "aws_rule": "guardduty-malware-protection-enabled",
+    "aws_identifier": "GUARDDUTY_MALWARE_PROTECTION_ENABLED",
+    "score": 0.32319045066833496
+  },
+  {
+    "cis_id": "8.6",
+    "cis_title": "Centralize Anti-Malware Logging",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.3167894184589386
+  },
+  {
+    "cis_id": "8.6",
+    "cis_title": "Centralize Anti-Malware Logging",
+    "aws_rule": "opensearch-logs-to-cloudwatch",
+    "aws_identifier": "OPENSEARCH_LOGS_TO_CLOUDWATCH",
+    "score": 0.3051464557647705
+  },
+  {
+    "cis_id": "8.6",
+    "cis_title": "Centralize Anti-Malware Logging",
+    "aws_rule": "opensearch-audit-logging-enabled",
+    "aws_identifier": "OPENSEARCH_AUDIT_LOGGING_ENABLED",
+    "score": 0.3044867515563965
+  },
+  {
+    "cis_id": "8.7",
+    "cis_title": "Enable DNS Query Logging",
+    "aws_rule": "route53-query-logging-enabled",
+    "aws_identifier": "ROUTE53_QUERY_LOGGING_ENABLED",
+    "score": 0.3781362771987915
+  },
+  {
+    "cis_id": "8.7",
+    "cis_title": "Enable DNS Query Logging",
+    "aws_rule": "opensearch-audit-logging-enabled",
+    "aws_identifier": "OPENSEARCH_AUDIT_LOGGING_ENABLED",
+    "score": 0.3308063745498657
+  },
+  {
+    "cis_id": "8.7",
+    "cis_title": "Enable DNS Query Logging",
+    "aws_rule": "opensearch-logs-to-cloudwatch",
+    "aws_identifier": "OPENSEARCH_LOGS_TO_CLOUDWATCH",
+    "score": 0.32234081625938416
+  },
+  {
+    "cis_id": "8.8",
+    "cis_title": "Enable Command-Line Audit Logging",
+    "aws_rule": "codebuild-project-logging-enabled",
+    "aws_identifier": "CODEBUILD_PROJECT_LOGGING_ENABLED",
+    "score": 0.4244496822357178
+  },
+  {
+    "cis_id": "8.8",
+    "cis_title": "Enable Command-Line Audit Logging",
+    "aws_rule": "opensearch-audit-logging-enabled",
+    "aws_identifier": "OPENSEARCH_AUDIT_LOGGING_ENABLED",
+    "score": 0.4210163950920105
+  },
+  {
+    "cis_id": "8.8",
+    "cis_title": "Enable Command-Line Audit Logging",
+    "aws_rule": "redshift-audit-logging-enabled",
+    "aws_identifier": "REDSHIFT_AUDIT_LOGGING_ENABLED",
+    "score": 0.4149494171142578
+  },
+  {
+    "cis_id": "8.8",
+    "cis_title": "Enable Command-Line Audit Logging",
+    "aws_rule": "waf-classic-logging-enabled",
+    "aws_identifier": "WAF_CLASSIC_LOGGING_ENABLED",
+    "score": 0.39938029646873474
+  },
+  {
+    "cis_id": "8.8",
+    "cis_title": "Enable Command-Line Audit Logging",
+    "aws_rule": "fsx-windows-audit-log-configured",
+    "aws_identifier": "FSX_WINDOWS_AUDIT_LOG_CONFIGURED",
+    "score": 0.39637672901153564
+  },
+  {
+    "cis_id": "9.1",
+    "cis_title": "Associate Active Ports, Services and Protocols to Asset Inventory",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.34188103675842285
+  },
+  {
+    "cis_id": "9.2",
+    "cis_title": "Ensure Only Approved Ports, Protocols and Services Are Running",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.5441583395004272
+  },
+  {
+    "cis_id": "9.2",
+    "cis_title": "Ensure Only Approved Ports, Protocols and Services Are Running",
+    "aws_rule": "nacl-no-unrestricted-ssh-rdp",
+    "aws_identifier": "NACL_NO_UNRESTRICTED_SSH_RDP",
+    "score": 0.5015649199485779
+  },
+  {
+    "cis_id": "9.2",
+    "cis_title": "Ensure Only Approved Ports, Protocols and Services Are Running",
+    "aws_rule": "restricted-common-ports",
+    "aws_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+    "score": 0.49044084548950195
+  },
+  {
+    "cis_id": "9.2",
+    "cis_title": "Ensure Only Approved Ports, Protocols and Services Are Running",
+    "aws_rule": "vpc-sg-open-only-to-authorized-ports",
+    "aws_identifier": "VPC_SG_OPEN_ONLY_TO_AUTHORIZED_PORTS",
+    "score": 0.43697404861450195
+  },
+  {
+    "cis_id": "9.2",
+    "cis_title": "Ensure Only Approved Ports, Protocols and Services Are Running",
+    "aws_rule": "netfw-stateless-rule-group-not-empty",
+    "aws_identifier": "NETFW_STATELESS_RULE_GROUP_NOT_EMPTY",
+    "score": 0.4173606038093567
+  },
+  {
+    "cis_id": "9.3",
+    "cis_title": "Perform Regular Automated Port Scans",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.4502694010734558
+  },
+  {
+    "cis_id": "9.3",
+    "cis_title": "Perform Regular Automated Port Scans",
+    "aws_rule": "inspector-ec2-scan-enabled",
+    "aws_identifier": "INSPECTOR_EC2_SCAN_ENABLED",
+    "score": 0.41105079650878906
+  },
+  {
+    "cis_id": "9.3",
+    "cis_title": "Perform Regular Automated Port Scans",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.41052860021591187
+  },
+  {
+    "cis_id": "9.3",
+    "cis_title": "Perform Regular Automated Port Scans",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.39284467697143555
+  },
+  {
+    "cis_id": "9.3",
+    "cis_title": "Perform Regular Automated Port Scans",
+    "aws_rule": "redshift-unrestricted-port-access",
+    "aws_identifier": "REDSHIFT_UNRESTRICTED_PORT_ACCESS",
+    "score": 0.3821362853050232
+  },
+  {
+    "cis_id": "9.4",
+    "cis_title": "Apply Host-Based Firewalls or Port Filtering",
+    "aws_rule": "restricted-common-ports",
+    "aws_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+    "score": 0.5761916637420654
+  },
+  {
+    "cis_id": "9.4",
+    "cis_title": "Apply Host-Based Firewalls or Port Filtering",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.5038373470306396
+  },
+  {
+    "cis_id": "9.4",
+    "cis_title": "Apply Host-Based Firewalls or Port Filtering",
+    "aws_rule": "nacl-no-unrestricted-ssh-rdp",
+    "aws_identifier": "NACL_NO_UNRESTRICTED_SSH_RDP",
+    "score": 0.48373499512672424
+  },
+  {
+    "cis_id": "9.4",
+    "cis_title": "Apply Host-Based Firewalls or Port Filtering",
+    "aws_rule": "vpc-sg-open-only-to-authorized-ports",
+    "aws_identifier": "VPC_SG_OPEN_ONLY_TO_AUTHORIZED_PORTS",
+    "score": 0.41586291790008545
+  },
+  {
+    "cis_id": "9.4",
+    "cis_title": "Apply Host-Based Firewalls or Port Filtering",
+    "aws_rule": "netfw-stateless-rule-group-not-empty",
+    "aws_identifier": "NETFW_STATELESS_RULE_GROUP_NOT_EMPTY",
+    "score": 0.3911679685115814
+  },
+  {
+    "cis_id": "9.5",
+    "cis_title": "Implement Application Firewalls",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.42850708961486816
+  },
+  {
+    "cis_id": "9.5",
+    "cis_title": "Implement Application Firewalls",
+    "aws_rule": "restricted-common-ports",
+    "aws_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+    "score": 0.40865910053253174
+  },
+  {
+    "cis_id": "9.5",
+    "cis_title": "Implement Application Firewalls",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.36673885583877563
+  },
+  {
+    "cis_id": "9.5",
+    "cis_title": "Implement Application Firewalls",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.3636041283607483
+  },
+  {
+    "cis_id": "9.5",
+    "cis_title": "Implement Application Firewalls",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.3623884320259094
+  },
+  {
+    "cis_id": "10.1",
+    "cis_title": "Ensure Regular Automated BackUps",
+    "aws_rule": "backup-plan-min-frequency-and-min-retention-check",
+    "aws_identifier": "BACKUP_PLAN_MIN_FREQUENCY_AND_MIN_RETENTION_CHECK",
+    "score": 0.30815643072128296
+  },
+  {
+    "cis_id": "10.2",
+    "cis_title": "Perform Complete System Backups",
+    "aws_rule": "backup-plan-min-frequency-and-min-retention-check",
+    "aws_identifier": "BACKUP_PLAN_MIN_FREQUENCY_AND_MIN_RETENTION_CHECK",
+    "score": 0.3127334713935852
+  },
+  {
+    "cis_id": "10.3",
+    "cis_title": "Test Data on Backup Media",
+    "aws_rule": "backup-recovery-point-minimum-retention-check",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_MINIMUM_RETENTION_CHECK",
+    "score": 0.3570622503757477
+  },
+  {
+    "cis_id": "10.3",
+    "cis_title": "Test Data on Backup Media",
+    "aws_rule": "backup-plan-min-frequency-and-min-retention-check",
+    "aws_identifier": "BACKUP_PLAN_MIN_FREQUENCY_AND_MIN_RETENTION_CHECK",
+    "score": 0.34920161962509155
+  },
+  {
+    "cis_id": "10.3",
+    "cis_title": "Test Data on Backup Media",
+    "aws_rule": "db-instance-backup-enabled",
+    "aws_identifier": "DB_INSTANCE_BACKUP_ENABLED",
+    "score": 0.33307796716690063
+  },
+  {
+    "cis_id": "10.3",
+    "cis_title": "Test Data on Backup Media",
+    "aws_rule": "kinesis-stream-backup-retention-check",
+    "aws_identifier": "KINESIS_STREAM_BACKUP_RETENTION_CHECK",
+    "score": 0.32306599617004395
+  },
+  {
+    "cis_id": "10.3",
+    "cis_title": "Test Data on Backup Media",
+    "aws_rule": "fsx-resources-protected-by-backup-plan",
+    "aws_identifier": "FSX_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
+    "score": 0.31963402032852173
+  },
+  {
+    "cis_id": "10.4",
+    "cis_title": "Ensure Protection of Backups",
+    "aws_rule": "ec2-resources-protected-by-backup-plan",
+    "aws_identifier": "EC2_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
+    "score": 0.4427356421947479
+  },
+  {
+    "cis_id": "10.4",
+    "cis_title": "Ensure Protection of Backups",
+    "aws_rule": "virtualmachine-resources-protected-by-backup-plan",
+    "aws_identifier": "VIRTUALMACHINE_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
+    "score": 0.43761199712753296
+  },
+  {
+    "cis_id": "10.4",
+    "cis_title": "Ensure Protection of Backups",
+    "aws_rule": "aurora-resources-protected-by-backup-plan",
+    "aws_identifier": "AURORA_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
+    "score": 0.4236483871936798
+  },
+  {
+    "cis_id": "10.4",
+    "cis_title": "Ensure Protection of Backups",
+    "aws_rule": "rds-resources-protected-by-backup-plan",
+    "aws_identifier": "RDS_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
+    "score": 0.41963499784469604
+  },
+  {
+    "cis_id": "10.4",
+    "cis_title": "Ensure Protection of Backups",
+    "aws_rule": "db-instance-backup-enabled",
+    "aws_identifier": "DB_INSTANCE_BACKUP_ENABLED",
+    "score": 0.41827574372291565
+  },
+  {
+    "cis_id": "10.5",
+    "cis_title": "Ensure Backups Have At least One Non-Continuously Addressable Destination",
+    "aws_rule": "backup-plan-min-frequency-and-min-retention-check",
+    "aws_identifier": "BACKUP_PLAN_MIN_FREQUENCY_AND_MIN_RETENTION_CHECK",
+    "score": 0.5112785696983337
+  },
+  {
+    "cis_id": "10.5",
+    "cis_title": "Ensure Backups Have At least One Non-Continuously Addressable Destination",
+    "aws_rule": "backup-recovery-point-minimum-retention-check",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_MINIMUM_RETENTION_CHECK",
+    "score": 0.4591231942176819
+  },
+  {
+    "cis_id": "10.5",
+    "cis_title": "Ensure Backups Have At least One Non-Continuously Addressable Destination",
+    "aws_rule": "fsx-resources-protected-by-backup-plan",
+    "aws_identifier": "FSX_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
+    "score": 0.4503413438796997
+  },
+  {
+    "cis_id": "10.5",
+    "cis_title": "Ensure Backups Have At least One Non-Continuously Addressable Destination",
+    "aws_rule": "virtualmachine-resources-protected-by-backup-plan",
+    "aws_identifier": "VIRTUALMACHINE_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
+    "score": 0.4476856291294098
+  },
+  {
+    "cis_id": "10.5",
+    "cis_title": "Ensure Backups Have At least One Non-Continuously Addressable Destination",
+    "aws_rule": "storagegateway-resources-protected-by-backup-plan",
+    "aws_identifier": "STORAGEGATEWAY_RESOURCES_PROTECTED_BY_BACKUP_PLAN",
+    "score": 0.4259181618690491
+  },
+  {
+    "cis_id": "11.1",
+    "cis_title": "Maintain Standard Security Configurations for Network Devices",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3281562626361847
+  },
+  {
+    "cis_id": "11.2",
+    "cis_title": "Document Traffic Configuration Rules",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.44192564487457275
+  },
+  {
+    "cis_id": "11.2",
+    "cis_title": "Document Traffic Configuration Rules",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.4345603883266449
+  },
+  {
+    "cis_id": "11.2",
+    "cis_title": "Document Traffic Configuration Rules",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.43164610862731934
+  },
+  {
+    "cis_id": "11.2",
+    "cis_title": "Document Traffic Configuration Rules",
+    "aws_rule": "nlb-logging-enabled",
+    "aws_identifier": "NLB_LOGGING_ENABLED",
+    "score": 0.41940581798553467
+  },
+  {
+    "cis_id": "11.2",
+    "cis_title": "Document Traffic Configuration Rules",
+    "aws_rule": "transfer-connector-as2-encryption-algorithm-check",
+    "aws_identifier": "TRANSFER_CONNECTOR_AS2_ENCRYPTION_ALGORITHM_CHECK",
+    "score": 0.4166175127029419
+  },
+  {
+    "cis_id": "11.3",
+    "cis_title": "Use Automated Tools to Verify Standard Device Configurations and Detect Changes",
+    "aws_rule": "vpc-network-acl-unused-check",
+    "aws_identifier": "VPC_NETWORK_ACL_UNUSED_CHECK",
+    "score": 0.37153011560440063
+  },
+  {
+    "cis_id": "11.3",
+    "cis_title": "Use Automated Tools to Verify Standard Device Configurations and Detect Changes",
+    "aws_rule": "codedeploy-auto-rollback-monitor-enabled",
+    "aws_identifier": "CODEDEPLOY_AUTO_ROLLBACK_MONITOR_ENABLED",
+    "score": 0.3650006055831909
+  },
+  {
+    "cis_id": "11.3",
+    "cis_title": "Use Automated Tools to Verify Standard Device Configurations and Detect Changes",
+    "aws_rule": "transfer-connector-as2-signing-algorithm-check",
+    "aws_identifier": "TRANSFER_CONNECTOR_AS2_SIGNING_ALGORITHM_CHECK",
+    "score": 0.36412563920021057
+  },
+  {
+    "cis_id": "11.3",
+    "cis_title": "Use Automated Tools to Verify Standard Device Configurations and Detect Changes",
+    "aws_rule": "ecs-awsvpc-networking-enabled",
+    "aws_identifier": "ECS_AWSVPC_NETWORKING_ENABLED",
+    "score": 0.3623242974281311
+  },
+  {
+    "cis_id": "11.3",
+    "cis_title": "Use Automated Tools to Verify Standard Device Configurations and Detect Changes",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.3609743118286133
+  },
+  {
+    "cis_id": "11.4",
+    "cis_title": "Install the Latest Stable Version of Any Security-Related Updates on All Network Devices",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.3537817597389221
+  },
+  {
+    "cis_id": "11.5",
+    "cis_title": "Manage Network Devices Using Multi-Factor Authentication and Encrypted Sessions",
+    "aws_rule": "mfa-enabled-for-iam-console-access",
+    "aws_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
+    "score": 0.3343384861946106
+  },
+  {
+    "cis_id": "11.5",
+    "cis_title": "Manage Network Devices Using Multi-Factor Authentication and Encrypted Sessions",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.32956790924072266
+  },
+  {
+    "cis_id": "11.5",
+    "cis_title": "Manage Network Devices Using Multi-Factor Authentication and Encrypted Sessions",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.3286237120628357
+  },
+  {
+    "cis_id": "11.5",
+    "cis_title": "Manage Network Devices Using Multi-Factor Authentication and Encrypted Sessions",
+    "aws_rule": "emr-kerberos-enabled",
+    "aws_identifier": "EMR_KERBEROS_ENABLED",
+    "score": 0.3233301043510437
+  },
+  {
+    "cis_id": "11.5",
+    "cis_title": "Manage Network Devices Using Multi-Factor Authentication and Encrypted Sessions",
+    "aws_rule": "athena-workgroup-encrypted-at-rest",
+    "aws_identifier": "ATHENA_WORKGROUP_ENCRYPTED_AT_REST",
+    "score": 0.3169443607330322
+  },
+  {
+    "cis_id": "12.2",
+    "cis_title": "Scan for Unauthorized Connections across Trusted Network Boundaries",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.46470120549201965
+  },
+  {
+    "cis_id": "12.2",
+    "cis_title": "Scan for Unauthorized Connections across Trusted Network Boundaries",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.4363960027694702
+  },
+  {
+    "cis_id": "12.2",
+    "cis_title": "Scan for Unauthorized Connections across Trusted Network Boundaries",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.4292738437652588
+  },
+  {
+    "cis_id": "12.2",
+    "cis_title": "Scan for Unauthorized Connections across Trusted Network Boundaries",
+    "aws_rule": "nacl-no-unrestricted-ssh-rdp",
+    "aws_identifier": "NACL_NO_UNRESTRICTED_SSH_RDP",
+    "score": 0.4202962815761566
+  },
+  {
+    "cis_id": "12.2",
+    "cis_title": "Scan for Unauthorized Connections across Trusted Network Boundaries",
+    "aws_rule": "vpc-network-acl-unused-check",
+    "aws_identifier": "VPC_NETWORK_ACL_UNUSED_CHECK",
+    "score": 0.4096840023994446
+  },
+  {
+    "cis_id": "12.3",
+    "cis_title": "Deny Communications with Known Malicious IP Addresses",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.4222797155380249
+  },
+  {
+    "cis_id": "12.3",
+    "cis_title": "Deny Communications with Known Malicious IP Addresses",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.4168248176574707
+  },
+  {
+    "cis_id": "12.3",
+    "cis_title": "Deny Communications with Known Malicious IP Addresses",
+    "aws_rule": "ec2-instance-no-public-ip",
+    "aws_identifier": "EC2_INSTANCE_NO_PUBLIC_IP",
+    "score": 0.3886870741844177
+  },
+  {
+    "cis_id": "12.3",
+    "cis_title": "Deny Communications with Known Malicious IP Addresses",
+    "aws_rule": "nacl-no-unrestricted-ssh-rdp",
+    "aws_identifier": "NACL_NO_UNRESTRICTED_SSH_RDP",
+    "score": 0.3737441301345825
+  },
+  {
+    "cis_id": "12.3",
+    "cis_title": "Deny Communications with Known Malicious IP Addresses",
+    "aws_rule": "restricted-common-ports",
+    "aws_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+    "score": 0.36348584294319153
+  },
+  {
+    "cis_id": "12.4",
+    "cis_title": "Deny Communication over Unauthorized Ports",
+    "aws_rule": "restricted-common-ports",
+    "aws_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+    "score": 0.5394238829612732
+  },
+  {
+    "cis_id": "12.4",
+    "cis_title": "Deny Communication over Unauthorized Ports",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.5255981683731079
+  },
+  {
+    "cis_id": "12.4",
+    "cis_title": "Deny Communication over Unauthorized Ports",
+    "aws_rule": "nacl-no-unrestricted-ssh-rdp",
+    "aws_identifier": "NACL_NO_UNRESTRICTED_SSH_RDP",
+    "score": 0.5121446847915649
+  },
+  {
+    "cis_id": "12.4",
+    "cis_title": "Deny Communication over Unauthorized Ports",
+    "aws_rule": "redshift-unrestricted-port-access",
+    "aws_identifier": "REDSHIFT_UNRESTRICTED_PORT_ACCESS",
+    "score": 0.44628971815109253
+  },
+  {
+    "cis_id": "12.4",
+    "cis_title": "Deny Communication over Unauthorized Ports",
+    "aws_rule": "vpc-sg-open-only-to-authorized-ports",
+    "aws_identifier": "VPC_SG_OPEN_ONLY_TO_AUTHORIZED_PORTS",
+    "score": 0.4323960542678833
+  },
+  {
+    "cis_id": "12.5",
+    "cis_title": "Configure Monitoring Systems to Record Network Packets",
+    "aws_rule": "nlb-logging-enabled",
+    "aws_identifier": "NLB_LOGGING_ENABLED",
+    "score": 0.36739224195480347
+  },
+  {
+    "cis_id": "12.5",
+    "cis_title": "Configure Monitoring Systems to Record Network Packets",
+    "aws_rule": "ec2-vpn-connection-logging-enabled",
+    "aws_identifier": "EC2_VPN_CONNECTION_LOGGING_ENABLED",
+    "score": 0.3458760976791382
+  },
+  {
+    "cis_id": "12.5",
+    "cis_title": "Configure Monitoring Systems to Record Network Packets",
+    "aws_rule": "athena-workgroup-logging-enabled",
+    "aws_identifier": "ATHENA_WORKGROUP_LOGGING_ENABLED",
+    "score": 0.3380318582057953
+  },
+  {
+    "cis_id": "12.5",
+    "cis_title": "Configure Monitoring Systems to Record Network Packets",
+    "aws_rule": "msk-connect-connector-logging-enabled",
+    "aws_identifier": "MSK_CONNECT_CONNECTOR_LOGGING_ENABLED",
+    "score": 0.3353447914123535
+  },
+  {
+    "cis_id": "12.5",
+    "cis_title": "Configure Monitoring Systems to Record Network Packets",
+    "aws_rule": "wafv2-rulegroup-logging-enabled",
+    "aws_identifier": "WAFV2_RULEGROUP_LOGGING_ENABLED",
+    "score": 0.3314473628997803
+  },
+  {
+    "cis_id": "12.6",
+    "cis_title": "Deploy Network-Based IDS Sensors",
+    "aws_rule": "iotdevicedefender-custom-metric-tagged",
+    "aws_identifier": "IOTDEVICEDEFENDER_CUSTOM_METRIC_TAGGED",
+    "score": 0.3312864303588867
+  },
+  {
+    "cis_id": "12.6",
+    "cis_title": "Deploy Network-Based IDS Sensors",
+    "aws_rule": "neptune-cluster-iam-database-authentication",
+    "aws_identifier": "NEPTUNE_CLUSTER_IAM_DATABASE_AUTHENTICATION",
+    "score": 0.304563045501709
+  },
+  {
+    "cis_id": "12.7",
+    "cis_title": "Deploy Network-Based Intrusion Prevention Systems",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.3587084412574768
+  },
+  {
+    "cis_id": "12.7",
+    "cis_title": "Deploy Network-Based Intrusion Prevention Systems",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.31553471088409424
+  },
+  {
+    "cis_id": "12.7",
+    "cis_title": "Deploy Network-Based Intrusion Prevention Systems",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.3152802586555481
+  },
+  {
+    "cis_id": "12.7",
+    "cis_title": "Deploy Network-Based Intrusion Prevention Systems",
+    "aws_rule": "iam-inline-policy-blocked-kms-actions",
+    "aws_identifier": "IAM_INLINE_POLICY_BLOCKED_KMS_ACTIONS",
+    "score": 0.3110840916633606
+  },
+  {
+    "cis_id": "12.7",
+    "cis_title": "Deploy Network-Based Intrusion Prevention Systems",
+    "aws_rule": "iam-customer-policy-blocked-kms-actions",
+    "aws_identifier": "IAM_CUSTOMER_POLICY_BLOCKED_KMS_ACTIONS",
+    "score": 0.3066502511501312
+  },
+  {
+    "cis_id": "12.8",
+    "cis_title": "Deploy NetFlow Collection on Networking Boundary Devices",
+    "aws_rule": "netfw-logging-enabled",
+    "aws_identifier": "NETFW_LOGGING_ENABLED",
+    "score": 0.4027732312679291
+  },
+  {
+    "cis_id": "12.8",
+    "cis_title": "Deploy NetFlow Collection on Networking Boundary Devices",
+    "aws_rule": "nlb-logging-enabled",
+    "aws_identifier": "NLB_LOGGING_ENABLED",
+    "score": 0.37046486139297485
+  },
+  {
+    "cis_id": "12.8",
+    "cis_title": "Deploy NetFlow Collection on Networking Boundary Devices",
+    "aws_rule": "athena-workgroup-logging-enabled",
+    "aws_identifier": "ATHENA_WORKGROUP_LOGGING_ENABLED",
+    "score": 0.35424408316612244
+  },
+  {
+    "cis_id": "12.8",
+    "cis_title": "Deploy NetFlow Collection on Networking Boundary Devices",
+    "aws_rule": "wafv2-rulegroup-logging-enabled",
+    "aws_identifier": "WAFV2_RULEGROUP_LOGGING_ENABLED",
+    "score": 0.3377940058708191
+  },
+  {
+    "cis_id": "12.8",
+    "cis_title": "Deploy NetFlow Collection on Networking Boundary Devices",
+    "aws_rule": "neptune-cluster-cloudwatch-log-export-enabled",
+    "aws_identifier": "NEPTUNE_CLUSTER_CLOUDWATCH_LOG_EXPORT_ENABLED",
+    "score": 0.328520268201828
+  },
+  {
+    "cis_id": "12.9",
+    "cis_title": "Deploy Application Layer Filtering Proxy Server",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.4142332375049591
+  },
+  {
+    "cis_id": "12.9",
+    "cis_title": "Deploy Application Layer Filtering Proxy Server",
+    "aws_rule": "restricted-common-ports",
+    "aws_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+    "score": 0.40579208731651306
+  },
+  {
+    "cis_id": "12.9",
+    "cis_title": "Deploy Application Layer Filtering Proxy Server",
+    "aws_rule": "appmesh-mesh-deny-tcp-forwarding",
+    "aws_identifier": "APPMESH_MESH_DENY_TCP_FORWARDING",
+    "score": 0.40080633759498596
+  },
+  {
+    "cis_id": "12.9",
+    "cis_title": "Deploy Application Layer Filtering Proxy Server",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.4000306725502014
+  },
+  {
+    "cis_id": "12.9",
+    "cis_title": "Deploy Application Layer Filtering Proxy Server",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.3967549800872803
+  },
+  {
+    "cis_id": "12.10",
+    "cis_title": "Decrypt Network Traffic at Proxy",
+    "aws_rule": "appsync-cache-ct-encryption-in-transit",
+    "aws_identifier": "APPSYNC_CACHE_CT_ENCRYPTION_IN_TRANSIT",
+    "score": 0.3808654844760895
+  },
+  {
+    "cis_id": "12.10",
+    "cis_title": "Decrypt Network Traffic at Proxy",
+    "aws_rule": "cloudfront-traffic-to-origin-encrypted",
+    "aws_identifier": "CLOUDFRONT_TRAFFIC_TO_ORIGIN_ENCRYPTED",
+    "score": 0.3807564675807953
+  },
+  {
+    "cis_id": "12.10",
+    "cis_title": "Decrypt Network Traffic at Proxy",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.3760918378829956
+  },
+  {
+    "cis_id": "12.10",
+    "cis_title": "Decrypt Network Traffic at Proxy",
+    "aws_rule": "rds-proxy-tls-encryption",
+    "aws_identifier": "RDS_PROXY_TLS_ENCRYPTION",
+    "score": 0.35991722345352173
+  },
+  {
+    "cis_id": "12.10",
+    "cis_title": "Decrypt Network Traffic at Proxy",
+    "aws_rule": "opensearch-node-to-node-encryption-check",
+    "aws_identifier": "OPENSEARCH_NODE_TO_NODE_ENCRYPTION_CHECK",
+    "score": 0.3575258255004883
+  },
+  {
+    "cis_id": "12.11",
+    "cis_title": "Require All Remote Login to Use Multi-Factor Authentication",
+    "aws_rule": "mfa-enabled-for-iam-console-access",
+    "aws_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
+    "score": 0.4163360893726349
+  },
+  {
+    "cis_id": "12.11",
+    "cis_title": "Require All Remote Login to Use Multi-Factor Authentication",
+    "aws_rule": "cognito-user-pool-mfa-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_MFA_ENABLED",
+    "score": 0.4067295491695404
+  },
+  {
+    "cis_id": "12.11",
+    "cis_title": "Require All Remote Login to Use Multi-Factor Authentication",
+    "aws_rule": "root-account-mfa-enabled",
+    "aws_identifier": "ROOT_ACCOUNT_MFA_ENABLED",
+    "score": 0.40005022287368774
+  },
+  {
+    "cis_id": "12.11",
+    "cis_title": "Require All Remote Login to Use Multi-Factor Authentication",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.3991285562515259
+  },
+  {
+    "cis_id": "12.11",
+    "cis_title": "Require All Remote Login to Use Multi-Factor Authentication",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.396173894405365
+  },
+  {
+    "cis_id": "13.2",
+    "cis_title": "Remove Sensitive Data or Systems Not Regularly Accessed by Organization",
+    "aws_rule": "backup-recovery-point-manual-deletion-disabled",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_MANUAL_DELETION_DISABLED",
+    "score": 0.3740830421447754
+  },
+  {
+    "cis_id": "13.2",
+    "cis_title": "Remove Sensitive Data or Systems Not Regularly Accessed by Organization",
+    "aws_rule": "backup-recovery-point-encrypted",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_ENCRYPTED",
+    "score": 0.3316623568534851
+  },
+  {
+    "cis_id": "13.2",
+    "cis_title": "Remove Sensitive Data or Systems Not Regularly Accessed by Organization",
+    "aws_rule": "cognito-user-pool-deletion-protection-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_DELETION_PROTECTION_ENABLED",
+    "score": 0.32753661274909973
+  },
+  {
+    "cis_id": "13.2",
+    "cis_title": "Remove Sensitive Data or Systems Not Regularly Accessed by Organization",
+    "aws_rule": "iam-user-unused-credentials-check",
+    "aws_identifier": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
+    "score": 0.3207411468029022
+  },
+  {
+    "cis_id": "13.2",
+    "cis_title": "Remove Sensitive Data or Systems Not Regularly Accessed by Organization",
+    "aws_rule": "neptune-cluster-deletion-protection-enabled",
+    "aws_identifier": "NEPTUNE_CLUSTER_DELETION_PROTECTION_ENABLED",
+    "score": 0.3124467730522156
+  },
+  {
+    "cis_id": "13.3",
+    "cis_title": "Monitor and Block Unauthorized Network Traffic",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.39159905910491943
+  },
+  {
+    "cis_id": "13.3",
+    "cis_title": "Monitor and Block Unauthorized Network Traffic",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.3799635171890259
+  },
+  {
+    "cis_id": "13.3",
+    "cis_title": "Monitor and Block Unauthorized Network Traffic",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.37822234630584717
+  },
+  {
+    "cis_id": "13.3",
+    "cis_title": "Monitor and Block Unauthorized Network Traffic",
+    "aws_rule": "restricted-common-ports",
+    "aws_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+    "score": 0.37410610914230347
+  },
+  {
+    "cis_id": "13.3",
+    "cis_title": "Monitor and Block Unauthorized Network Traffic",
+    "aws_rule": "guardduty-eks-protection-audit-enabled",
+    "aws_identifier": "GUARDDUTY_EKS_PROTECTION_AUDIT_ENABLED",
+    "score": 0.3654012084007263
+  },
+  {
+    "cis_id": "13.4",
+    "cis_title": "Only Allow Access to Authorized Cloud Storage or Email Providers",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.5164358019828796
+  },
+  {
+    "cis_id": "13.4",
+    "cis_title": "Only Allow Access to Authorized Cloud Storage or Email Providers",
+    "aws_rule": "s3-bucket-policy-grantee-check",
+    "aws_identifier": "S3_BUCKET_POLICY_GRANTEE_CHECK",
+    "score": 0.5109614729881287
+  },
+  {
+    "cis_id": "13.4",
+    "cis_title": "Only Allow Access to Authorized Cloud Storage or Email Providers",
+    "aws_rule": "cloudtrail-s3-bucket-public-access-prohibited",
+    "aws_identifier": "CLOUDTRAIL_S3_BUCKET_PUBLIC_ACCESS_PROHIBITED",
+    "score": 0.5038145780563354
+  },
+  {
+    "cis_id": "13.4",
+    "cis_title": "Only Allow Access to Authorized Cloud Storage or Email Providers",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.485922634601593
+  },
+  {
+    "cis_id": "13.4",
+    "cis_title": "Only Allow Access to Authorized Cloud Storage or Email Providers",
+    "aws_rule": "s3-bucket-public-read-prohibited",
+    "aws_identifier": "S3_BUCKET_PUBLIC_READ_PROHIBITED",
+    "score": 0.48126906156539917
+  },
+  {
+    "cis_id": "13.5",
+    "cis_title": "Monitor and Detect Any Unauthorized Use of Encryption",
+    "aws_rule": "transfer-connector-as2-encryption-algorithm-check",
+    "aws_identifier": "TRANSFER_CONNECTOR_AS2_ENCRYPTION_ALGORITHM_CHECK",
+    "score": 0.41944873332977295
+  },
+  {
+    "cis_id": "13.5",
+    "cis_title": "Monitor and Detect Any Unauthorized Use of Encryption",
+    "aws_rule": "cloud-trail-encryption-enabled",
+    "aws_identifier": "CLOUD_TRAIL_ENCRYPTION_ENABLED",
+    "score": 0.4176608622074127
+  },
+  {
+    "cis_id": "13.5",
+    "cis_title": "Monitor and Detect Any Unauthorized Use of Encryption",
+    "aws_rule": "ec2-spot-fleet-request-ct-encryption-at-rest",
+    "aws_identifier": "EC2_SPOT_FLEET_REQUEST_CT_ENCRYPTION_AT_REST",
+    "score": 0.41493383049964905
+  },
+  {
+    "cis_id": "13.5",
+    "cis_title": "Monitor and Detect Any Unauthorized Use of Encryption",
+    "aws_rule": "athena-workgroup-encrypted-at-rest",
+    "aws_identifier": "ATHENA_WORKGROUP_ENCRYPTED_AT_REST",
+    "score": 0.41420885920524597
+  },
+  {
+    "cis_id": "13.5",
+    "cis_title": "Monitor and Detect Any Unauthorized Use of Encryption",
+    "aws_rule": "backup-recovery-point-encrypted",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_ENCRYPTED",
+    "score": 0.41336339712142944
+  },
+  {
+    "cis_id": "13.6",
+    "cis_title": "Encrypt the Hard Drive of All Mobile Devices.",
+    "aws_rule": "backup-recovery-point-encrypted",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_ENCRYPTED",
+    "score": 0.3888670802116394
+  },
+  {
+    "cis_id": "13.6",
+    "cis_title": "Encrypt the Hard Drive of All Mobile Devices.",
+    "aws_rule": "efs-filesystem-ct-encrypted",
+    "aws_identifier": "EFS_FILESYSTEM_CT_ENCRYPTED",
+    "score": 0.38406452536582947
+  },
+  {
+    "cis_id": "13.6",
+    "cis_title": "Encrypt the Hard Drive of All Mobile Devices.",
+    "aws_rule": "s3-default-encryption-kms",
+    "aws_identifier": "S3_DEFAULT_ENCRYPTION_KMS",
+    "score": 0.36945977807044983
+  },
+  {
+    "cis_id": "13.6",
+    "cis_title": "Encrypt the Hard Drive of All Mobile Devices.",
+    "aws_rule": "dynamodb-table-encryption-enabled",
+    "aws_identifier": "DYNAMODB_TABLE_ENCRYPTION_ENABLED",
+    "score": 0.3510318398475647
+  },
+  {
+    "cis_id": "13.6",
+    "cis_title": "Encrypt the Hard Drive of All Mobile Devices.",
+    "aws_rule": "ec2-spot-fleet-request-ct-encryption-at-rest",
+    "aws_identifier": "EC2_SPOT_FLEET_REQUEST_CT_ENCRYPTION_AT_REST",
+    "score": 0.3509870767593384
+  },
+  {
+    "cis_id": "13.8",
+    "cis_title": "Manage System's External Removable Media's Read/Write Configurations",
+    "aws_rule": "ecs-containers-readonly-access",
+    "aws_identifier": "ECS_CONTAINERS_READONLY_ACCESS",
+    "score": 0.32409054040908813
+  },
+  {
+    "cis_id": "13.9",
+    "cis_title": "Encrypt Data on USB Storage Devices",
+    "aws_rule": "backup-recovery-point-encrypted",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_ENCRYPTED",
+    "score": 0.38507044315338135
+  },
+  {
+    "cis_id": "13.9",
+    "cis_title": "Encrypt Data on USB Storage Devices",
+    "aws_rule": "ec2-spot-fleet-request-ct-encryption-at-rest",
+    "aws_identifier": "EC2_SPOT_FLEET_REQUEST_CT_ENCRYPTION_AT_REST",
+    "score": 0.36777424812316895
+  },
+  {
+    "cis_id": "13.9",
+    "cis_title": "Encrypt Data on USB Storage Devices",
+    "aws_rule": "efs-filesystem-ct-encrypted",
+    "aws_identifier": "EFS_FILESYSTEM_CT_ENCRYPTED",
+    "score": 0.36130261421203613
+  },
+  {
+    "cis_id": "13.9",
+    "cis_title": "Encrypt Data on USB Storage Devices",
+    "aws_rule": "dynamodb-table-encryption-enabled",
+    "aws_identifier": "DYNAMODB_TABLE_ENCRYPTION_ENABLED",
+    "score": 0.3540194630622864
+  },
+  {
+    "cis_id": "13.9",
+    "cis_title": "Encrypt Data on USB Storage Devices",
+    "aws_rule": "rds-storage-encrypted",
+    "aws_identifier": "RDS_STORAGE_ENCRYPTED",
+    "score": 0.35314422845840454
+  },
+  {
+    "cis_id": "14.1",
+    "cis_title": "Segment the Network Based on Sensitivity",
+    "aws_rule": "vpc-network-acl-unused-check",
+    "aws_identifier": "VPC_NETWORK_ACL_UNUSED_CHECK",
+    "score": 0.31782007217407227
+  },
+  {
+    "cis_id": "14.1",
+    "cis_title": "Segment the Network Based on Sensitivity",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.30956530570983887
+  },
+  {
+    "cis_id": "14.1",
+    "cis_title": "Segment the Network Based on Sensitivity",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.3051147162914276
+  },
+  {
+    "cis_id": "14.1",
+    "cis_title": "Segment the Network Based on Sensitivity",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.30031818151474
+  },
+  {
+    "cis_id": "14.2",
+    "cis_title": "Enable Firewall Filtering Between VLANs",
+    "aws_rule": "vpc-network-acl-unused-check",
+    "aws_identifier": "VPC_NETWORK_ACL_UNUSED_CHECK",
+    "score": 0.4163801074028015
+  },
+  {
+    "cis_id": "14.2",
+    "cis_title": "Enable Firewall Filtering Between VLANs",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.40885791182518005
+  },
+  {
+    "cis_id": "14.2",
+    "cis_title": "Enable Firewall Filtering Between VLANs",
+    "aws_rule": "nacl-no-unrestricted-ssh-rdp",
+    "aws_identifier": "NACL_NO_UNRESTRICTED_SSH_RDP",
+    "score": 0.3944258689880371
+  },
+  {
+    "cis_id": "14.2",
+    "cis_title": "Enable Firewall Filtering Between VLANs",
+    "aws_rule": "sagemaker-model-isolation-enabled",
+    "aws_identifier": "SAGEMAKER_MODEL_ISOLATION_ENABLED",
+    "score": 0.3862612843513489
+  },
+  {
+    "cis_id": "14.2",
+    "cis_title": "Enable Firewall Filtering Between VLANs",
+    "aws_rule": "restricted-common-ports",
+    "aws_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+    "score": 0.36915916204452515
+  },
+  {
+    "cis_id": "14.3",
+    "cis_title": "Disable Workstation to Workstation Communication",
+    "aws_rule": "nacl-no-unrestricted-ssh-rdp",
+    "aws_identifier": "NACL_NO_UNRESTRICTED_SSH_RDP",
+    "score": 0.39882487058639526
+  },
+  {
+    "cis_id": "14.3",
+    "cis_title": "Disable Workstation to Workstation Communication",
+    "aws_rule": "redshift-serverless-workgroup-no-public-access",
+    "aws_identifier": "REDSHIFT_SERVERLESS_WORKGROUP_NO_PUBLIC_ACCESS",
+    "score": 0.3739752471446991
+  },
+  {
+    "cis_id": "14.3",
+    "cis_title": "Disable Workstation to Workstation Communication",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.3375571370124817
+  },
+  {
+    "cis_id": "14.3",
+    "cis_title": "Disable Workstation to Workstation Communication",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.3360025882720947
+  },
+  {
+    "cis_id": "14.3",
+    "cis_title": "Disable Workstation to Workstation Communication",
+    "aws_rule": "restricted-common-ports",
+    "aws_identifier": "RESTRICTED_INCOMING_TRAFFIC",
+    "score": 0.33482125401496887
+  },
+  {
+    "cis_id": "14.4",
+    "cis_title": "Encrypt All Sensitive Information in Transit",
+    "aws_rule": "emr-security-configuration-encryption-transit",
+    "aws_identifier": "EMR_SECURITY_CONFIGURATION_ENCRYPTION_TRANSIT",
+    "score": 0.4969882369041443
+  },
+  {
+    "cis_id": "14.4",
+    "cis_title": "Encrypt All Sensitive Information in Transit",
+    "aws_rule": "appsync-cache-ct-encryption-in-transit",
+    "aws_identifier": "APPSYNC_CACHE_CT_ENCRYPTION_IN_TRANSIT",
+    "score": 0.4947969913482666
+  },
+  {
+    "cis_id": "14.4",
+    "cis_title": "Encrypt All Sensitive Information in Transit",
+    "aws_rule": "backup-recovery-point-encrypted",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_ENCRYPTED",
+    "score": 0.4829024076461792
+  },
+  {
+    "cis_id": "14.4",
+    "cis_title": "Encrypt All Sensitive Information in Transit",
+    "aws_rule": "rds-mysql-instance-encrypted-in-transit",
+    "aws_identifier": "RDS_MYSQL_INSTANCE_ENCRYPTED_IN_TRANSIT",
+    "score": 0.47758251428604126
+  },
+  {
+    "cis_id": "14.4",
+    "cis_title": "Encrypt All Sensitive Information in Transit",
+    "aws_rule": "ec2-spot-fleet-request-ct-encryption-at-rest",
+    "aws_identifier": "EC2_SPOT_FLEET_REQUEST_CT_ENCRYPTION_AT_REST",
+    "score": 0.47502401471138
+  },
+  {
+    "cis_id": "14.5",
+    "cis_title": "Utilize an Active Discovery Tool to Identify Sensitive Data",
+    "aws_rule": "macie-auto-sensitive-data-discovery-check",
+    "aws_identifier": "MACIE_AUTO_SENSITIVE_DATA_DISCOVERY_CHECK",
+    "score": 0.3994393050670624
+  },
+  {
+    "cis_id": "14.5",
+    "cis_title": "Utilize an Active Discovery Tool to Identify Sensitive Data",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.3180016279220581
+  },
+  {
+    "cis_id": "14.5",
+    "cis_title": "Utilize an Active Discovery Tool to Identify Sensitive Data",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.3107590079307556
+  },
+  {
+    "cis_id": "14.6",
+    "cis_title": "Protect Information through Access Control Lists",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3644985854625702
+  },
+  {
+    "cis_id": "14.6",
+    "cis_title": "Protect Information through Access Control Lists",
+    "aws_rule": "iam-policy-no-statements-with-full-access",
+    "aws_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_FULL_ACCESS",
+    "score": 0.35824328660964966
+  },
+  {
+    "cis_id": "14.6",
+    "cis_title": "Protect Information through Access Control Lists",
+    "aws_rule": "iam-policy-no-statements-with-admin-access",
+    "aws_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_ADMIN_ACCESS",
+    "score": 0.3447113633155823
+  },
+  {
+    "cis_id": "14.6",
+    "cis_title": "Protect Information through Access Control Lists",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.32069048285484314
+  },
+  {
+    "cis_id": "14.6",
+    "cis_title": "Protect Information through Access Control Lists",
+    "aws_rule": "opensearch-access-control-enabled",
+    "aws_identifier": "OPENSEARCH_ACCESS_CONTROL_ENABLED",
+    "score": 0.3044317364692688
+  },
+  {
+    "cis_id": "14.7",
+    "cis_title": "Enforce Access Control to Data through Automated Tools",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.36283910274505615
+  },
+  {
+    "cis_id": "14.7",
+    "cis_title": "Enforce Access Control to Data through Automated Tools",
+    "aws_rule": "macie-auto-sensitive-data-discovery-check",
+    "aws_identifier": "MACIE_AUTO_SENSITIVE_DATA_DISCOVERY_CHECK",
+    "score": 0.3541674017906189
+  },
+  {
+    "cis_id": "14.7",
+    "cis_title": "Enforce Access Control to Data through Automated Tools",
+    "aws_rule": "guardduty-enabled-centralized",
+    "aws_identifier": "GUARDDUTY_ENABLED_CENTRALIZED",
+    "score": 0.3500550389289856
+  },
+  {
+    "cis_id": "14.7",
+    "cis_title": "Enforce Access Control to Data through Automated Tools",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3472744822502136
+  },
+  {
+    "cis_id": "14.7",
+    "cis_title": "Enforce Access Control to Data through Automated Tools",
+    "aws_rule": "iam-policy-no-statements-with-full-access",
+    "aws_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_FULL_ACCESS",
+    "score": 0.34413522481918335
+  },
+  {
+    "cis_id": "14.8",
+    "cis_title": "Encrypt Sensitive Information at Rest",
+    "aws_rule": "backup-recovery-point-encrypted",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_ENCRYPTED",
+    "score": 0.3867349624633789
+  },
+  {
+    "cis_id": "14.8",
+    "cis_title": "Encrypt Sensitive Information at Rest",
+    "aws_rule": "athena-workgroup-encrypted-at-rest",
+    "aws_identifier": "ATHENA_WORKGROUP_ENCRYPTED_AT_REST",
+    "score": 0.36517202854156494
+  },
+  {
+    "cis_id": "14.8",
+    "cis_title": "Encrypt Sensitive Information at Rest",
+    "aws_rule": "ec2-spot-fleet-request-ct-encryption-at-rest",
+    "aws_identifier": "EC2_SPOT_FLEET_REQUEST_CT_ENCRYPTION_AT_REST",
+    "score": 0.3637189567089081
+  },
+  {
+    "cis_id": "14.8",
+    "cis_title": "Encrypt Sensitive Information at Rest",
+    "aws_rule": "opensearch-encrypted-at-rest",
+    "aws_identifier": "OPENSEARCH_ENCRYPTED_AT_REST",
+    "score": 0.33792680501937866
+  },
+  {
+    "cis_id": "14.8",
+    "cis_title": "Encrypt Sensitive Information at Rest",
+    "aws_rule": "elasticsearch-encrypted-at-rest",
+    "aws_identifier": "ELASTICSEARCH_ENCRYPTED_AT_REST",
+    "score": 0.3377224802970886
+  },
+  {
+    "cis_id": "14.9",
+    "cis_title": "Enforce Detail Logging for Access or Changes to Sensitive Data",
+    "aws_rule": "transfer-connector-logging-enabled",
+    "aws_identifier": "TRANSFER_CONNECTOR_LOGGING_ENABLED",
+    "score": 0.39122188091278076
+  },
+  {
+    "cis_id": "14.9",
+    "cis_title": "Enforce Detail Logging for Access or Changes to Sensitive Data",
+    "aws_rule": "nlb-logging-enabled",
+    "aws_identifier": "NLB_LOGGING_ENABLED",
+    "score": 0.38699471950531006
+  },
+  {
+    "cis_id": "14.9",
+    "cis_title": "Enforce Detail Logging for Access or Changes to Sensitive Data",
+    "aws_rule": "guardduty-eks-protection-audit-enabled",
+    "aws_identifier": "GUARDDUTY_EKS_PROTECTION_AUDIT_ENABLED",
+    "score": 0.3734067976474762
+  },
+  {
+    "cis_id": "14.9",
+    "cis_title": "Enforce Detail Logging for Access or Changes to Sensitive Data",
+    "aws_rule": "redshift-audit-logging-enabled",
+    "aws_identifier": "REDSHIFT_AUDIT_LOGGING_ENABLED",
+    "score": 0.3650793433189392
+  },
+  {
+    "cis_id": "14.9",
+    "cis_title": "Enforce Detail Logging for Access or Changes to Sensitive Data",
+    "aws_rule": "macie-auto-sensitive-data-discovery-check",
+    "aws_identifier": "MACIE_AUTO_SENSITIVE_DATA_DISCOVERY_CHECK",
+    "score": 0.3635939955711365
+  },
+  {
+    "cis_id": "15.1",
+    "cis_title": "Maintain an Inventory of Authorized Wireless Access Points",
+    "aws_rule": "vpc-network-acl-unused-check",
+    "aws_identifier": "VPC_NETWORK_ACL_UNUSED_CHECK",
+    "score": 0.3634342551231384
+  },
+  {
+    "cis_id": "15.1",
+    "cis_title": "Maintain an Inventory of Authorized Wireless Access Points",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.32337573170661926
+  },
+  {
+    "cis_id": "15.1",
+    "cis_title": "Maintain an Inventory of Authorized Wireless Access Points",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.3168923258781433
+  },
+  {
+    "cis_id": "15.1",
+    "cis_title": "Maintain an Inventory of Authorized Wireless Access Points",
+    "aws_rule": "guardduty-enabled-centralized",
+    "aws_identifier": "GUARDDUTY_ENABLED_CENTRALIZED",
+    "score": 0.31429827213287354
+  },
+  {
+    "cis_id": "15.1",
+    "cis_title": "Maintain an Inventory of Authorized Wireless Access Points",
+    "aws_rule": "mfa-enabled-for-iam-console-access",
+    "aws_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
+    "score": 0.3134859800338745
+  },
+  {
+    "cis_id": "15.2",
+    "cis_title": "Detect Wireless Access Points Connected to the Wired Network",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.3414096534252167
+  },
+  {
+    "cis_id": "15.2",
+    "cis_title": "Detect Wireless Access Points Connected to the Wired Network",
+    "aws_rule": "wafv2-rulegroup-logging-enabled",
+    "aws_identifier": "WAFV2_RULEGROUP_LOGGING_ENABLED",
+    "score": 0.333320677280426
+  },
+  {
+    "cis_id": "15.2",
+    "cis_title": "Detect Wireless Access Points Connected to the Wired Network",
+    "aws_rule": "vpc-network-acl-unused-check",
+    "aws_identifier": "VPC_NETWORK_ACL_UNUSED_CHECK",
+    "score": 0.32894331216812134
+  },
+  {
+    "cis_id": "15.2",
+    "cis_title": "Detect Wireless Access Points Connected to the Wired Network",
+    "aws_rule": "alb-waf-enabled",
+    "aws_identifier": "ALB_WAF_ENABLED",
+    "score": 0.32254111766815186
+  },
+  {
+    "cis_id": "15.2",
+    "cis_title": "Detect Wireless Access Points Connected to the Wired Network",
+    "aws_rule": "macie-auto-sensitive-data-discovery-check",
+    "aws_identifier": "MACIE_AUTO_SENSITIVE_DATA_DISCOVERY_CHECK",
+    "score": 0.3196481764316559
+  },
+  {
+    "cis_id": "15.3",
+    "cis_title": "Use a Wireless Intrusion Detection System",
+    "aws_rule": "wafv2-rulegroup-logging-enabled",
+    "aws_identifier": "WAFV2_RULEGROUP_LOGGING_ENABLED",
+    "score": 0.36296531558036804
+  },
+  {
+    "cis_id": "15.3",
+    "cis_title": "Use a Wireless Intrusion Detection System",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.3620644211769104
+  },
+  {
+    "cis_id": "15.3",
+    "cis_title": "Use a Wireless Intrusion Detection System",
+    "aws_rule": "iotdevicedefender-custom-metric-tagged",
+    "aws_identifier": "IOTDEVICEDEFENDER_CUSTOM_METRIC_TAGGED",
+    "score": 0.35747653245925903
+  },
+  {
+    "cis_id": "15.3",
+    "cis_title": "Use a Wireless Intrusion Detection System",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.34244638681411743
+  },
+  {
+    "cis_id": "15.3",
+    "cis_title": "Use a Wireless Intrusion Detection System",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.33784621953964233
+  },
+  {
+    "cis_id": "15.4",
+    "cis_title": "Disable Wireless Access on Devices if Not Required",
+    "aws_rule": "sagemaker-notebook-no-direct-internet-access",
+    "aws_identifier": "SAGEMAKER_NOTEBOOK_NO_DIRECT_INTERNET_ACCESS",
+    "score": 0.46991103887557983
+  },
+  {
+    "cis_id": "15.4",
+    "cis_title": "Disable Wireless Access on Devices if Not Required",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.4472208321094513
+  },
+  {
+    "cis_id": "15.4",
+    "cis_title": "Disable Wireless Access on Devices if Not Required",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.44057953357696533
+  },
+  {
+    "cis_id": "15.4",
+    "cis_title": "Disable Wireless Access on Devices if Not Required",
+    "aws_rule": "sagemaker-model-isolation-enabled",
+    "aws_identifier": "SAGEMAKER_MODEL_ISOLATION_ENABLED",
+    "score": 0.43946701288223267
+  },
+  {
+    "cis_id": "15.4",
+    "cis_title": "Disable Wireless Access on Devices if Not Required",
+    "aws_rule": "iam-policy-no-statements-with-full-access",
+    "aws_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_FULL_ACCESS",
+    "score": 0.4329597055912018
+  },
+  {
+    "cis_id": "15.5",
+    "cis_title": "Limit Wireless Access on Client Devices",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.39763882756233215
+  },
+  {
+    "cis_id": "15.5",
+    "cis_title": "Limit Wireless Access on Client Devices",
+    "aws_rule": "ec2-client-vpn-not-authorize-all",
+    "aws_identifier": "EC2_CLIENT_VPN_NOT_AUTHORIZE_ALL",
+    "score": 0.39535295963287354
+  },
+  {
+    "cis_id": "15.5",
+    "cis_title": "Limit Wireless Access on Client Devices",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.35451436042785645
+  },
+  {
+    "cis_id": "15.5",
+    "cis_title": "Limit Wireless Access on Client Devices",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.35435301065444946
+  },
+  {
+    "cis_id": "15.5",
+    "cis_title": "Limit Wireless Access on Client Devices",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.35362565517425537
+  },
+  {
+    "cis_id": "15.6",
+    "cis_title": "Disable Peer-to-Peer Wireless Network Capabilities on Wireless Clients",
+    "aws_rule": "sagemaker-model-isolation-enabled",
+    "aws_identifier": "SAGEMAKER_MODEL_ISOLATION_ENABLED",
+    "score": 0.37957286834716797
+  },
+  {
+    "cis_id": "15.6",
+    "cis_title": "Disable Peer-to-Peer Wireless Network Capabilities on Wireless Clients",
+    "aws_rule": "nacl-no-unrestricted-ssh-rdp",
+    "aws_identifier": "NACL_NO_UNRESTRICTED_SSH_RDP",
+    "score": 0.3769857883453369
+  },
+  {
+    "cis_id": "15.6",
+    "cis_title": "Disable Peer-to-Peer Wireless Network Capabilities on Wireless Clients",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.37090784311294556
+  },
+  {
+    "cis_id": "15.6",
+    "cis_title": "Disable Peer-to-Peer Wireless Network Capabilities on Wireless Clients",
+    "aws_rule": "sagemaker-notebook-no-direct-internet-access",
+    "aws_identifier": "SAGEMAKER_NOTEBOOK_NO_DIRECT_INTERNET_ACCESS",
+    "score": 0.3622131049633026
+  },
+  {
+    "cis_id": "15.6",
+    "cis_title": "Disable Peer-to-Peer Wireless Network Capabilities on Wireless Clients",
+    "aws_rule": "restricted-ssh",
+    "aws_identifier": "INCOMING_SSH_DISABLED",
+    "score": 0.3555861711502075
+  },
+  {
+    "cis_id": "15.7",
+    "cis_title": "Leverage the Advanced Encryption Standard (AES) to Encrypt Wireless Data",
+    "aws_rule": "transfer-connector-as2-encryption-algorithm-check",
+    "aws_identifier": "TRANSFER_CONNECTOR_AS2_ENCRYPTION_ALGORITHM_CHECK",
+    "score": 0.46345028281211853
+  },
+  {
+    "cis_id": "15.7",
+    "cis_title": "Leverage the Advanced Encryption Standard (AES) to Encrypt Wireless Data",
+    "aws_rule": "appsync-cache-ct-encryption-in-transit",
+    "aws_identifier": "APPSYNC_CACHE_CT_ENCRYPTION_IN_TRANSIT",
+    "score": 0.40977734327316284
+  },
+  {
+    "cis_id": "15.7",
+    "cis_title": "Leverage the Advanced Encryption Standard (AES) to Encrypt Wireless Data",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.40116557478904724
+  },
+  {
+    "cis_id": "15.7",
+    "cis_title": "Leverage the Advanced Encryption Standard (AES) to Encrypt Wireless Data",
+    "aws_rule": "emr-security-configuration-encryption-transit",
+    "aws_identifier": "EMR_SECURITY_CONFIGURATION_ENCRYPTION_TRANSIT",
+    "score": 0.3897651433944702
+  },
+  {
+    "cis_id": "15.7",
+    "cis_title": "Leverage the Advanced Encryption Standard (AES) to Encrypt Wireless Data",
+    "aws_rule": "athena-workgroup-encrypted-at-rest",
+    "aws_identifier": "ATHENA_WORKGROUP_ENCRYPTED_AT_REST",
+    "score": 0.3730819523334503
+  },
+  {
+    "cis_id": "15.8",
+    "cis_title": "Use Wireless Authentication Protocols that Require Mutual, Multi-Factor Authentication",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.35640472173690796
+  },
+  {
+    "cis_id": "15.8",
+    "cis_title": "Use Wireless Authentication Protocols that Require Mutual, Multi-Factor Authentication",
+    "aws_rule": "mfa-enabled-for-iam-console-access",
+    "aws_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
+    "score": 0.30126142501831055
+  },
+  {
+    "cis_id": "15.9",
+    "cis_title": "Disable Wireless Peripheral Access of Devices",
+    "aws_rule": "iam-policy-no-statements-with-full-access",
+    "aws_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_FULL_ACCESS",
+    "score": 0.3597235381603241
+  },
+  {
+    "cis_id": "15.9",
+    "cis_title": "Disable Wireless Peripheral Access of Devices",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.35948413610458374
+  },
+  {
+    "cis_id": "15.9",
+    "cis_title": "Disable Wireless Peripheral Access of Devices",
+    "aws_rule": "securityhub-enabled",
+    "aws_identifier": "SECURITYHUB_ENABLED",
+    "score": 0.35016775131225586
+  },
+  {
+    "cis_id": "15.9",
+    "cis_title": "Disable Wireless Peripheral Access of Devices",
+    "aws_rule": "root-account-hardware-mfa-enabled",
+    "aws_identifier": "ROOT_ACCOUNT_HARDWARE_MFA_ENABLED",
+    "score": 0.34867727756500244
+  },
+  {
+    "cis_id": "15.9",
+    "cis_title": "Disable Wireless Peripheral Access of Devices",
+    "aws_rule": "sagemaker-model-isolation-enabled",
+    "aws_identifier": "SAGEMAKER_MODEL_ISOLATION_ENABLED",
+    "score": 0.3463926613330841
+  },
+  {
+    "cis_id": "15.10",
+    "cis_title": "Create Separate Wireless Network for Personal and Untrusted Devices",
+    "aws_rule": "no-unrestricted-route-to-igw",
+    "aws_identifier": "NO_UNRESTRICTED_ROUTE_TO_IGW",
+    "score": 0.3615354895591736
+  },
+  {
+    "cis_id": "15.10",
+    "cis_title": "Create Separate Wireless Network for Personal and Untrusted Devices",
+    "aws_rule": "sagemaker-model-isolation-enabled",
+    "aws_identifier": "SAGEMAKER_MODEL_ISOLATION_ENABLED",
+    "score": 0.3505202531814575
+  },
+  {
+    "cis_id": "15.10",
+    "cis_title": "Create Separate Wireless Network for Personal and Untrusted Devices",
+    "aws_rule": "sagemaker-data-quality-job-isolation",
+    "aws_identifier": "SAGEMAKER_DATA_QUALITY_JOB_ISOLATION",
+    "score": 0.3368735909461975
+  },
+  {
+    "cis_id": "15.10",
+    "cis_title": "Create Separate Wireless Network for Personal and Untrusted Devices",
+    "aws_rule": "sagemaker-model-bias-job-isolation",
+    "aws_identifier": "SAGEMAKER_MODEL_BIAS_JOB_ISOLATION",
+    "score": 0.3345358371734619
+  },
+  {
+    "cis_id": "15.10",
+    "cis_title": "Create Separate Wireless Network for Personal and Untrusted Devices",
+    "aws_rule": "iotdevicedefender-custom-metric-tagged",
+    "aws_identifier": "IOTDEVICEDEFENDER_CUSTOM_METRIC_TAGGED",
+    "score": 0.3280171751976013
+  },
+  {
+    "cis_id": "16.2",
+    "cis_title": "Configure Centralized Point of Authentication",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.43339210748672485
+  },
+  {
+    "cis_id": "16.2",
+    "cis_title": "Configure Centralized Point of Authentication",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.4141353368759155
+  },
+  {
+    "cis_id": "16.2",
+    "cis_title": "Configure Centralized Point of Authentication",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.41152068972587585
+  },
+  {
+    "cis_id": "16.2",
+    "cis_title": "Configure Centralized Point of Authentication",
+    "aws_rule": "guardduty-enabled-centralized",
+    "aws_identifier": "GUARDDUTY_ENABLED_CENTRALIZED",
+    "score": 0.38152390718460083
+  },
+  {
+    "cis_id": "16.2",
+    "cis_title": "Configure Centralized Point of Authentication",
+    "aws_rule": "cognito-user-pool-mfa-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_MFA_ENABLED",
+    "score": 0.3783271312713623
+  },
+  {
+    "cis_id": "16.3",
+    "cis_title": "Require Multi-Factor Authentication",
+    "aws_rule": "cognito-user-pool-mfa-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_MFA_ENABLED",
+    "score": 0.4581977128982544
+  },
+  {
+    "cis_id": "16.3",
+    "cis_title": "Require Multi-Factor Authentication",
+    "aws_rule": "mfa-enabled-for-iam-console-access",
+    "aws_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
+    "score": 0.4263570010662079
+  },
+  {
+    "cis_id": "16.3",
+    "cis_title": "Require Multi-Factor Authentication",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.4222258925437927
+  },
+  {
+    "cis_id": "16.3",
+    "cis_title": "Require Multi-Factor Authentication",
+    "aws_rule": "root-account-mfa-enabled",
+    "aws_identifier": "ROOT_ACCOUNT_MFA_ENABLED",
+    "score": 0.4207828640937805
+  },
+  {
+    "cis_id": "16.3",
+    "cis_title": "Require Multi-Factor Authentication",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.41015833616256714
+  },
+  {
+    "cis_id": "16.4",
+    "cis_title": "Encrypt or Hash all Authentication Credentials",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.36457937955856323
+  },
+  {
+    "cis_id": "16.4",
+    "cis_title": "Encrypt or Hash all Authentication Credentials",
+    "aws_rule": "cognito-user-pool-password-policy-check",
+    "aws_identifier": "COGNITO_USER_POOL_PASSWORD_POLICY_CHECK",
+    "score": 0.32901835441589355
+  },
+  {
+    "cis_id": "16.4",
+    "cis_title": "Encrypt or Hash all Authentication Credentials",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.3250837028026581
+  },
+  {
+    "cis_id": "16.4",
+    "cis_title": "Encrypt or Hash all Authentication Credentials",
+    "aws_rule": "iam-password-policy",
+    "aws_identifier": "IAM_PASSWORD_POLICY",
+    "score": 0.3249343931674957
+  },
+  {
+    "cis_id": "16.4",
+    "cis_title": "Encrypt or Hash all Authentication Credentials",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.3192066252231598
+  },
+  {
+    "cis_id": "16.5",
+    "cis_title": "Encrypt Transmittal of Username and Authentication Credentials",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.32490941882133484
+  },
+  {
+    "cis_id": "16.5",
+    "cis_title": "Encrypt Transmittal of Username and Authentication Credentials",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3098894953727722
+  },
+  {
+    "cis_id": "16.5",
+    "cis_title": "Encrypt Transmittal of Username and Authentication Credentials",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.30957502126693726
+  },
+  {
+    "cis_id": "16.6",
+    "cis_title": "Maintain an Inventory of Accounts",
+    "aws_rule": "cognito-user-pool-password-policy-check",
+    "aws_identifier": "COGNITO_USER_POOL_PASSWORD_POLICY_CHECK",
+    "score": 0.3611378073692322
+  },
+  {
+    "cis_id": "16.6",
+    "cis_title": "Maintain an Inventory of Accounts",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.3593745231628418
+  },
+  {
+    "cis_id": "16.6",
+    "cis_title": "Maintain an Inventory of Accounts",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3526948094367981
+  },
+  {
+    "cis_id": "16.6",
+    "cis_title": "Maintain an Inventory of Accounts",
+    "aws_rule": "iam-user-unused-credentials-check",
+    "aws_identifier": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
+    "score": 0.35133153200149536
+  },
+  {
+    "cis_id": "16.6",
+    "cis_title": "Maintain an Inventory of Accounts",
+    "aws_rule": "guardduty-enabled-centralized",
+    "aws_identifier": "GUARDDUTY_ENABLED_CENTRALIZED",
+    "score": 0.34314996004104614
+  },
+  {
+    "cis_id": "16.7",
+    "cis_title": "Establish Process for Revoking Access",
+    "aws_rule": "cognito-user-pool-deletion-protection-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_DELETION_PROTECTION_ENABLED",
+    "score": 0.4148353338241577
+  },
+  {
+    "cis_id": "16.7",
+    "cis_title": "Establish Process for Revoking Access",
+    "aws_rule": "iam-user-unused-credentials-check",
+    "aws_identifier": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
+    "score": 0.40432798862457275
+  },
+  {
+    "cis_id": "16.7",
+    "cis_title": "Establish Process for Revoking Access",
+    "aws_rule": "backup-recovery-point-manual-deletion-disabled",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_MANUAL_DELETION_DISABLED",
+    "score": 0.3867957293987274
+  },
+  {
+    "cis_id": "16.7",
+    "cis_title": "Establish Process for Revoking Access",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.3803599178791046
+  },
+  {
+    "cis_id": "16.7",
+    "cis_title": "Establish Process for Revoking Access",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3785966634750366
+  },
+  {
+    "cis_id": "16.8",
+    "cis_title": "Disable Any Unassociated Accounts",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.4708330035209656
+  },
+  {
+    "cis_id": "16.8",
+    "cis_title": "Disable Any Unassociated Accounts",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.4646201431751251
+  },
+  {
+    "cis_id": "16.8",
+    "cis_title": "Disable Any Unassociated Accounts",
+    "aws_rule": "iam-inline-policy-blocked-kms-actions",
+    "aws_identifier": "IAM_INLINE_POLICY_BLOCKED_KMS_ACTIONS",
+    "score": 0.44662776589393616
+  },
+  {
+    "cis_id": "16.8",
+    "cis_title": "Disable Any Unassociated Accounts",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.4382965564727783
+  },
+  {
+    "cis_id": "16.8",
+    "cis_title": "Disable Any Unassociated Accounts",
+    "aws_rule": "iam-policy-no-statements-with-full-access",
+    "aws_identifier": "IAM_POLICY_NO_STATEMENTS_WITH_FULL_ACCESS",
+    "score": 0.4232262969017029
+  },
+  {
+    "cis_id": "16.9",
+    "cis_title": "Disable Dormant Accounts",
+    "aws_rule": "iam-user-unused-credentials-check",
+    "aws_identifier": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
+    "score": 0.48675236105918884
+  },
+  {
+    "cis_id": "16.9",
+    "cis_title": "Disable Dormant Accounts",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.4628005623817444
+  },
+  {
+    "cis_id": "16.9",
+    "cis_title": "Disable Dormant Accounts",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.43299901485443115
+  },
+  {
+    "cis_id": "16.9",
+    "cis_title": "Disable Dormant Accounts",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.39788100123405457
+  },
+  {
+    "cis_id": "16.9",
+    "cis_title": "Disable Dormant Accounts",
+    "aws_rule": "cognito-user-pool-deletion-protection-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_DELETION_PROTECTION_ENABLED",
+    "score": 0.3966637849807739
+  },
+  {
+    "cis_id": "16.10",
+    "cis_title": "Ensure All Accounts Have An Expiration Date",
+    "aws_rule": "iam-user-unused-credentials-check",
+    "aws_identifier": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
+    "score": 0.4739149808883667
+  },
+  {
+    "cis_id": "16.10",
+    "cis_title": "Ensure All Accounts Have An Expiration Date",
+    "aws_rule": "cw-loggroup-retention-period-check",
+    "aws_identifier": "CW_LOGGROUP_RETENTION_PERIOD_CHECK",
+    "score": 0.40626800060272217
+  },
+  {
+    "cis_id": "16.10",
+    "cis_title": "Ensure All Accounts Have An Expiration Date",
+    "aws_rule": "backup-recovery-point-minimum-retention-check",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_MINIMUM_RETENTION_CHECK",
+    "score": 0.39064449071884155
+  },
+  {
+    "cis_id": "16.10",
+    "cis_title": "Ensure All Accounts Have An Expiration Date",
+    "aws_rule": "iam-server-certificate-expiration-check",
+    "aws_identifier": "IAM_SERVER_CERTIFICATE_EXPIRATION_CHECK",
+    "score": 0.3900159001350403
+  },
+  {
+    "cis_id": "16.10",
+    "cis_title": "Ensure All Accounts Have An Expiration Date",
+    "aws_rule": "acm-certificate-expiration-check",
+    "aws_identifier": "ACM_CERTIFICATE_EXPIRATION_CHECK",
+    "score": 0.38729846477508545
+  },
+  {
+    "cis_id": "16.11",
+    "cis_title": "Lock Workstation Sessions After Inactivity",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.3789714574813843
+  },
+  {
+    "cis_id": "16.11",
+    "cis_title": "Lock Workstation Sessions After Inactivity",
+    "aws_rule": "redshift-serverless-workgroup-no-public-access",
+    "aws_identifier": "REDSHIFT_SERVERLESS_WORKGROUP_NO_PUBLIC_ACCESS",
+    "score": 0.37574702501296997
+  },
+  {
+    "cis_id": "16.11",
+    "cis_title": "Lock Workstation Sessions After Inactivity",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.33610162138938904
+  },
+  {
+    "cis_id": "16.11",
+    "cis_title": "Lock Workstation Sessions After Inactivity",
+    "aws_rule": "guardduty-ec2-protection-runtime-enabled",
+    "aws_identifier": "GUARDDUTY_EC2_PROTECTION_RUNTIME_ENABLED",
+    "score": 0.3360298275947571
+  },
+  {
+    "cis_id": "16.11",
+    "cis_title": "Lock Workstation Sessions After Inactivity",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.33418023586273193
+  },
+  {
+    "cis_id": "16.12",
+    "cis_title": "Monitor Attempts to Access Deactivated Accounts",
+    "aws_rule": "iam-user-unused-credentials-check",
+    "aws_identifier": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
+    "score": 0.42205673456192017
+  },
+  {
+    "cis_id": "16.12",
+    "cis_title": "Monitor Attempts to Access Deactivated Accounts",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.4189837574958801
+  },
+  {
+    "cis_id": "16.12",
+    "cis_title": "Monitor Attempts to Access Deactivated Accounts",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.40237709879875183
+  },
+  {
+    "cis_id": "16.12",
+    "cis_title": "Monitor Attempts to Access Deactivated Accounts",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.39990106225013733
+  },
+  {
+    "cis_id": "16.12",
+    "cis_title": "Monitor Attempts to Access Deactivated Accounts",
+    "aws_rule": "guardduty-eks-protection-audit-enabled",
+    "aws_identifier": "GUARDDUTY_EKS_PROTECTION_AUDIT_ENABLED",
+    "score": 0.39799392223358154
+  },
+  {
+    "cis_id": "16.13",
+    "cis_title": "Alert on Account Login Behavior Deviation",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.44077068567276
+  },
+  {
+    "cis_id": "16.13",
+    "cis_title": "Alert on Account Login Behavior Deviation",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.4378965497016907
+  },
+  {
+    "cis_id": "16.13",
+    "cis_title": "Alert on Account Login Behavior Deviation",
+    "aws_rule": "root-account-mfa-enabled",
+    "aws_identifier": "ROOT_ACCOUNT_MFA_ENABLED",
+    "score": 0.41846370697021484
+  },
+  {
+    "cis_id": "16.13",
+    "cis_title": "Alert on Account Login Behavior Deviation",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.4176061153411865
+  },
+  {
+    "cis_id": "16.13",
+    "cis_title": "Alert on Account Login Behavior Deviation",
+    "aws_rule": "iam-user-unused-credentials-check",
+    "aws_identifier": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
+    "score": 0.40741610527038574
+  },
+  {
+    "cis_id": "17.3",
+    "cis_title": "Implement a Security Awareness Program",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.3179114758968353
+  },
+  {
+    "cis_id": "17.3",
+    "cis_title": "Implement a Security Awareness Program",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.31323742866516113
+  },
+  {
+    "cis_id": "17.3",
+    "cis_title": "Implement a Security Awareness Program",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.3030381202697754
+  },
+  {
+    "cis_id": "17.3",
+    "cis_title": "Implement a Security Awareness Program",
+    "aws_rule": "cognito-user-pool-password-policy-check",
+    "aws_identifier": "COGNITO_USER_POOL_PASSWORD_POLICY_CHECK",
+    "score": 0.30057811737060547
+  },
+  {
+    "cis_id": "17.4",
+    "cis_title": "Update Awareness Content Frequently",
+    "aws_rule": "opensearch-update-check",
+    "aws_identifier": "OPENSEARCH_UPDATE_CHECK",
+    "score": 0.30006998777389526
+  },
+  {
+    "cis_id": "17.5",
+    "cis_title": "Train Workforce on Secure Authentication",
+    "aws_rule": "cognito-user-pool-password-policy-check",
+    "aws_identifier": "COGNITO_USER_POOL_PASSWORD_POLICY_CHECK",
+    "score": 0.34593963623046875
+  },
+  {
+    "cis_id": "17.5",
+    "cis_title": "Train Workforce on Secure Authentication",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.3393813967704773
+  },
+  {
+    "cis_id": "17.5",
+    "cis_title": "Train Workforce on Secure Authentication",
+    "aws_rule": "mfa-enabled-for-iam-console-access",
+    "aws_identifier": "MFA_ENABLED_FOR_IAM_CONSOLE_ACCESS",
+    "score": 0.3359835147857666
+  },
+  {
+    "cis_id": "17.5",
+    "cis_title": "Train Workforce on Secure Authentication",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.33501121401786804
+  },
+  {
+    "cis_id": "17.5",
+    "cis_title": "Train Workforce on Secure Authentication",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.3209823966026306
+  },
+  {
+    "cis_id": "17.7",
+    "cis_title": "Train Workforce on Sensitive Data Handling",
+    "aws_rule": "macie-auto-sensitive-data-discovery-check",
+    "aws_identifier": "MACIE_AUTO_SENSITIVE_DATA_DISCOVERY_CHECK",
+    "score": 0.324004590511322
+  },
+  {
+    "cis_id": "17.7",
+    "cis_title": "Train Workforce on Sensitive Data Handling",
+    "aws_rule": "athena-workgroup-encrypted-at-rest",
+    "aws_identifier": "ATHENA_WORKGROUP_ENCRYPTED_AT_REST",
+    "score": 0.31720417737960815
+  },
+  {
+    "cis_id": "17.7",
+    "cis_title": "Train Workforce on Sensitive Data Handling",
+    "aws_rule": "cognito-user-pool-password-policy-check",
+    "aws_identifier": "COGNITO_USER_POOL_PASSWORD_POLICY_CHECK",
+    "score": 0.3132445216178894
+  },
+  {
+    "cis_id": "17.7",
+    "cis_title": "Train Workforce on Sensitive Data Handling",
+    "aws_rule": "backup-recovery-point-encrypted",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_ENCRYPTED",
+    "score": 0.30989155173301697
+  },
+  {
+    "cis_id": "18.1",
+    "cis_title": "Establish Secure Coding Practices",
+    "aws_rule": "codebuild-project-s3-logs-encrypted",
+    "aws_identifier": "CODEBUILD_PROJECT_S3_LOGS_ENCRYPTED",
+    "score": 0.32882776856422424
+  },
+  {
+    "cis_id": "18.1",
+    "cis_title": "Establish Secure Coding Practices",
+    "aws_rule": "s3-bucket-server-side-encryption-enabled",
+    "aws_identifier": "S3_BUCKET_SERVER_SIDE_ENCRYPTION_ENABLED",
+    "score": 0.32561352849006653
+  },
+  {
+    "cis_id": "18.1",
+    "cis_title": "Establish Secure Coding Practices",
+    "aws_rule": "codebuild-project-artifact-encryption",
+    "aws_identifier": "CODEBUILD_PROJECT_ARTIFACT_ENCRYPTION",
+    "score": 0.31949183344841003
+  },
+  {
+    "cis_id": "18.1",
+    "cis_title": "Establish Secure Coding Practices",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.31639569997787476
+  },
+  {
+    "cis_id": "18.1",
+    "cis_title": "Establish Secure Coding Practices",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.31173425912857056
+  },
+  {
+    "cis_id": "18.3",
+    "cis_title": "Verify That Acquired Software is Still Supported",
+    "aws_rule": "sagemaker-notebook-instance-platform-version",
+    "aws_identifier": "SAGEMAKER_NOTEBOOK_INSTANCE_PLATFORM_VERSION",
+    "score": 0.3514654040336609
+  },
+  {
+    "cis_id": "18.3",
+    "cis_title": "Verify That Acquired Software is Still Supported",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.34575122594833374
+  },
+  {
+    "cis_id": "18.3",
+    "cis_title": "Verify That Acquired Software is Still Supported",
+    "aws_rule": "cloudfront-no-deprecated-ssl-protocols",
+    "aws_identifier": "CLOUDFRONT_NO_DEPRECATED_SSL_PROTOCOLS",
+    "score": 0.3176769018173218
+  },
+  {
+    "cis_id": "18.4",
+    "cis_title": "Only Use Up-to-Date And Trusted Third-Party Components",
+    "aws_rule": "cloudfront-no-deprecated-ssl-protocols",
+    "aws_identifier": "CLOUDFRONT_NO_DEPRECATED_SSL_PROTOCOLS",
+    "score": 0.36297327280044556
+  },
+  {
+    "cis_id": "18.4",
+    "cis_title": "Only Use Up-to-Date And Trusted Third-Party Components",
+    "aws_rule": "ecs-fargate-latest-platform-version",
+    "aws_identifier": "ECS_FARGATE_LATEST_PLATFORM_VERSION",
+    "score": 0.34774044156074524
+  },
+  {
+    "cis_id": "18.4",
+    "cis_title": "Only Use Up-to-Date And Trusted Third-Party Components",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.31172293424606323
+  },
+  {
+    "cis_id": "18.4",
+    "cis_title": "Only Use Up-to-Date And Trusted Third-Party Components",
+    "aws_rule": "sagemaker-notebook-instance-platform-version",
+    "aws_identifier": "SAGEMAKER_NOTEBOOK_INSTANCE_PLATFORM_VERSION",
+    "score": 0.30942296981811523
+  },
+  {
+    "cis_id": "18.4",
+    "cis_title": "Only Use Up-to-Date And Trusted Third-Party Components",
+    "aws_rule": "transfer-connector-as2-signing-algorithm-check",
+    "aws_identifier": "TRANSFER_CONNECTOR_AS2_SIGNING_ALGORITHM_CHECK",
+    "score": 0.30021166801452637
+  },
+  {
+    "cis_id": "18.5",
+    "cis_title": "Use Only Standardized and Extensively Reviewed Encryption Algorithms",
+    "aws_rule": "transfer-connector-as2-encryption-algorithm-check",
+    "aws_identifier": "TRANSFER_CONNECTOR_AS2_ENCRYPTION_ALGORITHM_CHECK",
+    "score": 0.46604442596435547
+  },
+  {
+    "cis_id": "18.5",
+    "cis_title": "Use Only Standardized and Extensively Reviewed Encryption Algorithms",
+    "aws_rule": "elbv2-targetgroup-protocol-encrypted",
+    "aws_identifier": "ELBV2_TARGETGROUP_PROTOCOL_ENCRYPTED",
+    "score": 0.46479886770248413
+  },
+  {
+    "cis_id": "18.5",
+    "cis_title": "Use Only Standardized and Extensively Reviewed Encryption Algorithms",
+    "aws_rule": "dax-tls-endpoint-encryption",
+    "aws_identifier": "DAX_TLS_ENDPOINT_ENCRYPTION",
+    "score": 0.4253360629081726
+  },
+  {
+    "cis_id": "18.5",
+    "cis_title": "Use Only Standardized and Extensively Reviewed Encryption Algorithms",
+    "aws_rule": "opensearch-node-to-node-encryption-check",
+    "aws_identifier": "OPENSEARCH_NODE_TO_NODE_ENCRYPTION_CHECK",
+    "score": 0.4184948801994324
+  },
+  {
+    "cis_id": "18.5",
+    "cis_title": "Use Only Standardized and Extensively Reviewed Encryption Algorithms",
+    "aws_rule": "dax-encryption-enabled",
+    "aws_identifier": "DAX_ENCRYPTION_ENABLED",
+    "score": 0.4128163158893585
+  },
+  {
+    "cis_id": "18.6",
+    "cis_title": "Ensure Software Development Personnel are Trained in Secure Coding",
+    "aws_rule": "codebuild-project-s3-logs-encrypted",
+    "aws_identifier": "CODEBUILD_PROJECT_S3_LOGS_ENCRYPTED",
+    "score": 0.31375956535339355
+  },
+  {
+    "cis_id": "18.6",
+    "cis_title": "Ensure Software Development Personnel are Trained in Secure Coding",
+    "aws_rule": "codebuild-report-group-encrypted-at-rest",
+    "aws_identifier": "CODEBUILD_REPORT_GROUP_ENCRYPTED_AT_REST",
+    "score": 0.3135659098625183
+  },
+  {
+    "cis_id": "18.6",
+    "cis_title": "Ensure Software Development Personnel are Trained in Secure Coding",
+    "aws_rule": "codebuild-project-artifact-encryption",
+    "aws_identifier": "CODEBUILD_PROJECT_ARTIFACT_ENCRYPTION",
+    "score": 0.3065565824508667
+  },
+  {
+    "cis_id": "18.6",
+    "cis_title": "Ensure Software Development Personnel are Trained in Secure Coding",
+    "aws_rule": "codebuild-project-environment-privileged-check",
+    "aws_identifier": "CODEBUILD_PROJECT_ENVIRONMENT_PRIVILEGED_CHECK",
+    "score": 0.30277448892593384
+  },
+  {
+    "cis_id": "18.6",
+    "cis_title": "Ensure Software Development Personnel are Trained in Secure Coding",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3023891746997833
+  },
+  {
+    "cis_id": "18.7",
+    "cis_title": "Apply Static and Dynamic Code Analysis Tools",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.3127436637878418
+  },
+  {
+    "cis_id": "18.7",
+    "cis_title": "Apply Static and Dynamic Code Analysis Tools",
+    "aws_rule": "inspector-lambda-code-scan-enabled",
+    "aws_identifier": "INSPECTOR_LAMBDA_CODE_SCAN_ENABLED",
+    "score": 0.30164986848831177
+  },
+  {
+    "cis_id": "18.8",
+    "cis_title": "Establish a Process to Accept and Address Reports of Software Vulnerabilities",
+    "aws_rule": "ses-malware-scanning-enabled",
+    "aws_identifier": "SES_MALWARE_SCANNING_ENABLED",
+    "score": 0.3168262243270874
+  },
+  {
+    "cis_id": "18.8",
+    "cis_title": "Establish a Process to Accept and Address Reports of Software Vulnerabilities",
+    "aws_rule": "vpc-sg-port-restriction-check",
+    "aws_identifier": "VPC_SG_PORT_RESTRICTION_CHECK",
+    "score": 0.31388232111930847
+  },
+  {
+    "cis_id": "18.8",
+    "cis_title": "Establish a Process to Accept and Address Reports of Software Vulnerabilities",
+    "aws_rule": "inspector-lambda-standard-scan-enabled",
+    "aws_identifier": "INSPECTOR_LAMBDA_STANDARD_SCAN_ENABLED",
+    "score": 0.31160563230514526
+  },
+  {
+    "cis_id": "18.8",
+    "cis_title": "Establish a Process to Accept and Address Reports of Software Vulnerabilities",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.30499786138534546
+  },
+  {
+    "cis_id": "18.8",
+    "cis_title": "Establish a Process to Accept and Address Reports of Software Vulnerabilities",
+    "aws_rule": "inspector-ecr-scan-enabled",
+    "aws_identifier": "INSPECTOR_ECR_SCAN_ENABLED",
+    "score": 0.30213040113449097
+  },
+  {
+    "cis_id": "18.9",
+    "cis_title": "Separate Production and Non-Production Systems",
+    "aws_rule": "codebuild-project-environment-privileged-check",
+    "aws_identifier": "CODEBUILD_PROJECT_ENVIRONMENT_PRIVILEGED_CHECK",
+    "score": 0.40034058690071106
+  },
+  {
+    "cis_id": "18.9",
+    "cis_title": "Separate Production and Non-Production Systems",
+    "aws_rule": "codebuild-project-envvar-awscred-check",
+    "aws_identifier": "CODEBUILD_PROJECT_ENVVAR_AWSCRED_CHECK",
+    "score": 0.31153616309165955
+  },
+  {
+    "cis_id": "18.1",
+    "cis_title": "Deploy Web Application Firewalls (WAFs)",
+    "aws_rule": "alb-waf-enabled",
+    "aws_identifier": "ALB_WAF_ENABLED",
+    "score": 0.5362489223480225
+  },
+  {
+    "cis_id": "18.1",
+    "cis_title": "Deploy Web Application Firewalls (WAFs)",
+    "aws_rule": "api-gw-associated-with-waf",
+    "aws_identifier": "API_GW_ASSOCIATED_WITH_WAF",
+    "score": 0.48707783222198486
+  },
+  {
+    "cis_id": "18.1",
+    "cis_title": "Deploy Web Application Firewalls (WAFs)",
+    "aws_rule": "cloudfront-associated-with-waf",
+    "aws_identifier": "CLOUDFRONT_ASSOCIATED_WITH_WAF",
+    "score": 0.4847339391708374
+  },
+  {
+    "cis_id": "18.1",
+    "cis_title": "Deploy Web Application Firewalls (WAFs)",
+    "aws_rule": "waf-global-webacl-not-empty",
+    "aws_identifier": "WAF_GLOBAL_WEBACL_NOT_EMPTY",
+    "score": 0.4530911445617676
+  },
+  {
+    "cis_id": "18.1",
+    "cis_title": "Deploy Web Application Firewalls (WAFs)",
+    "aws_rule": "wafv2-logging-enabled",
+    "aws_identifier": "WAFV2_LOGGING_ENABLED",
+    "score": 0.44946542382240295
+  },
+  {
+    "cis_id": "18.11",
+    "cis_title": "Use Standard Hardening Configuration Templates for Databases",
+    "aws_rule": "cognito-user-pool-password-policy-check",
+    "aws_identifier": "COGNITO_USER_POOL_PASSWORD_POLICY_CHECK",
+    "score": 0.38367974758148193
+  },
+  {
+    "cis_id": "18.11",
+    "cis_title": "Use Standard Hardening Configuration Templates for Databases",
+    "aws_rule": "guardduty-rds-protection-enabled",
+    "aws_identifier": "GUARDDUTY_RDS_PROTECTION_ENABLED",
+    "score": 0.3566949963569641
+  },
+  {
+    "cis_id": "18.11",
+    "cis_title": "Use Standard Hardening Configuration Templates for Databases",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3540192246437073
+  },
+  {
+    "cis_id": "18.11",
+    "cis_title": "Use Standard Hardening Configuration Templates for Databases",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.35170477628707886
+  },
+  {
+    "cis_id": "18.11",
+    "cis_title": "Use Standard Hardening Configuration Templates for Databases",
+    "aws_rule": "codebuild-project-artifact-encryption",
+    "aws_identifier": "CODEBUILD_PROJECT_ARTIFACT_ENCRYPTION",
+    "score": 0.3466711938381195
+  },
+  {
+    "cis_id": "19.1",
+    "cis_title": "Document Incident Response Procedures",
+    "aws_rule": "backup-recovery-point-encrypted",
+    "aws_identifier": "BACKUP_RECOVERY_POINT_ENCRYPTED",
+    "score": 0.30089008808135986
+  },
+  {
+    "cis_id": "19.4",
+    "cis_title": "Devise Organization-wide Standards for Reporting Incidents",
+    "aws_rule": "athena-workgroup-logging-enabled",
+    "aws_identifier": "ATHENA_WORKGROUP_LOGGING_ENABLED",
+    "score": 0.3029317259788513
+  },
+  {
+    "cis_id": "19.5",
+    "cis_title": "Maintain Contact Information For Reporting Security Incidents",
+    "aws_rule": "security-account-information-provided",
+    "aws_identifier": "SECURITY_ACCOUNT_INFORMATION_PROVIDED",
+    "score": 0.3145788908004761
+  },
+  {
+    "cis_id": "19.6",
+    "cis_title": "Publish Information Regarding Reporting Computer Anomalies and Incidents",
+    "aws_rule": "athena-workgroup-logging-enabled",
+    "aws_identifier": "ATHENA_WORKGROUP_LOGGING_ENABLED",
+    "score": 0.3306947350502014
+  },
+  {
+    "cis_id": "19.6",
+    "cis_title": "Publish Information Regarding Reporting Computer Anomalies and Incidents",
+    "aws_rule": "macie-auto-sensitive-data-discovery-check",
+    "aws_identifier": "MACIE_AUTO_SENSITIVE_DATA_DISCOVERY_CHECK",
+    "score": 0.3044615089893341
+  },
+  {
+    "cis_id": "19.8",
+    "cis_title": "Create Incident Scoring and Prioritization Schema",
+    "aws_rule": "cloudwatch-alarm-settings-check",
+    "aws_identifier": "CLOUDWATCH_ALARM_SETTINGS_CHECK",
+    "score": 0.36264777183532715
+  },
+  {
+    "cis_id": "19.8",
+    "cis_title": "Create Incident Scoring and Prioritization Schema",
+    "aws_rule": "cloudwatch-alarm-resource-check",
+    "aws_identifier": "CLOUDWATCH_ALARM_RESOURCE_CHECK",
+    "score": 0.3242741525173187
+  },
+  {
+    "cis_id": "19.8",
+    "cis_title": "Create Incident Scoring and Prioritization Schema",
+    "aws_rule": "cloudwatch-alarm-action-check",
+    "aws_identifier": "CLOUDWATCH_ALARM_ACTION_CHECK",
+    "score": 0.3181515038013458
+  },
+  {
+    "cis_id": "19.8",
+    "cis_title": "Create Incident Scoring and Prioritization Schema",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.3178878128528595
+  },
+  {
+    "cis_id": "19.8",
+    "cis_title": "Create Incident Scoring and Prioritization Schema",
+    "aws_rule": "ecs-task-definition-pid-mode-check",
+    "aws_identifier": "ECS_TASK_DEFINITION_PID_MODE_CHECK",
+    "score": 0.31482505798339844
+  },
+  {
+    "cis_id": "20.2",
+    "cis_title": "Conduct Regular External and Internal Penetration Tests",
+    "aws_rule": "iam-external-access-analyzer-enabled",
+    "aws_identifier": "IAM_EXTERNAL_ACCESS_ANALYZER_ENABLED",
+    "score": 0.3473590612411499
+  },
+  {
+    "cis_id": "20.2",
+    "cis_title": "Conduct Regular External and Internal Penetration Tests",
+    "aws_rule": "inspector-ec2-scan-enabled",
+    "aws_identifier": "INSPECTOR_EC2_SCAN_ENABLED",
+    "score": 0.33708512783050537
+  },
+  {
+    "cis_id": "20.2",
+    "cis_title": "Conduct Regular External and Internal Penetration Tests",
+    "aws_rule": "inspector-ecr-scan-enabled",
+    "aws_identifier": "INSPECTOR_ECR_SCAN_ENABLED",
+    "score": 0.3251347541809082
+  },
+  {
+    "cis_id": "20.2",
+    "cis_title": "Conduct Regular External and Internal Penetration Tests",
+    "aws_rule": "nlb-internal-scheme-check",
+    "aws_identifier": "NLB_INTERNAL_SCHEME_CHECK",
+    "score": 0.3218066394329071
+  },
+  {
+    "cis_id": "20.2",
+    "cis_title": "Conduct Regular External and Internal Penetration Tests",
+    "aws_rule": "elb-internal-scheme-check",
+    "aws_identifier": "ELB_INTERNAL_SCHEME_CHECK",
+    "score": 0.3086870312690735
+  },
+  {
+    "cis_id": "20.3",
+    "cis_title": "Perform Periodic Red Team Exercises",
+    "aws_rule": "redshift-cluster-maintenancesettings-check",
+    "aws_identifier": "REDSHIFT_CLUSTER_MAINTENANCESETTINGS_CHECK",
+    "score": 0.3282330632209778
+  },
+  {
+    "cis_id": "20.3",
+    "cis_title": "Perform Periodic Red Team Exercises",
+    "aws_rule": "redshift-cluster-public-access-check",
+    "aws_identifier": "REDSHIFT_CLUSTER_PUBLIC_ACCESS_CHECK",
+    "score": 0.30459320545196533
+  },
+  {
+    "cis_id": "20.3",
+    "cis_title": "Perform Periodic Red Team Exercises",
+    "aws_rule": "rds-enhanced-monitoring-enabled",
+    "aws_identifier": "RDS_ENHANCED_MONITORING_ENABLED",
+    "score": 0.30126166343688965
+  },
+  {
+    "cis_id": "20.4",
+    "cis_title": "Include Tests for Presence of Unprotected System Information and Artifacts",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.38183069229125977
+  },
+  {
+    "cis_id": "20.4",
+    "cis_title": "Include Tests for Presence of Unprotected System Information and Artifacts",
+    "aws_rule": "inspector-ecr-scan-enabled",
+    "aws_identifier": "INSPECTOR_ECR_SCAN_ENABLED",
+    "score": 0.3470718264579773
+  },
+  {
+    "cis_id": "20.4",
+    "cis_title": "Include Tests for Presence of Unprotected System Information and Artifacts",
+    "aws_rule": "macie-auto-sensitive-data-discovery-check",
+    "aws_identifier": "MACIE_AUTO_SENSITIVE_DATA_DISCOVERY_CHECK",
+    "score": 0.3448224663734436
+  },
+  {
+    "cis_id": "20.4",
+    "cis_title": "Include Tests for Presence of Unprotected System Information and Artifacts",
+    "aws_rule": "vpc-network-acl-unused-check",
+    "aws_identifier": "VPC_NETWORK_ACL_UNUSED_CHECK",
+    "score": 0.3418375849723816
+  },
+  {
+    "cis_id": "20.4",
+    "cis_title": "Include Tests for Presence of Unprotected System Information and Artifacts",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.33618468046188354
+  },
+  {
+    "cis_id": "20.5",
+    "cis_title": "Create Test Bed for Elements Not Typically Tested in Production",
+    "aws_rule": "codebuild-project-environment-privileged-check",
+    "aws_identifier": "CODEBUILD_PROJECT_ENVIRONMENT_PRIVILEGED_CHECK",
+    "score": 0.36203432083129883
+  },
+  {
+    "cis_id": "20.5",
+    "cis_title": "Create Test Bed for Elements Not Typically Tested in Production",
+    "aws_rule": "codedeploy-ec2-minimum-healthy-hosts-configured",
+    "aws_identifier": "CODEDEPLOY_EC2_MINIMUM_HEALTHY_HOSTS_CONFIGURED",
+    "score": 0.33283883333206177
+  },
+  {
+    "cis_id": "20.5",
+    "cis_title": "Create Test Bed for Elements Not Typically Tested in Production",
+    "aws_rule": "inspector-ecr-scan-enabled",
+    "aws_identifier": "INSPECTOR_ECR_SCAN_ENABLED",
+    "score": 0.32974761724472046
+  },
+  {
+    "cis_id": "20.5",
+    "cis_title": "Create Test Bed for Elements Not Typically Tested in Production",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.32002151012420654
+  },
+  {
+    "cis_id": "20.5",
+    "cis_title": "Create Test Bed for Elements Not Typically Tested in Production",
+    "aws_rule": "codedeploy-auto-rollback-monitor-enabled",
+    "aws_identifier": "CODEDEPLOY_AUTO_ROLLBACK_MONITOR_ENABLED",
+    "score": 0.3013817369937897
+  },
+  {
+    "cis_id": "20.8",
+    "cis_title": "Control and Monitor Accounts Associated with Penetration Testing",
+    "aws_rule": "cognito-userpool-cust-auth-threat-full-check",
+    "aws_identifier": "COGNITO_USERPOOL_CUST_AUTH_THREAT_FULL_CHECK",
+    "score": 0.3974529802799225
+  },
+  {
+    "cis_id": "20.8",
+    "cis_title": "Control and Monitor Accounts Associated with Penetration Testing",
+    "aws_rule": "cognito-user-pool-advanced-security-enabled",
+    "aws_identifier": "COGNITO_USER_POOL_ADVANCED_SECURITY_ENABLED",
+    "score": 0.3581976294517517
+  },
+  {
+    "cis_id": "20.8",
+    "cis_title": "Control and Monitor Accounts Associated with Penetration Testing",
+    "aws_rule": "cognito-identity-pool-unauth-access-check",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTH_ACCESS_CHECK",
+    "score": 0.35784026980400085
+  },
+  {
+    "cis_id": "20.8",
+    "cis_title": "Control and Monitor Accounts Associated with Penetration Testing",
+    "aws_rule": "iam-user-unused-credentials-check",
+    "aws_identifier": "IAM_USER_UNUSED_CREDENTIALS_CHECK",
+    "score": 0.35596343874931335
+  },
+  {
+    "cis_id": "20.8",
+    "cis_title": "Control and Monitor Accounts Associated with Penetration Testing",
+    "aws_rule": "cognito-identity-pool-unauthenticated-logins",
+    "aws_identifier": "COGNITO_IDENTITY_POOL_UNAUTHENTICATED_LOGINS",
+    "score": 0.3533991277217865
+  }
+]

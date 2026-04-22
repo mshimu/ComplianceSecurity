@@ -1,0 +1,102 @@
+{
+  "train_size": 624,
+  "val_size": 134,
+  "test_size": 134,
+  "classes": [
+    "AssetVisibilityRisk",
+    "AuditFailure",
+    "DataExposure",
+    "EncryptionRisk",
+    "IdentityRisk",
+    "NetworkExposure",
+    "SecurityMisconfiguration",
+    "UnauthorizedAccess"
+  ],
+  "val_metrics": {
+    "micro_f1": 0.8392484342379958,
+    "macro_f1": 0.6824120657776909,
+    "sample_f1": 0.8416192845297322,
+    "subset_accuracy": 0.5671641791044776
+  },
+  "test_metrics": {
+    "micro_f1": 0.8227848101265823,
+    "macro_f1": 0.6814659016303752,
+    "sample_f1": 0.832498223169865,
+    "subset_accuracy": 0.5447761194029851
+  },
+  "classification_report": {
+    "AssetVisibilityRisk": {
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.96,
+      "support": 26.0
+    },
+    "AuditFailure": {
+      "precision": 0.8421052631578947,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8648648648648649,
+      "support": 18.0
+    },
+    "DataExposure": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 8.0
+    },
+    "EncryptionRisk": {
+      "precision": 0.6666666666666666,
+      "recall": 0.9090909090909091,
+      "f1-score": 0.7692307692307693,
+      "support": 11.0
+    },
+    "IdentityRisk": {
+      "precision": 0.09090909090909091,
+      "recall": 1.0,
+      "f1-score": 0.16666666666666666,
+      "support": 1.0
+    },
+    "NetworkExposure": {
+      "precision": 0.3333333333333333,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.48,
+      "support": 7.0
+    },
+    "SecurityMisconfiguration": {
+      "precision": 0.9439252336448598,
+      "recall": 0.8347107438016529,
+      "f1-score": 0.8859649122807017,
+      "support": 121.0
+    },
+    "UnauthorizedAccess": {
+      "precision": 0.825,
+      "recall": 0.825,
+      "f1-score": 0.825,
+      "support": 40.0
+    },
+    "micro avg": {
+      "precision": 0.8057851239669421,
+      "recall": 0.8405172413793104,
+      "f1-score": 0.8227848101265823,
+      "support": 232.0
+    },
+    "macro avg": {
+      "precision": 0.6502424484639806,
+      "recall": 0.8422387902501538,
+      "f1-score": 0.6814659016303752,
+      "support": 232.0
+    },
+    "weighted avg": {
+      "precision": 0.871251826575198,
+      "recall": 0.8405172413793104,
+      "f1-score": 0.8479203753523173,
+      "support": 232.0
+    },
+    "samples avg": {
+      "precision": 0.8600746268656715,
+      "recall": 0.8544776119402985,
+      "f1-score": 0.832498223169865,
+      "support": 232.0
+    }
+  },
+  "model_type": "SBERT + OneVsRest LogisticRegression"
+}

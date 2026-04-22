@@ -1,0 +1,4818 @@
+{
+  "graph_summary": {
+    "node_counts": {
+      "cis_control": 170,
+      "aws_rule": 802,
+      "risk": 11
+    },
+    "edge_counts": {
+      "('cis_control', 'mapped_to', 'aws_rule')": 581,
+      "('cis_control', 'causes', 'risk')": 241,
+      "('aws_rule', 'causes', 'risk')": 1283,
+      "('aws_rule', 'rev_mapped_to', 'cis_control')": 581,
+      "('risk', 'rev_causes_cis', 'cis_control')": 241,
+      "('risk', 'rev_causes_aws', 'aws_rule')": 1283
+    }
+  },
+  "control_diagnostics": {
+    "total_controls": 170,
+    "quality_counts": {
+      "LOW": 36,
+      "RELIABLE": 117,
+      "PARTIAL": 17
+    },
+    "zero_mapping_count": 36,
+    "zero_risk_count": 0,
+    "mapped_but_no_coverage_count": 8,
+    "mapped_rules_without_risks_count": 0,
+    "zero_mapping_controls": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.1",
+      "2.3",
+      "2.4",
+      "2.5",
+      "2.10",
+      "3.7",
+      "4.6",
+      "5.2",
+      "5.3",
+      "6.1",
+      "6.6",
+      "8.1",
+      "11.6",
+      "11.7",
+      "12.1",
+      "12.12",
+      "13.1",
+      "13.7",
+      "16.1",
+      "17.1",
+      "17.2",
+      "17.6",
+      "17.8",
+      "17.9",
+      "18.2",
+      "19.2",
+      "19.3",
+      "19.7",
+      "20.1",
+      "20.6",
+      "20.7"
+    ],
+    "zero_risk_controls": [],
+    "mapped_but_no_coverage_controls": [
+      "4.1",
+      "6.8",
+      "14.3",
+      "14.8",
+      "15.10",
+      "17.4",
+      "19.1",
+      "19.5"
+    ],
+    "mapped_rules_without_risks": [],
+    "top_reliable_controls": [
+      {
+        "cis_id": "1.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "guardduty-enabled-centralized",
+          "iam-customer-policy-blocked-kms-actions",
+          "vpc-network-acl-unused-check"
+        ],
+        "covered_risks": [
+          "AssetVisibilityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "1.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "IdentityRisk",
+          "NetworkExposure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-user-pool-mfa-enabled",
+          "restricted-common-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "NetworkExposure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "10.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "backup-plan-min-frequency-and-min-retention-check",
+          "backup-recovery-point-minimum-retention-check",
+          "db-instance-backup-enabled",
+          "fsx-resources-protected-by-backup-plan",
+          "kinesis-stream-backup-retention-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "10.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "RecoveryRisk",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "aurora-resources-protected-by-backup-plan",
+          "db-instance-backup-enabled",
+          "ec2-resources-protected-by-backup-plan",
+          "rds-resources-protected-by-backup-plan",
+          "virtualmachine-resources-protected-by-backup-plan"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "10.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "backup-plan-min-frequency-and-min-retention-check",
+          "backup-recovery-point-minimum-retention-check",
+          "fsx-resources-protected-by-backup-plan",
+          "storagegateway-resources-protected-by-backup-plan",
+          "virtualmachine-resources-protected-by-backup-plan"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "11.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "elbv2-targetgroup-protocol-encrypted",
+          "nlb-logging-enabled",
+          "no-unrestricted-route-to-igw",
+          "transfer-connector-as2-encryption-algorithm-check",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "11.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "codedeploy-auto-rollback-monitor-enabled",
+          "ecs-awsvpc-networking-enabled",
+          "iam-external-access-analyzer-enabled",
+          "transfer-connector-as2-signing-algorithm-check",
+          "vpc-network-acl-unused-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "11.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-encrypted-at-rest",
+          "cognito-user-pool-advanced-security-enabled",
+          "elbv2-targetgroup-protocol-encrypted",
+          "emr-kerberos-enabled",
+          "mfa-enabled-for-iam-console-access"
+        ],
+        "covered_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.10",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "appsync-cache-ct-encryption-in-transit",
+          "cloudfront-traffic-to-origin-encrypted",
+          "elbv2-targetgroup-protocol-encrypted",
+          "opensearch-node-to-node-encryption-check",
+          "rds-proxy-tls-encryption"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.11",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "IdentityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-mfa-enabled",
+          "elbv2-targetgroup-protocol-encrypted",
+          "mfa-enabled-for-iam-console-access",
+          "root-account-mfa-enabled"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SystemIntegrityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "iam-external-access-analyzer-enabled",
+          "nacl-no-unrestricted-ssh-rdp",
+          "vpc-network-acl-unused-check",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "SystemIntegrityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "ec2-instance-no-public-ip",
+          "nacl-no-unrestricted-ssh-rdp",
+          "no-unrestricted-route-to-igw",
+          "restricted-common-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "NetworkExposure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "nacl-no-unrestricted-ssh-rdp",
+          "redshift-unrestricted-port-access",
+          "restricted-common-ports",
+          "vpc-sg-open-only-to-authorized-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "NetworkExposure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-logging-enabled",
+          "ec2-vpn-connection-logging-enabled",
+          "msk-connect-connector-logging-enabled",
+          "nlb-logging-enabled",
+          "wafv2-rulegroup-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [
+          "iotdevicedefender-custom-metric-tagged",
+          "neptune-cluster-iam-database-authentication"
+        ],
+        "covered_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rule_count": 2,
+        "mapped_with_risk_edges": 2,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [
+          "iam-customer-policy-blocked-kms-actions",
+          "iam-inline-policy-blocked-kms-actions",
+          "no-unrestricted-route-to-igw",
+          "ses-malware-scanning-enabled",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.8",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-logging-enabled",
+          "neptune-cluster-cloudwatch-log-export-enabled",
+          "netfw-logging-enabled",
+          "nlb-logging-enabled",
+          "wafv2-rulegroup-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.9",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SystemIntegrityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "appmesh-mesh-deny-tcp-forwarding",
+          "elbv2-targetgroup-protocol-encrypted",
+          "no-unrestricted-route-to-igw",
+          "restricted-common-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "13.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "backup-recovery-point-encrypted",
+          "backup-recovery-point-manual-deletion-disabled",
+          "cognito-user-pool-deletion-protection-enabled",
+          "iam-user-unused-credentials-check",
+          "neptune-cluster-deletion-protection-enabled"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "13.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "guardduty-eks-protection-audit-enabled",
+          "iam-external-access-analyzer-enabled",
+          "no-unrestricted-route-to-igw",
+          "restricted-common-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      }
+    ],
+    "top_partial_controls": [
+      {
+        "cis_id": "1.8",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "10.1",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "RecoveryRisk"
+        ],
+        "mapped_rules": [
+          "backup-plan-min-frequency-and-min-retention-check"
+        ],
+        "covered_risks": [
+          "RecoveryRisk"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "10.2",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "backup-plan-min-frequency-and-min-retention-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "11.1",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-user-pool-advanced-security-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "11.4",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "ecs-fargate-latest-platform-version"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "13.8",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "NetworkExposure",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "ecs-containers-readonly-access"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "19.4",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IncidentResponseRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-logging-enabled"
+        ],
+        "covered_risks": [
+          "IncidentResponseRisk"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "5.1",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-user-pool-advanced-security-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "9.1",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "NetworkExposure"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "14.3",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "nacl-no-unrestricted-ssh-rdp",
+          "no-unrestricted-route-to-igw",
+          "redshift-serverless-workgroup-no-public-access",
+          "restricted-common-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "14.8",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "IdentityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-encrypted-at-rest",
+          "backup-recovery-point-encrypted",
+          "ec2-spot-fleet-request-ct-encryption-at-rest",
+          "elasticsearch-encrypted-at-rest",
+          "opensearch-encrypted-at-rest"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "15.10",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "iotdevicedefender-custom-metric-tagged",
+          "no-unrestricted-route-to-igw",
+          "sagemaker-data-quality-job-isolation",
+          "sagemaker-model-bias-job-isolation",
+          "sagemaker-model-isolation-enabled"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "17.4",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "opensearch-update-check"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "19.1",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "IncidentResponseRisk"
+        ],
+        "mapped_rules": [
+          "backup-recovery-point-encrypted"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "19.5",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "IncidentResponseRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "security-account-information-provided"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "4.1",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "AssetVisibilityRisk"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-advanced-security-enabled",
+          "mfa-enabled-for-iam-console-access",
+          "root-account-mfa-enabled"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "6.8",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cloudformation-stack-drift-detection-check",
+          "cloudwatch-alarm-settings-check"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 2,
+        "mapped_with_risk_edges": 2,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      }
+    ],
+    "top_low_controls": [
+      {
+        "cis_id": "1.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "1.2",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "1.3",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "AuditFailure",
+          "SecurityMisconfiguration",
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "1.4",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "AuditFailure",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "1.5",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "11.6",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "11.7",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "12.12",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "13.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "AuditFailure"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "13.7",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "16.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "IdentityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "17.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "17.2",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "17.6",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "17.8",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "17.9",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "IncidentResponseRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "18.2",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "19.2",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "IncidentResponseRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "19.3",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "IncidentResponseRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      }
+    ],
+    "all_records": [
+      {
+        "cis_id": "1.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "1.2",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "1.3",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "AuditFailure",
+          "SecurityMisconfiguration",
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "1.4",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "AuditFailure",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "1.5",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "11.6",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "11.7",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "12.12",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "13.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "AuditFailure"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "13.7",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "16.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "IdentityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "17.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "17.2",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "17.6",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "17.8",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "17.9",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "IncidentResponseRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "18.2",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "19.2",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "IncidentResponseRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "19.3",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "IncidentResponseRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "19.7",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "2.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "2.10",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "2.3",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "2.4",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "IdentityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "2.5",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AssetVisibilityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "20.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "20.6",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "20.7",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "3.7",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "4.6",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "5.2",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "5.3",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AuditFailure",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "6.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "6.6",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "8.1",
+        "support_quality": "LOW",
+        "confidence_score": 0.25,
+        "cis_risks": [
+          "AuditFailure",
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [],
+        "covered_risks": [],
+        "mapped_rule_count": 0,
+        "mapped_with_risk_edges": 0,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "14.3",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "nacl-no-unrestricted-ssh-rdp",
+          "no-unrestricted-route-to-igw",
+          "redshift-serverless-workgroup-no-public-access",
+          "restricted-common-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "14.8",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "IdentityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-encrypted-at-rest",
+          "backup-recovery-point-encrypted",
+          "ec2-spot-fleet-request-ct-encryption-at-rest",
+          "elasticsearch-encrypted-at-rest",
+          "opensearch-encrypted-at-rest"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "15.10",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "iotdevicedefender-custom-metric-tagged",
+          "no-unrestricted-route-to-igw",
+          "sagemaker-data-quality-job-isolation",
+          "sagemaker-model-bias-job-isolation",
+          "sagemaker-model-isolation-enabled"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "17.4",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "opensearch-update-check"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "19.1",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "IncidentResponseRisk"
+        ],
+        "mapped_rules": [
+          "backup-recovery-point-encrypted"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "19.5",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "IncidentResponseRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "security-account-information-provided"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "4.1",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "AssetVisibilityRisk"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-advanced-security-enabled",
+          "mfa-enabled-for-iam-console-access",
+          "root-account-mfa-enabled"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "6.8",
+        "support_quality": "PARTIAL",
+        "confidence_score": 0.75,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cloudformation-stack-drift-detection-check",
+          "cloudwatch-alarm-settings-check"
+        ],
+        "covered_risks": [],
+        "mapped_rule_count": 2,
+        "mapped_with_risk_edges": 2,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "1.8",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "10.1",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "RecoveryRisk"
+        ],
+        "mapped_rules": [
+          "backup-plan-min-frequency-and-min-retention-check"
+        ],
+        "covered_risks": [
+          "RecoveryRisk"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "10.2",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "backup-plan-min-frequency-and-min-retention-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "11.1",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-user-pool-advanced-security-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "11.4",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "ecs-fargate-latest-platform-version"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "13.8",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "NetworkExposure",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "ecs-containers-readonly-access"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "19.4",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IncidentResponseRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-logging-enabled"
+        ],
+        "covered_risks": [
+          "IncidentResponseRisk"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "5.1",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-user-pool-advanced-security-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "9.1",
+        "support_quality": "PARTIAL",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "NetworkExposure"
+        ],
+        "mapped_rule_count": 1,
+        "mapped_with_risk_edges": 1,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "1.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "guardduty-enabled-centralized",
+          "iam-customer-policy-blocked-kms-actions",
+          "vpc-network-acl-unused-check"
+        ],
+        "covered_risks": [
+          "AssetVisibilityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "1.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "IdentityRisk",
+          "NetworkExposure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-user-pool-mfa-enabled",
+          "restricted-common-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "NetworkExposure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "10.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "backup-plan-min-frequency-and-min-retention-check",
+          "backup-recovery-point-minimum-retention-check",
+          "db-instance-backup-enabled",
+          "fsx-resources-protected-by-backup-plan",
+          "kinesis-stream-backup-retention-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "10.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "RecoveryRisk",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "aurora-resources-protected-by-backup-plan",
+          "db-instance-backup-enabled",
+          "ec2-resources-protected-by-backup-plan",
+          "rds-resources-protected-by-backup-plan",
+          "virtualmachine-resources-protected-by-backup-plan"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "10.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "backup-plan-min-frequency-and-min-retention-check",
+          "backup-recovery-point-minimum-retention-check",
+          "fsx-resources-protected-by-backup-plan",
+          "storagegateway-resources-protected-by-backup-plan",
+          "virtualmachine-resources-protected-by-backup-plan"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "11.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "elbv2-targetgroup-protocol-encrypted",
+          "nlb-logging-enabled",
+          "no-unrestricted-route-to-igw",
+          "transfer-connector-as2-encryption-algorithm-check",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "11.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "codedeploy-auto-rollback-monitor-enabled",
+          "ecs-awsvpc-networking-enabled",
+          "iam-external-access-analyzer-enabled",
+          "transfer-connector-as2-signing-algorithm-check",
+          "vpc-network-acl-unused-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "11.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-encrypted-at-rest",
+          "cognito-user-pool-advanced-security-enabled",
+          "elbv2-targetgroup-protocol-encrypted",
+          "emr-kerberos-enabled",
+          "mfa-enabled-for-iam-console-access"
+        ],
+        "covered_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.10",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "appsync-cache-ct-encryption-in-transit",
+          "cloudfront-traffic-to-origin-encrypted",
+          "elbv2-targetgroup-protocol-encrypted",
+          "opensearch-node-to-node-encryption-check",
+          "rds-proxy-tls-encryption"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.11",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "IdentityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-mfa-enabled",
+          "elbv2-targetgroup-protocol-encrypted",
+          "mfa-enabled-for-iam-console-access",
+          "root-account-mfa-enabled"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SystemIntegrityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "iam-external-access-analyzer-enabled",
+          "nacl-no-unrestricted-ssh-rdp",
+          "vpc-network-acl-unused-check",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "SystemIntegrityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "ec2-instance-no-public-ip",
+          "nacl-no-unrestricted-ssh-rdp",
+          "no-unrestricted-route-to-igw",
+          "restricted-common-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "NetworkExposure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "nacl-no-unrestricted-ssh-rdp",
+          "redshift-unrestricted-port-access",
+          "restricted-common-ports",
+          "vpc-sg-open-only-to-authorized-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "NetworkExposure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-logging-enabled",
+          "ec2-vpn-connection-logging-enabled",
+          "msk-connect-connector-logging-enabled",
+          "nlb-logging-enabled",
+          "wafv2-rulegroup-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [
+          "iotdevicedefender-custom-metric-tagged",
+          "neptune-cluster-iam-database-authentication"
+        ],
+        "covered_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rule_count": 2,
+        "mapped_with_risk_edges": 2,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [
+          "iam-customer-policy-blocked-kms-actions",
+          "iam-inline-policy-blocked-kms-actions",
+          "no-unrestricted-route-to-igw",
+          "ses-malware-scanning-enabled",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.8",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-logging-enabled",
+          "neptune-cluster-cloudwatch-log-export-enabled",
+          "netfw-logging-enabled",
+          "nlb-logging-enabled",
+          "wafv2-rulegroup-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "12.9",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SystemIntegrityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "appmesh-mesh-deny-tcp-forwarding",
+          "elbv2-targetgroup-protocol-encrypted",
+          "no-unrestricted-route-to-igw",
+          "restricted-common-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "13.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "backup-recovery-point-encrypted",
+          "backup-recovery-point-manual-deletion-disabled",
+          "cognito-user-pool-deletion-protection-enabled",
+          "iam-user-unused-credentials-check",
+          "neptune-cluster-deletion-protection-enabled"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "13.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "guardduty-eks-protection-audit-enabled",
+          "iam-external-access-analyzer-enabled",
+          "no-unrestricted-route-to-igw",
+          "restricted-common-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "13.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cloudtrail-s3-bucket-public-access-prohibited",
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "s3-bucket-policy-grantee-check",
+          "s3-bucket-public-read-prohibited"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "13.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-encrypted-at-rest",
+          "backup-recovery-point-encrypted",
+          "cloud-trail-encryption-enabled",
+          "ec2-spot-fleet-request-ct-encryption-at-rest",
+          "transfer-connector-as2-encryption-algorithm-check"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "13.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "backup-recovery-point-encrypted",
+          "dynamodb-table-encryption-enabled",
+          "ec2-spot-fleet-request-ct-encryption-at-rest",
+          "efs-filesystem-ct-encrypted",
+          "s3-default-encryption-kms"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "13.9",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "backup-recovery-point-encrypted",
+          "dynamodb-table-encryption-enabled",
+          "ec2-spot-fleet-request-ct-encryption-at-rest",
+          "efs-filesystem-ct-encrypted",
+          "rds-storage-encrypted"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "14.1",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "elbv2-targetgroup-protocol-encrypted",
+          "no-unrestricted-route-to-igw",
+          "vpc-network-acl-unused-check",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 4,
+        "mapped_with_risk_edges": 4,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "14.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [
+          "nacl-no-unrestricted-ssh-rdp",
+          "restricted-common-ports",
+          "sagemaker-model-isolation-enabled",
+          "vpc-network-acl-unused-check",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "14.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "appsync-cache-ct-encryption-in-transit",
+          "backup-recovery-point-encrypted",
+          "ec2-spot-fleet-request-ct-encryption-at-rest",
+          "emr-security-configuration-encryption-transit",
+          "rds-mysql-instance-encrypted-in-transit"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "14.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "iam-external-access-analyzer-enabled",
+          "macie-auto-sensitive-data-discovery-check",
+          "ses-malware-scanning-enabled"
+        ],
+        "covered_risks": [
+          "AssetVisibilityRisk"
+        ],
+        "mapped_rule_count": 3,
+        "mapped_with_risk_edges": 3,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "14.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "iam-policy-no-statements-with-admin-access",
+          "iam-policy-no-statements-with-full-access",
+          "opensearch-access-control-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "14.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-user-pool-advanced-security-enabled",
+          "guardduty-enabled-centralized",
+          "iam-external-access-analyzer-enabled",
+          "iam-policy-no-statements-with-full-access",
+          "macie-auto-sensitive-data-discovery-check"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "14.9",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "guardduty-eks-protection-audit-enabled",
+          "macie-auto-sensitive-data-discovery-check",
+          "nlb-logging-enabled",
+          "redshift-audit-logging-enabled",
+          "transfer-connector-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "15.1",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "guardduty-enabled-centralized",
+          "iam-external-access-analyzer-enabled",
+          "mfa-enabled-for-iam-console-access",
+          "vpc-network-acl-unused-check"
+        ],
+        "covered_risks": [
+          "AssetVisibilityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "15.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "alb-waf-enabled",
+          "iam-external-access-analyzer-enabled",
+          "macie-auto-sensitive-data-discovery-check",
+          "vpc-network-acl-unused-check",
+          "wafv2-rulegroup-logging-enabled"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "15.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "iam-external-access-analyzer-enabled",
+          "iotdevicedefender-custom-metric-tagged",
+          "no-unrestricted-route-to-igw",
+          "wafv2-rulegroup-logging-enabled"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "15.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "iam-external-access-analyzer-enabled",
+          "iam-policy-no-statements-with-full-access",
+          "no-unrestricted-route-to-igw",
+          "sagemaker-model-isolation-enabled",
+          "sagemaker-notebook-no-direct-internet-access"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "15.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "ec2-client-vpn-not-authorize-all",
+          "iam-external-access-analyzer-enabled",
+          "no-unrestricted-route-to-igw"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "15.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "nacl-no-unrestricted-ssh-rdp",
+          "no-unrestricted-route-to-igw",
+          "restricted-ssh",
+          "sagemaker-model-isolation-enabled",
+          "sagemaker-notebook-no-direct-internet-access"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "15.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "appsync-cache-ct-encryption-in-transit",
+          "athena-workgroup-encrypted-at-rest",
+          "elbv2-targetgroup-protocol-encrypted",
+          "emr-security-configuration-encryption-transit",
+          "transfer-connector-as2-encryption-algorithm-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "15.8",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk",
+          "NetworkExposure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "elbv2-targetgroup-protocol-encrypted",
+          "mfa-enabled-for-iam-console-access"
+        ],
+        "covered_risks": [
+          "NetworkExposure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 2,
+        "mapped_with_risk_edges": 2,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "15.9",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "iam-external-access-analyzer-enabled",
+          "iam-policy-no-statements-with-full-access",
+          "root-account-hardware-mfa-enabled",
+          "sagemaker-model-isolation-enabled",
+          "securityhub-enabled"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "16.10",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "acm-certificate-expiration-check",
+          "backup-recovery-point-minimum-retention-check",
+          "cw-loggroup-retention-period-check",
+          "iam-server-certificate-expiration-check",
+          "iam-user-unused-credentials-check"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "16.11",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-advanced-security-enabled",
+          "guardduty-ec2-protection-runtime-enabled",
+          "redshift-serverless-workgroup-no-public-access"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "16.12",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "guardduty-eks-protection-audit-enabled",
+          "iam-user-unused-credentials-check"
+        ],
+        "covered_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "16.13",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "IdentityRisk"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "iam-user-unused-credentials-check",
+          "root-account-mfa-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure",
+          "IdentityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "16.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-user-pool-mfa-enabled",
+          "guardduty-enabled-centralized"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "16.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-user-pool-mfa-enabled",
+          "mfa-enabled-for-iam-console-access",
+          "root-account-mfa-enabled"
+        ],
+        "covered_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "16.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-user-pool-password-policy-check",
+          "iam-password-policy"
+        ],
+        "covered_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "16.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "elbv2-targetgroup-protocol-encrypted"
+        ],
+        "covered_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rule_count": 3,
+        "mapped_with_risk_edges": 3,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "16.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "IdentityRisk"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-user-pool-password-policy-check",
+          "guardduty-enabled-centralized",
+          "iam-user-unused-credentials-check"
+        ],
+        "covered_risks": [
+          "AssetVisibilityRisk",
+          "IdentityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "16.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "backup-recovery-point-manual-deletion-disabled",
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-user-pool-deletion-protection-enabled",
+          "iam-user-unused-credentials-check"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "16.8",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-advanced-security-enabled",
+          "iam-inline-policy-blocked-kms-actions",
+          "iam-policy-no-statements-with-full-access"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "16.9",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-user-pool-deletion-protection-enabled",
+          "iam-user-unused-credentials-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "17.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-user-pool-password-policy-check",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "ses-malware-scanning-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 4,
+        "mapped_with_risk_edges": 4,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "17.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk",
+          "NetworkExposure",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-password-policy-check",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "mfa-enabled-for-iam-console-access"
+        ],
+        "covered_risks": [
+          "IdentityRisk",
+          "NetworkExposure",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "17.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-encrypted-at-rest",
+          "backup-recovery-point-encrypted",
+          "cognito-user-pool-password-policy-check",
+          "macie-auto-sensitive-data-discovery-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 4,
+        "mapped_with_risk_edges": 4,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "18.1",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "alb-waf-enabled",
+          "api-gw-associated-with-waf",
+          "cloudfront-associated-with-waf",
+          "codebuild-project-artifact-encryption",
+          "codebuild-project-s3-logs-encrypted",
+          "cognito-user-pool-advanced-security-enabled",
+          "elbv2-targetgroup-protocol-encrypted",
+          "s3-bucket-server-side-encryption-enabled",
+          "waf-global-webacl-not-empty",
+          "wafv2-logging-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 10,
+        "mapped_with_risk_edges": 10,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "18.11",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "codebuild-project-artifact-encryption",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-user-pool-password-policy-check",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "guardduty-rds-protection-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "18.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "cloudfront-no-deprecated-ssl-protocols",
+          "ecs-fargate-latest-platform-version",
+          "sagemaker-notebook-instance-platform-version"
+        ],
+        "covered_risks": [
+          "NetworkExposure"
+        ],
+        "mapped_rule_count": 3,
+        "mapped_with_risk_edges": 3,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "18.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cloudfront-no-deprecated-ssl-protocols",
+          "ecs-fargate-latest-platform-version",
+          "elbv2-targetgroup-protocol-encrypted",
+          "sagemaker-notebook-instance-platform-version",
+          "transfer-connector-as2-signing-algorithm-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "18.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "dax-encryption-enabled",
+          "dax-tls-endpoint-encryption",
+          "elbv2-targetgroup-protocol-encrypted",
+          "opensearch-node-to-node-encryption-check",
+          "transfer-connector-as2-encryption-algorithm-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "18.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "codebuild-project-artifact-encryption",
+          "codebuild-project-environment-privileged-check",
+          "codebuild-project-s3-logs-encrypted",
+          "codebuild-report-group-encrypted-at-rest",
+          "cognito-user-pool-advanced-security-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "18.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "iam-external-access-analyzer-enabled",
+          "inspector-lambda-code-scan-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 2,
+        "mapped_with_risk_edges": 2,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "18.8",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "inspector-ecr-scan-enabled",
+          "inspector-lambda-standard-scan-enabled",
+          "ses-malware-scanning-enabled",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "NetworkExposure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "18.9",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "codebuild-project-environment-privileged-check",
+          "codebuild-project-envvar-awscred-check"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 2,
+        "mapped_with_risk_edges": 2,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "19.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "NetworkExposure",
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [
+          "athena-workgroup-logging-enabled",
+          "macie-auto-sensitive-data-discovery-check"
+        ],
+        "covered_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rule_count": 2,
+        "mapped_with_risk_edges": 2,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "19.8",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IncidentResponseRisk"
+        ],
+        "mapped_rules": [
+          "cloudwatch-alarm-action-check",
+          "cloudwatch-alarm-resource-check",
+          "cloudwatch-alarm-settings-check",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "ecs-task-definition-pid-mode-check"
+        ],
+        "covered_risks": [
+          "IncidentResponseRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "2.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "ecs-fargate-latest-platform-version",
+          "sagemaker-notebook-instance-platform-version"
+        ],
+        "covered_risks": [
+          "NetworkExposure"
+        ],
+        "mapped_rule_count": 2,
+        "mapped_with_risk_edges": 2,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "2.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AssetVisibilityRisk",
+          "SecurityMisconfiguration",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "appintegrations-application-approved-origins-check",
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "ecs-fargate-latest-platform-version",
+          "iam-external-access-analyzer-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "2.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "codebuild-project-environment-privileged-check",
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "ec2-managedinstance-applications-blacklisted"
+        ],
+        "covered_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "2.8",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "appintegrations-application-approved-origins-check",
+          "codebuild-project-environment-privileged-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "ec2-managedinstance-applications-blacklisted",
+          "ecs-fargate-latest-platform-version"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "2.9",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "codebuild-project-environment-privileged-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "ec2-managedinstance-applications-blacklisted",
+          "guardduty-malware-protection-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "20.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "elb-internal-scheme-check",
+          "iam-external-access-analyzer-enabled",
+          "inspector-ec2-scan-enabled",
+          "inspector-ecr-scan-enabled",
+          "nlb-internal-scheme-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "20.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "rds-enhanced-monitoring-enabled",
+          "redshift-cluster-maintenancesettings-check",
+          "redshift-cluster-public-access-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 3,
+        "mapped_with_risk_edges": 3,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "20.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "NetworkExposure",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "inspector-ecr-scan-enabled",
+          "macie-auto-sensitive-data-discovery-check",
+          "vpc-network-acl-unused-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "20.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "codebuild-project-environment-privileged-check",
+          "codedeploy-auto-rollback-monitor-enabled",
+          "codedeploy-ec2-minimum-healthy-hosts-configured",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "inspector-ecr-scan-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "20.8",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "IdentityRisk"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "iam-user-unused-credentials-check"
+        ],
+        "covered_risks": [
+          "AuditFailure",
+          "IdentityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "3.1",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "inspector-ec2-scan-enabled",
+          "inspector-ecr-scan-enabled",
+          "inspector-lambda-standard-scan-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "3.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "inspector-ec2-scan-enabled",
+          "inspector-ecr-scan-enabled",
+          "inspector-lambda-standard-scan-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "3.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "mfa-enabled-for-iam-console-access"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "3.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "codedeploy-auto-rollback-monitor-enabled",
+          "ec2-managedinstance-patch-compliance-status-check",
+          "ecs-fargate-latest-platform-version",
+          "elastic-beanstalk-managed-updates-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 4,
+        "mapped_with_risk_edges": 4,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "3.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "codedeploy-auto-rollback-monitor-enabled",
+          "ec2-managedinstance-patch-compliance-status-check",
+          "ecs-fargate-latest-platform-version",
+          "elastic-beanstalk-managed-updates-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 4,
+        "mapped_with_risk_edges": 4,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "3.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cloudwatch-alarm-settings-check",
+          "guardduty-non-archived-findings"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 2,
+        "mapped_with_risk_edges": 2,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "4.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-user-pool-password-policy-check",
+          "iam-password-policy"
+        ],
+        "covered_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "4.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-advanced-security-enabled",
+          "iam-policy-no-statements-with-admin-access",
+          "mfa-enabled-for-iam-console-access",
+          "root-account-mfa-enabled"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "4.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "cognito-user-pool-mfa-enabled",
+          "cognito-user-pool-password-policy-check",
+          "iam-password-policy",
+          "mfa-enabled-for-iam-console-access",
+          "root-account-mfa-enabled"
+        ],
+        "covered_risks": [
+          "IdentityRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "4.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-user-pool-mfa-enabled",
+          "mfa-enabled-for-iam-console-access",
+          "root-account-mfa-enabled"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "4.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "codebuild-project-environment-privileged-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "iam-customer-policy-blocked-kms-actions",
+          "iam-policy-no-statements-with-admin-access",
+          "iam-policy-no-statements-with-full-access"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "4.8",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "codedeploy-auto-rollback-monitor-enabled",
+          "iam-group-has-users-check",
+          "rds-cluster-default-admin-check",
+          "rds-instance-default-admin-check",
+          "transfer-connector-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "4.9",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "root-account-mfa-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "5.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "appconfig-deployment-strategy-minimum-final-bake-time",
+          "appconfig-deployment-strategy-replicate-to-ssm",
+          "codedeploy-auto-rollback-monitor-enabled",
+          "codedeploy-lambda-allatonce-traffic-shift-disabled",
+          "ecs-fargate-latest-platform-version"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "5.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "SecurityMisconfiguration",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "codedeploy-auto-rollback-monitor-enabled",
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-user-pool-advanced-security-enabled",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "guardduty-enabled-centralized"
+        ],
+        "covered_risks": [
+          "AuditFailure",
+          "SecurityMisconfiguration",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "6.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "aurora-mysql-cluster-audit-logging",
+          "opensearch-audit-logging-enabled",
+          "rds-aurora-mysql-audit-logging-enabled",
+          "redshift-audit-logging-enabled",
+          "waf-classic-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "6.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "IdentityRisk"
+        ],
+        "mapped_rules": [
+          "nlb-logging-enabled",
+          "redshift-audit-logging-enabled",
+          "step-functions-state-machine-logging-enabled",
+          "transfer-connector-logging-enabled",
+          "waf-classic-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "6.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "ecs-task-definition-log-configuration",
+          "eks-cluster-log-enabled",
+          "eks-cluster-logging-enabled",
+          "elastic-beanstalk-logs-to-cloudwatch",
+          "nlb-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "6.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "aurora-mysql-cluster-audit-logging",
+          "dms-replication-task-sourcedb-logging",
+          "eks-cluster-log-enabled",
+          "nlb-logging-enabled",
+          "redshift-audit-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "6.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "aurora-mysql-cluster-audit-logging",
+          "guardduty-eks-protection-audit-enabled",
+          "opensearch-audit-logging-enabled",
+          "rds-aurora-mysql-audit-logging-enabled",
+          "redshift-audit-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "7.1",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "cognito-user-pool-advanced-security-enabled",
+          "ecs-fargate-latest-platform-version",
+          "opensearch-https-required",
+          "ses-malware-scanning-enabled"
+        ],
+        "covered_risks": [
+          "NetworkExposure"
+        ],
+        "mapped_rule_count": 4,
+        "mapped_with_risk_edges": 4,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "7.10",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "guardduty-malware-protection-enabled",
+          "iam-external-access-analyzer-enabled",
+          "inspector-ecr-scan-enabled",
+          "restricted-common-ports",
+          "ses-malware-scanning-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "7.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-identity-pool-unauthenticated-logins",
+          "iam-external-access-analyzer-enabled",
+          "sagemaker-notebook-no-direct-internet-access",
+          "ses-malware-scanning-enabled"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "7.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-user-pool-advanced-security-enabled",
+          "ses-malware-scanning-enabled"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 2,
+        "mapped_with_risk_edges": 2,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "7.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "appintegrations-application-approved-origins-check",
+          "no-unrestricted-route-to-igw",
+          "opensearch-https-required",
+          "rds-proxy-tls-encryption",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "7.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "iotsitewise-portal-tagged",
+          "no-unrestricted-route-to-igw",
+          "opensearch-access-control-enabled",
+          "opensearch-https-required",
+          "sns-topic-no-public-access"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "7.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "opensearch-audit-logging-enabled",
+          "opensearch-https-required",
+          "opensearch-logs-to-cloudwatch",
+          "route53-query-logging-enabled",
+          "waf-classic-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "7.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "opensearch-access-control-enabled",
+          "opensearch-https-required",
+          "ses-malware-scanning-enabled",
+          "vpc-peering-dns-resolution-check"
+        ],
+        "covered_risks": [
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "7.8",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "IdentityRisk",
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "mq-active-broker-ldap-authentication",
+          "ses-malware-scanning-enabled",
+          "ses-sending-tls-required"
+        ],
+        "covered_risks": [
+          "IdentityRisk"
+        ],
+        "mapped_rule_count": 3,
+        "mapped_with_risk_edges": 3,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "NONTECHNICAL"
+      },
+      {
+        "cis_id": "7.9",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "iam-inline-policy-blocked-kms-actions",
+          "no-unrestricted-route-to-igw",
+          "restricted-common-ports",
+          "ses-malware-scanning-enabled",
+          "ses-sending-tls-required"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "8.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [
+          "ecs-fargate-latest-platform-version",
+          "guardduty-malware-protection-enabled",
+          "opensearch-update-check",
+          "ses-malware-scanning-enabled",
+          "transfer-connector-as2-signing-algorithm-check"
+        ],
+        "covered_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "8.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "cognito-user-pool-advanced-security-enabled",
+          "ecs-fargate-latest-platform-version",
+          "guardduty-ecs-protection-runtime-enabled",
+          "guardduty-malware-protection-enabled",
+          "inspector-ecr-scan-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure",
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "8.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [
+          "ecr-private-image-scanning-enabled",
+          "guardduty-malware-protection-enabled",
+          "iam-external-access-analyzer-enabled",
+          "inspector-ecr-scan-enabled",
+          "ses-malware-scanning-enabled"
+        ],
+        "covered_risks": [
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "8.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rules": [
+          "autoscaling-launchconfig-requires-imdsv2",
+          "ecs-fargate-latest-platform-version",
+          "iam-inline-policy-blocked-kms-actions",
+          "macie-auto-sensitive-data-discovery-check",
+          "sagemaker-notebook-no-direct-internet-access"
+        ],
+        "covered_risks": [
+          "SecurityMisconfiguration"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "8.6",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "guardduty-malware-protection-enabled",
+          "opensearch-audit-logging-enabled",
+          "opensearch-logs-to-cloudwatch",
+          "ses-malware-scanning-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 4,
+        "mapped_with_risk_edges": 4,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "8.7",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "opensearch-audit-logging-enabled",
+          "opensearch-logs-to-cloudwatch",
+          "route53-query-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 3,
+        "mapped_with_risk_edges": 3,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "8.8",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rules": [
+          "codebuild-project-logging-enabled",
+          "fsx-windows-audit-log-configured",
+          "opensearch-audit-logging-enabled",
+          "redshift-audit-logging-enabled",
+          "waf-classic-logging-enabled"
+        ],
+        "covered_risks": [
+          "AuditFailure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "9.2",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "NetworkExposure",
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rules": [
+          "nacl-no-unrestricted-ssh-rdp",
+          "netfw-stateless-rule-group-not-empty",
+          "restricted-common-ports",
+          "vpc-sg-open-only-to-authorized-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "NetworkExposure",
+          "SystemIntegrityRisk"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "9.3",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "NetworkExposure",
+          "SystemIntegrityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "iam-external-access-analyzer-enabled",
+          "inspector-ec2-scan-enabled",
+          "redshift-unrestricted-port-access",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "NetworkExposure",
+          "SystemIntegrityRisk",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "9.4",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "NetworkExposure"
+        ],
+        "mapped_rules": [
+          "nacl-no-unrestricted-ssh-rdp",
+          "netfw-stateless-rule-group-not-empty",
+          "restricted-common-ports",
+          "vpc-sg-open-only-to-authorized-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "NetworkExposure"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      },
+      {
+        "cis_id": "9.5",
+        "support_quality": "RELIABLE",
+        "confidence_score": 1.0,
+        "cis_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rules": [
+          "cognito-identity-pool-unauth-access-check",
+          "cognito-userpool-cust-auth-threat-full-check",
+          "elbv2-targetgroup-protocol-encrypted",
+          "restricted-common-ports",
+          "vpc-sg-port-restriction-check"
+        ],
+        "covered_risks": [
+          "AuditFailure",
+          "UnauthorizedAccess"
+        ],
+        "mapped_rule_count": 5,
+        "mapped_with_risk_edges": 5,
+        "empty_risk_rule_count": 0,
+        "mapped_rules_without_risks": [],
+        "control_type": "TECHNICAL"
+      }
+    ]
+  }
+}

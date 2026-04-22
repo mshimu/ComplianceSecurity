@@ -1,0 +1,1602 @@
+[
+  {
+    "cis_id": "1.23",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "1.5",
+    "title": "Maintain Asset Inventory Information",
+    "aws_rule_count": 0,
+    "azure_policy_count": 3,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "1.6",
+    "title": "Address Unauthorized Assets",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "1.7",
+    "title": "Deploy Port Level Access Control",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "1.8",
+    "title": "Utilize Client Certificates to Authenticate Hardware Assets",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "10.1",
+    "title": "Ensure Regular Automated BackUps",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "10.2",
+    "title": "Perform Complete System Backups",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "10.3",
+    "title": "Test Data on Backup Media",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "10.4",
+    "title": "Ensure Protection of Backups",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "10.5",
+    "title": "Ensure Backups Have At least One Non-Continuously Addressable Destination",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "11.1",
+    "title": "Maintain Standard Security Configurations for Network Devices",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "11.2",
+    "title": "Document Traffic Configuration Rules",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "11.3",
+    "title": "Use Automated Tools to Verify Standard Device Configurations and Detect Changes",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "11.4",
+    "title": "Install the Latest Stable Version of Any Security-Related Updates on All Network Devices",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "11.5",
+    "title": "Manage Network Devices Using Multi-Factor Authentication and Encrypted Sessions",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "12.10",
+    "title": "Decrypt Network Traffic at Proxy",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "12.11",
+    "title": "Require All Remote Login to Use Multi-Factor Authentication",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "12.2",
+    "title": "Scan for Unauthorized Connections across Trusted Network Boundaries",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "12.3",
+    "title": "Deny Communications with Known Malicious IP Addresses",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "12.4",
+    "title": "Deny Communication over Unauthorized Ports",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "12.5",
+    "title": "Configure Monitoring Systems to Record Network Packets",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "12.6",
+    "title": "Deploy Network-Based IDS Sensors",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "12.7",
+    "title": "Deploy Network-Based Intrusion Prevention Systems",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "12.8",
+    "title": "Deploy NetFlow Collection on Networking Boundary Devices",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "12.9",
+    "title": "Deploy Application Layer Filtering Proxy Server",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "13.2",
+    "title": "Remove Sensitive Data or Systems Not Regularly Accessed by Organization",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "13.3",
+    "title": "Monitor and Block Unauthorized Network Traffic",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "13.4",
+    "title": "Only Allow Access to Authorized Cloud Storage or Email Providers",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "13.5",
+    "title": "Monitor and Detect Any Unauthorized Use of Encryption",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "13.6",
+    "title": "Encrypt the Hard Drive of All Mobile Devices.",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "13.8",
+    "title": "Manage System's External Removable Media's Read/Write Configurations",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "13.9",
+    "title": "Encrypt Data on USB Storage Devices",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "14.1",
+    "title": "Segment the Network Based on Sensitivity",
+    "aws_rule_count": 4,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "14.2",
+    "title": "Enable Firewall Filtering Between VLANs",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "14.3",
+    "title": "Disable Workstation to Workstation Communication",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "14.4",
+    "title": "Encrypt All Sensitive Information in Transit",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "14.5",
+    "title": "Utilize an Active Discovery Tool to Identify Sensitive Data",
+    "aws_rule_count": 3,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "14.6",
+    "title": "Protect Information through Access Control Lists",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "14.7",
+    "title": "Enforce Access Control to Data through Automated Tools",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "14.8",
+    "title": "Encrypt Sensitive Information at Rest",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "14.9",
+    "title": "Enforce Detail Logging for Access or Changes to Sensitive Data",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "15.1",
+    "title": "Maintain an Inventory of Authorized Wireless Access Points",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "15.10",
+    "title": "Create Separate Wireless Network for Personal and Untrusted Devices",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "15.2",
+    "title": "Detect Wireless Access Points Connected to the Wired Network",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "15.3",
+    "title": "Use a Wireless Intrusion Detection System",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "15.4",
+    "title": "Disable Wireless Access on Devices if Not Required",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "15.5",
+    "title": "Limit Wireless Access on Client Devices",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "15.6",
+    "title": "Disable Peer-to-Peer Wireless Network Capabilities on Wireless Clients",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "15.7",
+    "title": "Leverage the Advanced Encryption Standard (AES) to Encrypt Wireless Data",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "15.8",
+    "title": "Use Wireless Authentication Protocols that Require Mutual, Multi-Factor Authentication",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "15.9",
+    "title": "Disable Wireless Peripheral Access of Devices",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "16.10",
+    "title": "Ensure All Accounts Have An Expiration Date",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "16.11",
+    "title": "Lock Workstation Sessions After Inactivity",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "16.12",
+    "title": "Monitor Attempts to Access Deactivated Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "16.13",
+    "title": "Alert on Account Login Behavior Deviation",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "16.2",
+    "title": "Configure Centralized Point of Authentication",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "16.3",
+    "title": "Require Multi-Factor Authentication",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "16.4",
+    "title": "Encrypt or Hash all Authentication Credentials",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "16.5",
+    "title": "Encrypt Transmittal of Username and Authentication Credentials",
+    "aws_rule_count": 3,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "16.6",
+    "title": "Maintain an Inventory of Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "16.7",
+    "title": "Establish Process for Revoking Access",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "16.8",
+    "title": "Disable Any Unassociated Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "16.9",
+    "title": "Disable Dormant Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "17.3",
+    "title": "Implement a Security Awareness Program",
+    "aws_rule_count": 4,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "17.4",
+    "title": "Update Awareness Content Frequently",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "17.5",
+    "title": "Train Workforce on Secure Authentication",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "17.7",
+    "title": "Train Workforce on Sensitive Data Handling",
+    "aws_rule_count": 4,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "18.1",
+    "title": "Deploy Web Application Firewalls (WAFs)",
+    "aws_rule_count": 10,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "18.11",
+    "title": "Use Standard Hardening Configuration Templates for Databases",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "18.3",
+    "title": "Verify That Acquired Software is Still Supported",
+    "aws_rule_count": 3,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "18.4",
+    "title": "Only Use Up-to-Date And Trusted Third-Party Components",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "18.5",
+    "title": "Use Only Standardized and Extensively Reviewed Encryption Algorithms",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "18.6",
+    "title": "Ensure Software Development Personnel are Trained in Secure Coding",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "18.7",
+    "title": "Apply Static and Dynamic Code Analysis Tools",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "18.8",
+    "title": "Establish a Process to Accept and Address Reports of Software Vulnerabilities",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "18.9",
+    "title": "Separate Production and Non-Production Systems",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "19.1",
+    "title": "Document Incident Response Procedures",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "19.4",
+    "title": "Devise Organization-wide Standards for Reporting Incidents",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "19.5",
+    "title": "Maintain Contact Information For Reporting Security Incidents",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "19.6",
+    "title": "Publish Information Regarding Reporting Computer Anomalies and Incidents",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "19.8",
+    "title": "Create Incident Scoring and Prioritization Schema",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "2.1.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.10",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.12",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.13",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.17",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.19",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.20",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 4,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.4",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.5",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.6",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.7",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.8",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.1.9",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "2.2",
+    "title": "Ensure Software is Supported by Vendor",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "2.6",
+    "title": "Address unapproved software",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "2.7",
+    "title": "Utilize Application Whitelisting",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "2.8",
+    "title": "Implement Application Whitelisting of Libraries",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "2.9",
+    "title": "Implement Application Whitelisting of Scripts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "20.2",
+    "title": "Conduct Regular External and Internal Penetration Tests",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "20.3",
+    "title": "Perform Periodic Red Team Exercises",
+    "aws_rule_count": 3,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "20.4",
+    "title": "Include Tests for Presence of Unprotected System Information and Artifacts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "20.5",
+    "title": "Create Test Bed for Elements Not Typically Tested in Production",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "20.8",
+    "title": "Control and Monitor Accounts Associated with Penetration Testing",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "3.1",
+    "title": "Run Automated Vulnerability Scanning Tools",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "3.10",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "3.12",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "3.15",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "3.2",
+    "title": "Perform Authenticated Vulnerability Scanning",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "3.3",
+    "title": "Protect Dedicated Assessment Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "3.4",
+    "title": "Deploy Automated Operating System Patch Management Tools",
+    "aws_rule_count": 4,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "3.5",
+    "title": "Deploy Automated Software Patch Management Tools",
+    "aws_rule_count": 4,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "3.6",
+    "title": "Compare Back-to-back Vulnerability Scans",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "3.7",
+    "title": "Utilize a Risk-rating Process",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "3.8",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "3.9",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.1",
+    "title": "Maintain Inventory of Administrative Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "4.1.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.1.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.1.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.1.4",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.1.5",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.1.6",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.2",
+    "title": "Change Default Passwords",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "4.2.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.2.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.2.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.2.4",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.2.5",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.3",
+    "title": "Ensure the Use of Dedicated Administrative Accounts",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "4.3.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.3.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.3.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.3.4",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.3.5",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.3.7",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.3.8",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.4",
+    "title": "Use Unique Passwords",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "4.4.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.5",
+    "title": "Use Multifactor Authentication For All Administrative Access",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "4.5.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.5.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.5.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "4.7",
+    "title": "Limit Access to Script Tools",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "4.8",
+    "title": "Log and Alert on Changes to Administrative Group Membership",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "4.9",
+    "title": "Log and Alert on Unsuccessful Administrative Account Login",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "5.1",
+    "title": "Establish Secure Configurations",
+    "aws_rule_count": 1,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "5.1.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 3,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.1.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.1.4",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.1.5",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.1.6",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 3,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.2.1",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.2.2",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.2.3",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.2.4",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.2.5",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.2.6",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.2.7",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.2.8",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.4",
+    "title": "Deploy System Configuration Management Tools",
+    "aws_rule_count": 5,
+    "azure_policy_count": 11,
+    "status": "BOTH",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "5.5",
+    "title": "Implement Automated Configuration Monitoring Systems",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "6.1",
+    "title": "Utilize Three Synchronized Time Sources",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "6.2",
+    "title": "Activate audit logging",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "6.3",
+    "title": "Enable Detailed Logging",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "6.4",
+    "title": "Ensure adequate storage for logs",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "6.5",
+    "title": "Central Log Management",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "6.6",
+    "title": "Deploy SIEM or Log Analytic tool",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "6.7",
+    "title": "Regularly Review Logs",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "6.8",
+    "title": "Regularly Tune SIEM",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "7.1",
+    "title": "Ensure Use of Only Fully Supported Browsers and Email Clients",
+    "aws_rule_count": 4,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "7.10",
+    "title": "Sandbox All Email Attachments",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "7.2",
+    "title": "Disable Unnecessary or Unauthorized Browser or Email Client Plugins",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "7.3",
+    "title": "Limit Use of Scripting Languages in Web Browsers and Email Clients",
+    "aws_rule_count": 2,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "7.4",
+    "title": "Maintain and Enforce Network-Based URL Filters",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "7.5",
+    "title": "Subscribe to URL-Categorization Service",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "7.6",
+    "title": "Log all URL requests",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "7.7",
+    "title": "Use of DNS Filtering Services",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "7.8",
+    "title": "Implement DMARC and Enable Receiver-Side Verification",
+    "aws_rule_count": 3,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "7.9",
+    "title": "Block Unnecessary File Types",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "8.1",
+    "title": "Utilize Centrally Managed Anti-malware Software",
+    "aws_rule_count": 0,
+    "azure_policy_count": 1,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "8.2",
+    "title": "Ensure Anti-Malware Software and Signatures are Updated",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "8.3",
+    "title": "Enable Operating System Anti-Exploitation Features/ Deploy Anti-Exploit Technologies",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "8.4",
+    "title": "Configure Anti-Malware Scanning of Removable Devices",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "8.5",
+    "title": "Configure Devices Not To Auto-Run Content",
+    "aws_rule_count": 5,
+    "azure_policy_count": 2,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "8.6",
+    "title": "Centralize Anti-Malware Logging",
+    "aws_rule_count": 4,
+    "azure_policy_count": 1,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "8.7",
+    "title": "Enable DNS Query Logging",
+    "aws_rule_count": 3,
+    "azure_policy_count": 1,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "8.8",
+    "title": "Enable Command-Line Audit Logging",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "9.1",
+    "title": "Associate Active Ports, Services and Protocols to Asset Inventory",
+    "aws_rule_count": 1,
+    "azure_policy_count": 2,
+    "status": "BOTH",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "9.10",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "9.2",
+    "title": "Ensure Only Approved Ports, Protocols and Services Are Running",
+    "aws_rule_count": 5,
+    "azure_policy_count": 1,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "9.3",
+    "title": "Perform Regular Automated Port Scans",
+    "aws_rule_count": 5,
+    "azure_policy_count": 2,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "9.4",
+    "title": "Apply Host-Based Firewalls or Port Filtering",
+    "aws_rule_count": 5,
+    "azure_policy_count": 0,
+    "status": "AWS_ONLY",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "9.5",
+    "title": "Implement Application Firewalls",
+    "aws_rule_count": 5,
+    "azure_policy_count": 2,
+    "status": "BOTH",
+    "inconsistency_type": "AWS_STRONGER"
+  },
+  {
+    "cis_id": "9.6",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "9.7",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "9.8",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  },
+  {
+    "cis_id": "9.9",
+    "title": "",
+    "aws_rule_count": 0,
+    "azure_policy_count": 2,
+    "status": "AZURE_ONLY",
+    "inconsistency_type": "AZURE_STRONGER"
+  }
+]

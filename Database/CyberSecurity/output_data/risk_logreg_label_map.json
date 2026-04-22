@@ -1,0 +1,12 @@
+{
+  "classes": [
+    "AssetVisibilityRisk",
+    "AuditFailure",
+    "DataExposure",
+    "EncryptionRisk",
+    "IdentityRisk",
+    "NetworkExposure",
+    "SecurityMisconfiguration",
+    "UnauthorizedAccess"
+  ]
+}

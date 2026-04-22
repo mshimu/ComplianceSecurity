@@ -1,0 +1,974 @@
+[
+  {
+    "cause": "1.1",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "1.1",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "1.2",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "1.2",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "1.3",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "1.3",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "1.3",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "1.3",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "1.4",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "1.4",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "1.4",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "1.5",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "1.5",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "1.6",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "1.6",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "1.7",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "1.7",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "1.7",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "1.7",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "1.8",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "1.8",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "2.1",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "2.1",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "2.2",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "2.2",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "2.3",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "2.4",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "2.4",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "2.5",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "2.6",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "2.6",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "2.6",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "2.7",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "2.7",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "2.8",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "2.9",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "2.10",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "3.1",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "3.2",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "3.3",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "3.4",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "3.5",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "3.6",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "3.7",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "4.1",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "4.2",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "4.3",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "4.3",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "4.4",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "4.4",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "4.5",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "4.5",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "4.6",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "4.7",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "4.7",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "4.8",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "4.9",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "5.1",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "5.1",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "5.2",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "5.3",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "5.3",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "5.4",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "5.5",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "5.5",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "5.5",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "6.1",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "6.2",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "6.3",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "6.3",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "6.4",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "6.5",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "6.6",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "6.7",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "6.8",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "7.1",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "7.2",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "7.3",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "7.4",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "7.5",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "7.6",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "7.7",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "7.8",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "7.8",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "7.9",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "7.10",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "8.1",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "8.1",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "8.2",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "8.3",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "8.3",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "8.4",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "8.5",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "8.6",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "8.7",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "8.8",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "9.1",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "9.1",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "9.2",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "9.2",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "9.3",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "9.3",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "9.3",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "9.4",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "9.5",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "9.5",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "10.1",
+    "effect": "RecoveryRisk"
+  },
+  {
+    "cause": "10.2",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "10.3",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "10.4",
+    "effect": "RecoveryRisk"
+  },
+  {
+    "cause": "10.4",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "10.5",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "11.1",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "11.2",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "11.3",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "11.4",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "11.5",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "11.6",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "11.7",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "12.1",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "12.2",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "12.2",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "12.3",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "12.4",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "12.4",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "12.5",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "12.6",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "12.7",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "12.8",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "12.8",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "12.9",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "12.9",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "12.10",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "12.11",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "12.11",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "12.11",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "12.12",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "12.12",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "13.1",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "13.1",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "13.2",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "13.3",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "13.3",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "13.4",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "13.5",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "13.5",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "13.6",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "13.7",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "13.8",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "13.8",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "13.9",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "14.1",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "14.2",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "14.3",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "14.4",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "14.5",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "14.5",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "14.6",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "14.6",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "14.7",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "14.8",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "14.8",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "14.9",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "14.9",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "15.1",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "15.1",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "15.2",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "15.3",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "15.4",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "15.5",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "15.6",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "15.7",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "15.8",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "15.8",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "15.8",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "15.9",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "15.10",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "15.10",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "16.1",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "16.1",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "16.2",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "16.2",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "16.3",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "16.4",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "16.5",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "16.6",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "16.6",
+    "effect": "AssetVisibilityRisk"
+  },
+  {
+    "cause": "16.7",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "16.7",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "16.8",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "16.9",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "16.10",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "16.11",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "16.12",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "16.12",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "16.13",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "16.13",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "17.1",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "17.2",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "17.3",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "17.4",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "17.5",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "17.5",
+    "effect": "IdentityRisk"
+  },
+  {
+    "cause": "17.5",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "17.6",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "17.7",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "17.8",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "17.9",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "17.9",
+    "effect": "IncidentResponseRisk"
+  },
+  {
+    "cause": "18.1",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "18.2",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "18.3",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "18.4",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "18.5",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "18.6",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "18.7",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "18.8",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "18.9",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "18.9",
+    "effect": "UnauthorizedAccess"
+  },
+  {
+    "cause": "18.1",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "18.11",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "19.1",
+    "effect": "IncidentResponseRisk"
+  },
+  {
+    "cause": "19.2",
+    "effect": "IncidentResponseRisk"
+  },
+  {
+    "cause": "19.3",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "19.3",
+    "effect": "IncidentResponseRisk"
+  },
+  {
+    "cause": "19.4",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "19.4",
+    "effect": "IncidentResponseRisk"
+  },
+  {
+    "cause": "19.5",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "19.5",
+    "effect": "IncidentResponseRisk"
+  },
+  {
+    "cause": "19.6",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "19.6",
+    "effect": "SystemIntegrityRisk"
+  },
+  {
+    "cause": "19.7",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "19.8",
+    "effect": "IncidentResponseRisk"
+  },
+  {
+    "cause": "20.1",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "20.2",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "20.3",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "20.4",
+    "effect": "NetworkExposure"
+  },
+  {
+    "cause": "20.4",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "20.5",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "20.6",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "20.7",
+    "effect": "SecurityMisconfiguration"
+  },
+  {
+    "cause": "20.8",
+    "effect": "AuditFailure"
+  },
+  {
+    "cause": "20.8",
+    "effect": "IdentityRisk"
+  }
+]
